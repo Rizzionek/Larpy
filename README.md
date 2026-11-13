@@ -1,5 +1,7 @@
 # Larpy — Precise Personal Photo Editing
 
+Current route: the user requested the second test in another chat. Use the two full, byte-exact source images and detailed prompt in the ignored outputs/other-chat-test-2 pack. Canonical prompt: prompts/other-chat-test-2.txt. Do not generate version 2 here or reuse cropped working previews as the final composition. STATE.json contains the live handoff state; the local package below is an earlier proposal.
+
 Current state: two requested variants from the original cafe photograph. Version 1 used one model call and was rejected for a wall/hair integration artifact. No generated result is an accepted photographic master. The immutable original remains Pose (33).jpg.
 
 Version 2 is a separate proposed pose: head bowed toward the lap, image-left hand raised to the forehead/temple, elbow bent, with nose/mouth/jaw visible. Its concrete package, expanded masks and third reference transmission await explicit approval. See prompts/VARIANT_2_EXECUTION_PACKAGE.md and STATE.json.

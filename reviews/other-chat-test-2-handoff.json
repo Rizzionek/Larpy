@@ -1,0 +1,41 @@
+{
+  "purpose": "Manual handoff for second test in another chat; no generation or reference transmission performed here",
+  "images": [
+    {
+      "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2\\01-full-cafe-master.jpg",
+      "source": "C:\\Users\\redio\\Pictures\\POSES\\Pose (33).jpg",
+      "dimensions": [
+        736,
+        981
+      ],
+      "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+      "byte_for_byte_original": true
+    },
+    {
+      "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2\\02-selected-identity-sheet.png",
+      "source": "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+      "byte_for_byte_original": true
+    }
+  ],
+  "prompt": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2\\PROMPT.txt",
+  "canonical_prompt": "prompts/other-chat-test-2.txt",
+  "prompt_sha256": "1758e6ba258d59a0ca7a6f7875eb6fd422975b5a4dd54cedcb31bc271dc09f5c",
+  "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2.zip",
+  "archive_sha256": "325b9e5f1f574b8913d02444727799f51fd5730c773db509fb63e71ac952fa3a",
+  "checks": {
+    "full_original_dimensions": true,
+    "no_crop_resize_or_reencoding": true,
+    "zip_contents_byte_exact": true
+  },
+  "scope": "Full original framing and subject scale; identity adapted to bowed head; image-left hand at forehead/temple; two images only",
+  "MYAISELF": {
+    "objection": "Freezing the head to a portrait profile contradicts adapting identity to the requested bowed pose; a prompt cannot enforce unchanged source pixels.",
+    "correction": "Fix camera/frame/body scale, permit natural local head/arm motion, use the complete identity sheet jointly and disclose the actual preservation mechanism.",
+    "verdict": "READY as a two-image handoff; other-chat tool capabilities and photographic outcome remain unverified."
+  }
+}
