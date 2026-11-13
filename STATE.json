@@ -1,5 +1,5 @@
 {
-  "current_task": "Full-frame two-image second-test handoff prepared for another chat",
+  "current_task": "Revised original-pose prompt and two-image handoff prepared after reviewing newest Downloads result",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -20,63 +20,62 @@
       "role": "user-approved generated appearance sheet"
     },
     "angle_reference": null,
-    "hand_gesture_reference": {
-      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\hand-pose-reference.png",
-      "size": [
-        1060,
-        1026
-      ],
-      "mode": "RGB",
-      "format": "PNG",
-      "sha256": "f2602ccf99ff476b7e2650a2dcf2f06a360673fe6482760f68f3886c876dde13",
-      "role": "Raised-hand/forearm gesture only; no outfit, room, reclining body or identity transfer",
-      "use": "Gesture translated into the prompt; this image is not included in the two-image handoff"
-    },
     "variant_1_boundary": {
       "path": "outputs/image-package/head-boundary.png",
       "sha256": "febbe44eb4037acc51d94552429ef9ebd96ec88485323657bf09df6089dcea50",
       "status": "USED_FOR_REJECTED_VARIANT_1; NO_RETRY_APPROVED"
     },
     "separate_wrist_tone_correction": null,
-    "other_chat_test_2": {
+    "latest_generated_appearance_reference": {
+      "path": "C:\\Users\\redio\\Downloads\\Pensive Caf\u00e9 Booth Portrait.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "e83fdaaddb320613fcf858483172dd71366077d7c5d745bf7167b43609b3e6a8",
+      "observed_pose": "Head bowed, image-left hand at temple",
+      "user_preference": "Likes its appearance; requests original pose instead",
+      "role": "Appearance-quality reference only if already in the other chat; never master or pose authority"
+    },
+    "current_handoff": {
       "images": [
         {
-          "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2\\01-full-cafe-master.jpg",
+          "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose\\01-full-cafe-master.jpg",
           "source": "C:\\Users\\redio\\Pictures\\POSES\\Pose (33).jpg",
           "dimensions": [
             736,
             981
           ],
           "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
-          "byte_for_byte_original": true
+          "byte_exact": true
         },
         {
-          "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2\\02-selected-identity-sheet.png",
+          "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose\\02-selected-identity-sheet.png",
           "source": "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
           "dimensions": [
             1536,
             1024
           ],
           "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
-          "byte_for_byte_original": true
+          "byte_exact": true
         }
       ],
-      "prompt": "prompts/other-chat-test-2.txt",
-      "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-test-2.zip"
+      "prompt": "prompts/other-chat-original-pose.txt",
+      "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip"
     }
   },
   "approved_changes": {
-    "master_selection": "Original cafe photograph, outfit and seated body retained as source; no generated image is a master",
-    "variant_1": "One approved right-facing identity attempt consumed and visually rejected; no retry approved",
-    "variant_2_proposal": "Full original composition and apparent camera distance; identity fitted to a bowed, slightly image-right head; image-left hand at forehead/temple; necessary local sleeve/contact changes only",
-    "protected_for_variant_2": "Image-right arm/hand, lower body, other clothes and all cafe pixels outside proposed union"
+    "master_selection": "Original Pose (33).jpg remains photographic master; latest generated result is appearance guidance only",
+    "current_requested_pose": "Original upright right-facing head/gaze, both original hand/arm gestures near waist, original body placement and apparent camera distance",
+    "allowed_identity_edit": "Head/hair, face, ears, necessary visible neck/collar contact and small exposed background only",
+    "protected": "Original body/arms/hands, clothes, caf\u00e9, full framing and source pixels outside permitted head integration"
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
     "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
-    "image_package": "OTHER_CHAT_TWO_FULL_IMAGES_AND_DETAILED_PROMPT_READY; prior local cropped package superseded for this handoff",
-    "visual_result": "VARIANT_1_REJECTED: tile/hair boundary remains inconsistent after local-only repair; no master promotion"
+    "image_package": "ORIGINAL_POSE_REVISION_READY; bowed-head/raised-hand handoff superseded",
+    "visual_result": "User likes latest external result's appearance but rejects its pose; no claim of source-pixel preservation for that result"
   },
   "permissions": {
     "local_project_setup": true,
@@ -95,15 +94,8 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "variant_1": {
-        "status": "ATTEMPT_CONSUMED_VISUAL_REVIEW_REJECTED",
-        "attempts_remaining": 0
-      },
-      "variant_2": {
-        "status": "MANUAL_OTHER_CHAT_HANDOFF_ONLY",
-        "generation_authorized_now": false,
-        "prompt": "prompts/other-chat-test-2.txt"
-      },
+      "current_request": "PROMPT_REVISION_AND_MANUAL_HANDOFF_ONLY",
+      "generation_authorized_now": false,
       "automatic_retries": false,
       "personal_image_binaries_in_git": false
     },
@@ -113,5 +105,5 @@
       "local_copy": "assets/hand-pose-reference.png"
     }
   },
-  "next_action": "User uploads the two full images in order to the other chat and pastes the handoff prompt. No second generation or automatic chat creation here; await feedback."
+  "next_action": "User attaches the full original and identity sheet in the other chat, pastes the new original-pose prompt, and uses the latest result only as optional in-chat appearance guidance. No local generation or automatic transmission."
 }

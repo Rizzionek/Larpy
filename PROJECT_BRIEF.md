@@ -1,6 +1,10 @@
 # Precise Personal Photo Editing
 
-## Current variant status (supersedes the issued version-1 status below)
+## Latest request: original-pose revision
+
+The newest Downloads result is Pensive Cafe Booth Portrait.png (1086 x 1448). The user likes its appearance but requests the ORIGINAL position. Current prompt: prompts/other-chat-original-pose.txt. Pose (33).jpg alone governs head direction, gaze, both hand positions, body placement, camera distance and full framing. The selected identity sheet supplies identity; the latest generated result is only optional in-chat appearance guidance. All earlier bowed-head/hand-to-temple instructions are superseded for this revision. No image generation or reference transmission is authorized here; this is a manual other-chat handoff. STATE.json is the live task authority.
+
+## Earlier variant status (historical; latest request above governs)
 
 - Version 1 consumed one approved generation. Protected-pixel verification passed, but local wall/hair integration failed after the documented repairs. It is REJECTED, not a new master. No automatic regeneration.
 - Version 2 is requested with head down and the supplied raised-hand gesture. Use the image-left arm/hand, bent elbow and partial forehead/temple contact, retaining visible nose/mouth/jaw. The other hand stays in its original place.

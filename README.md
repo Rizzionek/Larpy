@@ -1,5 +1,7 @@
 # Larpy — Precise Personal Photo Editing
 
+Latest request: restore the original upright right-facing pose and BOTH original hand positions after reviewing Pensive Café Booth Portrait.png. Current prompt: prompts/other-chat-original-pose.txt. Current two-image pack: outputs/other-chat-original-pose.zip (ignored). The earlier bowed-head/hand-to-face instructions below are superseded; STATE.json governs the live task. No image was generated for this prompt revision.
+
 Current route: the user requested the second test in another chat. Use the two full, byte-exact source images and detailed prompt in the ignored outputs/other-chat-test-2 pack. Canonical prompt: prompts/other-chat-test-2.txt. Do not generate version 2 here or reuse cropped working previews as the final composition. STATE.json contains the live handoff state; the local package below is an earlier proposal.
 
 Current state: two requested variants from the original cafe photograph. Version 1 used one model call and was rejected for a wall/hair integration artifact. No generated result is an accepted photographic master. The immutable original remains Pose (33).jpg.

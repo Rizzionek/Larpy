@@ -1,0 +1,48 @@
+{
+  "latest_generated_image": {
+    "path": "C:\\Users\\redio\\Downloads\\Pensive Caf\u00e9 Booth Portrait.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "sha256": "e83fdaaddb320613fcf858483172dd71366077d7c5d745bf7167b43609b3e6a8",
+    "observed_pose": "Head bowed, image-left hand at temple",
+    "user_preference": "Likes its appearance; requests original pose instead",
+    "role": "Appearance-quality reference only if already in the other chat; never master or pose authority"
+  },
+  "master": {
+    "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose\\01-full-cafe-master.jpg",
+    "source": "C:\\Users\\redio\\Pictures\\POSES\\Pose (33).jpg",
+    "dimensions": [
+      736,
+      981
+    ],
+    "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+    "byte_exact": true
+  },
+  "identity": {
+    "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose\\02-selected-identity-sheet.png",
+    "source": "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+    "byte_exact": true
+  },
+  "prompt": "prompts/other-chat-original-pose.txt",
+  "prompt_sha256": "7aef395e290c387918ac279a6919e244538bd20c4085efa51a710746f55e47c1",
+  "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip",
+  "current_pose": "Exact original upright image-right head and gaze, both hands at original hem/waist positions, original body placement and frame",
+  "checks": {
+    "source_copies_byte_exact": true,
+    "zip_verified": true,
+    "no_generation_performed": true,
+    "no_personal_binaries_in_git": true
+  },
+  "MYAISELF": {
+    "objection": "The previous prompt explicitly requested the bowed head/raised hand now being replaced. Editing that generated result as master could retain its wrong pose and reconstructed scene.",
+    "correction": "Make the original photograph the only pose/scene authority. Preserve the liked identity/rendering without freezing the generated head angle; explicitly override all earlier hand-to-face and down-looking instructions.",
+    "verdict": "READY as a revised prompt/handoff. Exact preservation and output quality depend on the other chat's actual method."
+  }
+}

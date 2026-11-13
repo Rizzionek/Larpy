@@ -1,0 +1,41 @@
+This revision replaces the earlier bowed-head and raised-hand instructions. Create one edited version in the ORIGINAL café pose.
+
+REFERENCE ROLES
+Image 1: the full original café photograph, Pose (33).jpg. This is the photographic master and the sole authority for the pose, camera, composition, body placement, clothes, environment, lighting and source pixels.
+Image 2: the selected six-view identity sheet. Use its views jointly for the person's recognizable facial proportions, short close-curled hair and reference-supported facial hair.
+If the previous generated image, “Pensive Café Booth Portrait.png,” is visible in this chat, retain the convincing facial appearance and natural integration I liked in it. Do not use its bowed head, raised hand, torso placement or reconstructed scene as the pose or photographic master.
+
+RESTORE AND PRESERVE THE ORIGINAL POSITION
+Match Image 1's actual pose:
+- The head is upright and naturally turned toward image-right, at the original height and tilt.
+- The eyes look toward the same off-frame point on the right as in Image 1.
+- Keep the original relaxed expression; do not bow the head, look into the lap, or turn toward the camera.
+- Both arms, elbows, wrists, hands and fingers remain in their original positions and gestures near the lower front hem/waist.
+- The image-left hand stays at the hem/waist; it does not touch the forehead, temple, hair, face or neck.
+- Keep the image-right hand exactly where it is in Image 1.
+- Preserve the original torso lean, shoulder placement, seat position, hips, knees, legs and boot positions. Do not make the body more upright, reclined or differently posed.
+
+KEEP THE SAME CAMERA DISTANCE AND FULL FRAME
+Use the complete original portrait frame. Keep the person at the same apparent distance from the camera and the same overall scale and position within the photograph. Preserve the original perspective, canvas edges, margins and amount of visible café, sofa, table and floor. Both boots remain visible.
+Do not zoom, crop to the upper body, enlarge the head or person, recenter the subject, add padding, expand the scene, or replace the original with a tighter composition. The final output must be the full photograph, never a working crop. Preserve the original 736 × 981 dimensions when the editing method supports them; disclose any output-size limitation rather than promising an unenforceable size.
+
+FIT THE IDENTITY TO THAT POSE
+Replace only the original subject's head identity with the selected person. Derive the face's projection from Image 1's exact head turn, tilt, gaze and neck/body connection.
+Use all relevant views from the identity sheet to preserve identity. Do not simply duplicate a portrait panel or rotate/warp a flat cutout onto the body. Make the eyes, nose, cheek, jaw, ear and hairline belong to one coherent head at the source camera angle, with natural perspective and foreshortening.
+A right-facing view is expected because the original person faces right. Keep that direction while integrating the face naturally. Preserve the identity's proportions rather than retaining the original man's facial features or exaggerating a portrait's features.
+Retain the selected short close-curled hair, supported moustache and chin hair. Do not inherit the original man's earring or neck tattoo. Treat the generated identity sheet as approved appearance guidance, not proof of unseen anatomy.
+
+PROTECT THE PHOTOGRAPH
+Retain the burgundy quarter-zip top, white undershirt, loose black trousers, tan boots, original clothing folds, seams, fit and materials. Do not reposition or regenerate the arms or hands.
+Keep the leather sofa, marble table and pedestal, tiled wall and grout, black trim, mosaic floor and all other source details.
+Permitted changes are limited to the head/hair, face, ears, necessary visible neck integration, immediate jaw/collar contact and shadows, and the small background area exposed by the replacement hairstyle. Preserve everything else.
+Keep visible grout lines aligned through the edited area. Do not leave duplicated lines, a ghost outline of the old hairstyle, pasted borders or a neck/collar seam.
+
+MATCH THE SOURCE'S PHOTOGRAPHIC CHARACTER
+Match Image 1's actual lighting, exposure, color response, contrast, softness, focus and detail appropriate to the face's size in the full frame. Preserve the natural facial rendering I liked in the latest result without importing its pose or applying a new lighting style to the original.
+Do not make a sharper studio portrait float over a softer café photograph. Avoid beauty-filter skin, invented pores or creases, brightened irises, drawn eyebrows, artificial sharpening, added grain or illustrated texture. Do not hide defects with darkness, blur, compression or lower resolution. Keep natural shadow differences between face and hands.
+
+METHOD AND FINAL CHECK
+Work from the immutable original, not a rejected earlier composite or the bowed-head result. Use a bounded edit/composite if available, keeping blending inside the permitted head/integration region and original pixels elsewhere. A prompt alone cannot enforce preservation. If the method cannot meet the preservation requirement, explain the limitation before generation rather than silently reconstructing the entire scene.
+Before calling the result successful, compare the full result with Image 1 at matched display scale: same frame, subject scale, original right-facing head pose, both original hand positions, body placement, clothing and surroundings. Inspect head/neck/hair boundaries at native scale and verify unchanged decoded pixels outside the boundary when possible.
+Make one test only. Reject a critical failure and explain it briefly; do not automatically retry. Return one full-frame photograph without comparison panels, labels or close-up crops.

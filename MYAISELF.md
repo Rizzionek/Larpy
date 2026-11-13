@@ -1,6 +1,6 @@
 # MYAISELF
 
-Current review context: version 1 is rejected for local wall/hair integration; version 2 has a proposed forehead/temple gesture package pending approval. STATE.json governs live permissions. Read reviews/variant-1-review.md and prompts/VARIANT_2_EXECUTION_PACKAGE.md before using the older specification below.
+Current review context: the user likes the newest generated appearance but wants the original upright right-facing head and both original hand positions. Use the original photo as pose/scene master, the identity sheet for identity, and the latest result only as optional appearance guidance. The bowed-head/raised-hand task is superseded. STATE.json governs live permissions; prompts/other-chat-original-pose.txt is the current handoff.
 
 A separate review role in the current response; no additional model or agent. Review both user assumptions and designer claims.
 
