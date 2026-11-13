@@ -1,11 +1,11 @@
 {
   "created_at": "2026-11-13T21:56:28+00:00",
-  "scope": "This photo project across chats; explicit user answer",
-  "source_commit_before_handoff": "ecd6a095b4f8ca8bb147bfad75f7deebde40c1cb",
+  "scope": "This photo project across chats; latest live task is real-frame portrait package approval",
+  "source_commit_before_handoff": "2f2d150607efc33f9cc0a3bc889f7cef5c4b5c22",
   "handoff": {
     "path": "CONTINUE.md",
-    "sha256": "c05da4e46e263c10e84f525be3e3450eed7cfd05d3581bb47de6da943d87693e",
-    "bytes": 154941
+    "sha256": "d1d0e4e46690e46e11f799843b789f3461bf3461eb66f3778c8a9cfb06b3e4de",
+    "bytes": 151351
   },
   "core_skill_sources": [
     {
@@ -28,20 +28,20 @@
   "error_diagnosed": false,
   "image_generation_or_transmission_this_task": false,
   "checks": {
-    "live_prompt_embedded_verbatim": true,
-    "full_myaifself_self_prompt_embedded_verbatim": true,
-    "declaration_embedded_verbatim": true,
+    "live_portrait_package_embedded_verbatim": true,
     "live_state_embedded_exactly": true,
-    "both_complete_skill_texts_embedded": true,
+    "full_myaifself_self_prompt_embedded_verbatim": true,
+    "complete_accepted_skill_appendices_retained": true,
     "final_gate_is_last": true,
     "historically_tested_source_hashes_unchanged": true,
     "cloud_zip_roundtrip_all_text_code_byte_exact": true,
     "no_images_credentials_git_metadata_or_unrelated_projects_in_cloud_zip": true
   },
   "MYAISELF": {
-    "issue": "Cloud cannot infer local assets or native runtimes from a text handoff; historical poses may conflict",
-    "correction": "Live scope first, exact source provenance, explicit execution gates and no-action final note",
+    "issue": "Stale original-pose/old-identity handoff could resume the wrong task",
+    "correction": "Live file now embeds real-frame portrait package and pending approval; café parked; original real frames remain identity authority",
     "verdict": "READY_FOR_UNDERSTANDING_TRANSFER_ONLY"
   },
-  "archive_member_count": 40
+  "archive_member_count": 44,
+  "updated_at": "2026-11-13T22:14:52+00:00"
 }

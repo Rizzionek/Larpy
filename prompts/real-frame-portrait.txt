@@ -1,0 +1,23 @@
+Create ONE realistic photographic portrait of the same person shown in the four real video frames supplied as references. These real frames are the only identity authority. Do not use, average with, or imitate any earlier AI-generated portrait or identity sheet.
+
+REFERENCE ROLES, IN ORDER
+1. frame_0:06_1f.jpeg: primary relaxed front view; guides the recognizable face shape, feature proportions, eye and brow shape, mouth, hairline, complexion and neutral expression.
+2. frame_0:36_26f.jpeg: supporting near-front view; cross-check identity and natural differences between the two sides. Do not copy its slight head turn into the final frontal pose.
+3. frame_0:17_18f.jpeg: image-right-facing view; supports the nose projection, cheek-to-jaw transition, ear, hair and chin profile.
+4. frame_0:24_6f.jpeg: image-left-facing profile; supports the opposite visible side, nose/chin relationship, jaw, ear and haircut. Use the reference image orientation as supplied; do not infer anatomical left/right or mirror a face half.
+
+PORTRAIT
+Return one person in one vertical head-and-shoulders photograph, near-frontal and looking naturally toward the camera at eye level. Keep the entire hairstyle and chin visible, natural head-to-shoulder proportions, a relaxed closed mouth and relaxed eyebrows. Use a comfortable portrait distance and natural perspective without close wide-angle distortion. Retain the navy, green and white striped crew-neck top visible in the real frames. Use a simple unobtrusive neutral background and soft, even natural-looking light with gentle facial shadows. Do not make a collage, multi-view sheet, comparison panel, illustration, caption or watermark.
+
+LIKENESS AND ANATOMY
+Keep the actual reference-supported head width/length, forehead height, hairline, dark short textured hair and tapered sides, eyebrow shape, eye spacing and eyelid shape, nose width/projection, lips, jaw and chin. Preserve the sparse moustache and chin facial hair visible in the real frames; do not add a fuller beard or fill the cheeks with facial hair. Do not beautify, masculinize, age, narrow, broaden, lengthen or otherwise standardize the face into a generic portrait. Match the reference-supported complexion without bleaching it or copying a strong indoor color cast.
+
+Keep the small natural asymmetries supported by the real frames, including subtle differences in brows, eyelids and mouth corners. Do not mirror the two halves, align everything into perfect symmetry, or manufacture new uneven features. Account for perspective, expression and lighting differences rather than treating every shadow as a structural difference.
+
+FOREHEAD, CHEEKS AND SKIN
+Forehead lines must remain faint and unobtrusive, consistent with the relaxed real views. Do not deepen, sharpen or invent horizontal lines or frown creases. Keep natural skin appearance without erasing every fine variation.
+Render cheek hollows lightly. Preserve the person's slender facial structure with gentle cheek transitions, without carving deep concavities, exaggerating cheekbones, or adding dark contour shadows. Do not puff up or reshape the face to eliminate all hollowness.
+
+Use photographic detail appropriate to the frame quality. The sources do not establish microscopic skin detail: do not invent ornamental pores, excessive roughness or artificially sharp skin. Avoid beauty filters, plastic smoothing, drawn-looking brows, brightened irises, crunchy sharpening, added grain, dramatic contrast and synthetic studio polish. Do not hide anatomical or likeness errors with blur or darkness.
+
+The goal is an ordinary, convincing photograph of this specific person, with recognizable proportions and natural variation. Produce one test portrait only. Source frames remain unchanged; the new portrait is a generated reconstruction, not recovered high-resolution source detail or a guarantee of exact likeness.

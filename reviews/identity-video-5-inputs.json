@@ -1,0 +1,336 @@
+{
+  "archive": "C:\\Users\\redio\\Pictures\\5.zip",
+  "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
+  "count": 25,
+  "extraction": "Byte-exact original member contents; Windows-invalid colon sanitized with numbered unique filenames; no image resampling on extracted originals",
+  "records": [
+    {
+      "id": 1,
+      "archive_member": "frame_0:01_38f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/01-frame_0-01_38f.jpeg",
+      "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 2,
+      "archive_member": "frame_0:02_14f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\02-frame_0-02_14f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/02-frame_0-02_14f.jpeg",
+      "sha256": "29db27b97a787c4ddc04e9141441faa9774cd225856246c95cbc5f5bcc3ca241",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 3,
+      "archive_member": "frame_0:02_30f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\03-frame_0-02_30f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/03-frame_0-02_30f.jpeg",
+      "sha256": "1cc165df09a86dbe716ca57b28aa091661e7271d7596c4db0a45e0200a89ad9e",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 4,
+      "archive_member": "frame_0:02_27f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/04-frame_0-02_27f.jpeg",
+      "sha256": "04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 5,
+      "archive_member": "frame_0:06_1f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\05-frame_0-06_1f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/05-frame_0-06_1f.jpeg",
+      "sha256": "aa2cd409bfd0102ae514c655c2ab02530beb2bcad1337ada1c6cf3486c71ce4b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 6,
+      "archive_member": "frame_0:07_27f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\06-frame_0-07_27f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/06-frame_0-07_27f.jpeg",
+      "sha256": "5f5d55945e0ef7b1cde64f3eb4a4e77961716f0f075ef5e6837b9872c8d687f6",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 7,
+      "archive_member": "frame_0:08_25f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\07-frame_0-08_25f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/07-frame_0-08_25f.jpeg",
+      "sha256": "4650b4f9c6dd4852968fddbfe0f2ceff13b8167006b4853d62e68ee0d600f97c",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 8,
+      "archive_member": "frame_0:08_31f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\08-frame_0-08_31f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/08-frame_0-08_31f.jpeg",
+      "sha256": "8624868d9185ef2c5eb6fe2f9cee4328dd714ec5557889eb8be0ef8dc0935a07",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 9,
+      "archive_member": "frame_0:09_7f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\09-frame_0-09_7f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/09-frame_0-09_7f.jpeg",
+      "sha256": "e001bbdd5d15a5eddab2995ddb09efb3f159aea9a59b8775ea752b16e85c1030",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 10,
+      "archive_member": "frame_0:11_34f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\10-frame_0-11_34f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/10-frame_0-11_34f.jpeg",
+      "sha256": "8d16339a731afe690223ef468e7e5538c34827871defa66b66d6c60b8e113492",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 11,
+      "archive_member": "frame_0:17_0f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\11-frame_0-17_0f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/11-frame_0-17_0f.jpeg",
+      "sha256": "642dd23f2a0e412cfd48b5e8a0084c7fcd482adb453433d8f165bbf92ccf3601",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 12,
+      "archive_member": "frame_0:17_18f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\12-frame_0-17_18f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/12-frame_0-17_18f.jpeg",
+      "sha256": "7e4680286fff5ed1e819457bc2eb8f340dc5c7c59baf8cc6f913e1cd79549caa",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 13,
+      "archive_member": "frame_0:17_30f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\13-frame_0-17_30f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/13-frame_0-17_30f.jpeg",
+      "sha256": "6e9b9b9cc0d6800a32c5afd7d1c363dfc2bc057eaaf2ccdf723abbd16471ba2c",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 14,
+      "archive_member": "frame_0:17_38f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\14-frame_0-17_38f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/14-frame_0-17_38f.jpeg",
+      "sha256": "2ac9729c4ac5b83e6c2cd8a82195540eb89a599d17dde93a9c35c4541a714597",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 15,
+      "archive_member": "frame_0:22_21f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\15-frame_0-22_21f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/15-frame_0-22_21f.jpeg",
+      "sha256": "2cc4d1becfbc74b045086e92646f5281d0528d44fe2123ad48302c083a85c7c9",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 16,
+      "archive_member": "frame_0:24_6f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\16-frame_0-24_6f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/16-frame_0-24_6f.jpeg",
+      "sha256": "fedecd10e11aac11a711223f0444da268f42dc6273a14094bfb66a306e7502d2",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 17,
+      "archive_member": "frame_0:24_27f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\17-frame_0-24_27f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/17-frame_0-24_27f.jpeg",
+      "sha256": "2e236b96219a9febdb3d966d27d88652ad9a5347fa5d918d6100c936887bcd0b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 18,
+      "archive_member": "frame_0:24_29f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\18-frame_0-24_29f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/18-frame_0-24_29f.jpeg",
+      "sha256": "0c4fbfad31d4df9186dea8116d60fa4c0e6299549503f153041e22ab929ac98b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 19,
+      "archive_member": "frame_0:25_21f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\19-frame_0-25_21f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/19-frame_0-25_21f.jpeg",
+      "sha256": "afd13412aa1664cc3c4b83828d2a47422173aefdf273ed5aedf91a31fe8e5cb1",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 20,
+      "archive_member": "frame_0:25_37f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\20-frame_0-25_37f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/20-frame_0-25_37f.jpeg",
+      "sha256": "57b4016fa15dbb4071ccc0e09970e8de3da0a47da1f56d7b201e8a6f317c69c6",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 21,
+      "archive_member": "frame_0:26_31f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\21-frame_0-26_31f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/21-frame_0-26_31f.jpeg",
+      "sha256": "ddd3fa3288f92bced610d93cbf2d89c630363cac4189bf8aac9eab380766c4f9",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 22,
+      "archive_member": "frame_0:30_7f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\22-frame_0-30_7f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/22-frame_0-30_7f.jpeg",
+      "sha256": "34972ad978f7705dec78d3e0700912c5f4fb871e49f7814bbfa7fdaabd37ffba",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 23,
+      "archive_member": "frame_0:36_26f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\23-frame_0-36_26f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/23-frame_0-36_26f.jpeg",
+      "sha256": "5392a201c060a4d3b1eed3773a9aac10a06959b681c06d2afbd87649217ab400",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 24,
+      "archive_member": "frame_0:43_38f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\24-frame_0-43_38f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/24-frame_0-43_38f.jpeg",
+      "sha256": "cefa4952e5a18fd0ad32df0a09b3763ffed3e262951ea0fa92eedb934aecad49",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 25,
+      "archive_member": "frame_0:47_26f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\25-frame_0-47_26f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/25-frame_0-47_26f.jpeg",
+      "sha256": "a3289cbaf6c4834ac17c2b5a90844a607b85823233e551f6d2aa20efd0dc7bfe",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    }
+  ],
+  "contact_sheet": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\identity-video-5\\contact-sheet.jpg",
+  "transmissions": 0,
+  "generation_calls": 0
+}

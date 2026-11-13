@@ -1,0 +1,109 @@
+{
+  "created_at": "2026-11-13T22:14:52+00:00",
+  "archive": "C:\\Users\\redio\\Pictures\\5.zip",
+  "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
+  "extracted_frames": 25,
+  "selected_references": [
+    {
+      "id": 5,
+      "archive_member": "frame_0:06_1f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\05-frame_0-06_1f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/05-frame_0-06_1f.jpeg",
+      "sha256": "aa2cd409bfd0102ae514c655c2ab02530beb2bcad1337ada1c6cf3486c71ce4b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null,
+      "reference_role": "Primary relaxed front view and expression",
+      "selection_reason": "Relaxed eyebrows, closed mouth, both eyes visible; clear front-facing proportions"
+    },
+    {
+      "id": 23,
+      "archive_member": "frame_0:36_26f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\23-frame_0-36_26f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/23-frame_0-36_26f.jpeg",
+      "sha256": "5392a201c060a4d3b1eed3773a9aac10a06959b681c06d2afbd87649217ab400",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null,
+      "reference_role": "Supporting near-front proportions and natural asymmetry",
+      "selection_reason": "Second near-front view to cross-check identity instead of copying one frame"
+    },
+    {
+      "id": 12,
+      "archive_member": "frame_0:17_18f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\12-frame_0-17_18f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/12-frame_0-17_18f.jpeg",
+      "sha256": "7e4680286fff5ed1e819457bc2eb8f340dc5c7c59baf8cc6f913e1cd79549caa",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null,
+      "reference_role": "Image-right-facing nose, jaw, ear and hair profile",
+      "selection_reason": "Clear nose/chin/ear silhouette without the exaggerated expressions in other frames"
+    },
+    {
+      "id": 16,
+      "archive_member": "frame_0:24_6f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\16-frame_0-24_6f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/16-frame_0-24_6f.jpeg",
+      "sha256": "fedecd10e11aac11a711223f0444da268f42dc6273a14094bfb66a306e7502d2",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null,
+      "reference_role": "Image-left-facing opposite visible profile",
+      "selection_reason": "Clear opposite-facing neutral profile; preferred over the smiling frame 22"
+    }
+  ],
+  "not_selected_native_comparisons": [
+    22,
+    25
+  ],
+  "selection_preview": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\identity-video-5\\selected-references.jpg",
+  "prompt": "prompts/real-frame-portrait.txt",
+  "prompt_sha256": "5428021394099d361818606833b965337c6a84d9c9752812af2e5c839c57d766",
+  "package": "prompts/REAL_FRAME_PORTRAIT_PACKAGE.md",
+  "boundary": "Whole new portrait canvas; source frames immutable; no café edit",
+  "compositing": "Not applicable to a newly generated portrait; no outside-boundary pixel claim",
+  "proposed_transmission": {
+    "destination": "Built-in OpenAI image-generation/editing tool",
+    "files": [
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\05-frame_0-06_1f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\23-frame_0-36_26f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\12-frame_0-17_18f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\16-frame_0-24_6f.jpeg"
+    ],
+    "content": "Four full, unmodified 480x854 frames; no crops or other inputs",
+    "approval": "PENDING"
+  },
+  "generation_calls": 0,
+  "reference_transmissions": 0,
+  "accepted_portrait": null,
+  "MYAISELF": {
+    "issue": "Generated intermediates may drift from identity; random asymmetry or smoothing can worsen likeness",
+    "correction": "Use real views only, preserve supported differences and subtle lines/hollows; real frames remain authority",
+    "verdict": "READY_FOR_PACKAGE_REVIEW_ONLY"
+  },
+  "checks": {
+    "archive_hash_unchanged": true,
+    "all_extracted_frames_hash_match": true,
+    "selected_sources_byte_exact": true,
+    "approval_zip_roundtrip_byte_exact": true,
+    "prompt_verbatim_in_package": true,
+    "package_verbatim_in_continuation": true,
+    "state_verbatim_in_continuation": true,
+    "historically_tested_compositor_unchanged": true,
+    "generation_and_transmission_not_performed": true
+  },
+  "approval_archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\real-frame-portrait-approval.zip"
+}

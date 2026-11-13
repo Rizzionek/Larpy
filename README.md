@@ -1,5 +1,7 @@
 # Larpy — Precise Personal Photo Editing
 
+Latest task: prepare one realistic portrait from the real frames in Pictures/5.zip. Four selected frames (5, 23, 12, 16), full prompt and proposed transmissions are in prompts/REAL_FRAME_PORTRAIT_PACKAGE.md. No portrait generation/transmission yet: explicit package approval pending. The earlier generated identity sheet is superseded as identity authority. Café editing is parked. CONTINUE.md and STATE.json govern live state; older specifications below are historical.
+
 ## Cloud continuation
 
 CONTINUE.md is the single portable continuation file for this photo project. It includes the current original-pose task, inputs/outputs, feedback, full prompt, state, MYAISELF, declaration, and complete accepted Graphify/Understand core skill sources under the existing restrictions. Its final gate tells Astra to confirm understanding and wait without tools or image generation. Supporting skill source does not install native runtimes. Local text/code-only ZIP: outputs/photo-project-cloud-continuation.zip; personal images are excluded. The separate original-pose two-image ZIP remains local and requires the user's choice to supply it elsewhere. No cloud server has been provisioned and the reported desktop error has not been diagnosed.

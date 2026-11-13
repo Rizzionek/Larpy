@@ -1,5 +1,5 @@
 {
-  "current_task": "Portable photo-project continuation file and text/code cloud bundle prepared; Astra confirms understanding and waits",
+  "current_task": "Prepare realistic single portrait from 25 supplied real video frames; four selected references and complete package await separate image approval",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -8,16 +8,20 @@
         736,
         981
       ],
-      "role": "café, outfit, body and right-facing head pose, lighting and source pixels"
+      "role": "café, outfit, body and right-facing head pose, lighting and source pixels",
+      "status": "PARKED_CAFE_TASK_ONLY; not a portrait generation input"
     },
     "identity": {
-      "path": "C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
-      "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
-      "dimensions": [
-        1536,
-        1024
+      "source": "C:/Users/redio/Pictures/5.zip",
+      "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
+      "manifest": "reviews/identity-video-5-inputs.json",
+      "selected_reference_ids": [
+        5,
+        23,
+        12,
+        16
       ],
-      "role": "user-approved generated appearance sheet"
+      "role": "Real user video frames: current identity authority; no approved new portrait yet"
     },
     "angle_reference": null,
     "variant_1_boundary": {
@@ -37,7 +41,34 @@
       "user_preference": "Likes its appearance; requests original pose instead",
       "role": "Appearance-quality reference only if already in the other chat; never master or pose authority"
     },
-    "current_handoff": {
+    "continuation": {
+      "file": "CONTINUE.md",
+      "cloud_bundle_local_only": "outputs/photo-project-cloud-continuation.zip",
+      "coverage": "This photo project across chats only; no unrelated chat histories imported",
+      "accepted_embedded_core_skills": [
+        "graphify",
+        "understand"
+      ],
+      "personal_images_in_cloud_bundle": false
+    },
+    "previous_generated_identity": {
+      "path": "C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+      "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "role": "user-approved generated appearance sheet",
+      "status": "Superseded as identity authority: user reports insufficient likeness; do not use for this portrait"
+    },
+    "portrait_package": {
+      "document": "prompts/REAL_FRAME_PORTRAIT_PACKAGE.md",
+      "prompt": "prompts/real-frame-portrait.txt",
+      "review": "reviews/real-frame-portrait-package.json",
+      "preview": "outputs/identity-video-5/selected-references.jpg",
+      "approval": "PENDING"
+    },
+    "parked_cafe_handoff": {
       "images": [
         {
           "file": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose\\01-full-cafe-master.jpg",
@@ -61,33 +92,26 @@
         }
       ],
       "prompt": "prompts/other-chat-original-pose.txt",
-      "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip"
-    },
-    "continuation": {
-      "file": "CONTINUE.md",
-      "cloud_bundle_local_only": "outputs/photo-project-cloud-continuation.zip",
-      "coverage": "This photo project across chats only; no unrelated chat histories imported",
-      "accepted_embedded_core_skills": [
-        "graphify",
-        "understand"
-      ],
-      "personal_images_in_cloud_bundle": false
+      "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip",
+      "status": "Historical original-pose café pack contains superseded generated identity; do not use for new portrait"
     }
   },
   "approved_changes": {
-    "master_selection": "Original Pose (33).jpg remains photographic master; latest generated result is appearance guidance only",
-    "current_requested_pose": "Original upright right-facing head/gaze, both original hand/arm gestures near waist, original body placement and apparent camera distance",
-    "allowed_identity_edit": "Head/hair, face, ears, necessary visible neck/collar contact and small exposed background only",
-    "protected": "Original body/arms/hands, clothes, café, full framing and source pixels outside permitted head integration",
-    "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns"
+    "master_selection": "Current portrait identity authority: selected real video frames only; café master retained for parked later work",
+    "current_requested_pose": "One near-frontal head-and-shoulders portrait, relaxed closed mouth, natural eye-level perspective",
+    "allowed_identity_edit": "Whole new portrait canvas, preserving reference-supported facial proportions and natural asymmetry; no source-frame edits",
+    "protected": "Immutable source ZIP and extracted real frames; café master untouched because no café edit is included",
+    "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
+    "active_portrait_request": "New single realistic portrait from supplied real frames; faint forehead lines, mild cheek hollows, natural supported asymmetry",
+    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval"
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
     "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
-    "image_package": "ORIGINAL_POSE_REVISION_READY; bowed-head/raised-hand handoff superseded",
-    "visual_result": "User likes latest external result's appearance but rejects its pose; no claim of source-pixel preservation for that result",
-    "continuation": "READY_FOR_UNDERSTANDING_CONFIRMATION_ONLY; cloud tools and local files are not assumed available"
+    "image_package": "REAL_FRAME_PORTRAIT_PACKAGE_READY_FOR_REVIEW; NOT_APPROVED",
+    "visual_result": "No new portrait generated; user reports earlier generated identity insufficiently recognizable",
+    "continuation": "UPDATED_FOR_REAL_FRAME_PORTRAIT_APPROVAL; historical café instructions are parked"
   },
   "permissions": {
     "local_project_setup": true,
@@ -106,7 +130,7 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "PROMPT_REVISION_AND_MANUAL_HANDOFF_ONLY",
+      "current_request": "Local extraction, inspection, reference selection and complete portrait package; separate package approval pending",
       "generation_authorized_now": false,
       "automatic_retries": false,
       "personal_image_binaries_in_git": false
@@ -121,5 +145,5 @@
       "understand/SKILL.md"
     ]
   },
-  "next_action": "User supplies CONTINUE.md or its text/code ZIP to the chosen cloud chat. Astra reads supplied content, confirms the original-pose task and restrictions, ends with the required no-action note, then waits. No tool calls, generation or image transmission merely to acknowledge."
+  "next_action": "User reviews prompts/REAL_FRAME_PORTRAIT_PACKAGE.md and approves or revises the four-frame portrait package. No generation or reference transmission until explicit approval; café editing remains parked."
 }

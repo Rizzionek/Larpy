@@ -1,5 +1,7 @@
 # MYAISELF
 
+Latest task: prepare one realistic portrait from the real frames in Pictures/5.zip. Four selected frames (5, 23, 12, 16), full prompt and proposed transmissions are in prompts/REAL_FRAME_PORTRAIT_PACKAGE.md. No portrait generation/transmission yet: explicit package approval pending. The earlier generated identity sheet is superseded as identity authority. Café editing is parked. CONTINUE.md and STATE.json govern live state; older specifications below are historical.
+
 Current review context: the user likes the newest generated appearance but wants the original upright right-facing head and both original hand positions. Use the original photo as pose/scene master, the identity sheet for identity, and the latest result only as optional appearance guidance. The bowed-head/raised-hand task is superseded. STATE.json governs live permissions; prompts/other-chat-original-pose.txt is the current handoff.
 
 A separate review role in the current response; no additional model or agent. Review both user assumptions and designer claims.
