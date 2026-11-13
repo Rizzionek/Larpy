@@ -1,11 +1,11 @@
 {
   "created_at": "2026-11-13T21:56:28+00:00",
-  "scope": "This photo project across chats; latest live task is real-frame portrait package approval",
-  "source_commit_before_handoff": "2f2d150607efc33f9cc0a3bc889f7cef5c4b5c22",
+  "scope": "This photo project across chats; completed single front-smile correction, await user feedback",
+  "source_commit_before_handoff": "22426d01ef029f8f12942095f2536a540b439c97",
   "handoff": {
     "path": "CONTINUE.md",
-    "sha256": "d1d0e4e46690e46e11f799843b789f3461bf3461eb66f3778c8a9cfb06b3e4de",
-    "bytes": 151351
+    "sha256": "741b6ac6597d81aef554482e8c0f96d94a7960bb5ebc9509cf0c22d5af56fb35",
+    "bytes": 153900
   },
   "core_skill_sources": [
     {
@@ -28,20 +28,21 @@
   "error_diagnosed": false,
   "image_generation_or_transmission_this_task": false,
   "checks": {
-    "live_portrait_package_embedded_verbatim": true,
+    "live_package_embedded_verbatim": true,
     "live_state_embedded_exactly": true,
     "full_myaifself_self_prompt_embedded_verbatim": true,
     "complete_accepted_skill_appendices_retained": true,
     "final_gate_is_last": true,
-    "historically_tested_source_hashes_unchanged": true,
+    "source_dry_run_and_final_preservation_pass": true,
+    "historically_tested_compositor_source_unchanged": true,
     "cloud_zip_roundtrip_all_text_code_byte_exact": true,
     "no_images_credentials_git_metadata_or_unrelated_projects_in_cloud_zip": true
   },
   "MYAISELF": {
-    "issue": "Stale original-pose/old-identity handoff could resume the wrong task",
-    "correction": "Live file now embeds real-frame portrait package and pending approval; café parked; original real frames remain identity authority",
+    "issue": "Smiling/generated face may still differ in identity; causation unproven",
+    "correction": "Separate observed expression/integration and numeric preservation from uncertain personal likeness; wait for feedback",
     "verdict": "READY_FOR_UNDERSTANDING_TRANSFER_ONLY"
   },
-  "archive_member_count": 44,
-  "updated_at": "2026-11-13T22:14:52+00:00"
+  "archive_member_count": 55,
+  "updated_at": "2026-11-13T23:45:53+00:00"
 }

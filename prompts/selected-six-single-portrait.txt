@@ -1,0 +1,20 @@
+REFERENCE PACKAGING UPDATE: There are THREE supplied files. Each is a two-image atlas of full, unaltered real frames. File 1: A/left = frame_0:02_27f.jpeg (smiling front), B/right = frame_0:01_38f.jpeg (relaxed closed-eye front). File 2: A/left = frame_0:22_21f.jpeg and B/right = frame_0:24_27f.jpeg (left-facing profiles). File 3: A/left = frame_0:30_7f.jpeg (smiling profile), B/right = frame_0:24_29f.jpeg (left-facing profile). In the specification below, logical References 1–6 refer to those six individual frames in exactly that order. The paired layout/labels are for reference identification only: output one portrait, not a grid. No source-image pixels were resized or retouched.
+
+Create one high-quality realistic head-and-shoulders photographic portrait of the SAME PERSON in the six supplied real video frames. Use only these real frames as identity evidence; no earlier generated face is an identity reference for this portrait.
+
+Reference 1: frame_0:02_27f.jpeg — smiling frontal view, actual open eyes, brows, mouth and identity.
+Reference 2: frame_0:01_38f.jpeg — relaxed frontal view with eyes closed, actual relaxed facial proportions, forehead, lips and hairline. Do not copy closed eyes into the result.
+Reference 3: frame_0:22_21f.jpeg — near image-left profile, haircut, ear, nose, jaw and chin support.
+Reference 4: frame_0:24_27f.jpeg — softer image-left profile; supporting silhouette only.
+Reference 5: frame_0:30_7f.jpeg — smiling image-left profile, actual haircut/chin/ear and expression support.
+Reference 6: frame_0:24_29f.jpeg — supporting image-left profile, not extra unseen-side anatomy evidence.
+
+Use the presentation style of the previous six-view portraits as described here: neutral gray studio background, plain black crew-neck shirt, soft even light, gentle shadows, natural exposure/color and restrained photographic detail. Create one vertical portrait, NOT a grid or contact sheet. Keep all hair and the chin visible, with natural head-to-shoulder proportions and comfortable camera perspective. Near-frontal pose, eye-level gaze, relaxed brows, eyes naturally open and a relaxed closed mouth. Infer a neutral open-eyed expression conservatively from the smiling open-eye and relaxed closed-eye references; do not enlarge the eyes or raise the brows to copy the smile.
+
+Preserve this person's actual facial proportions, forehead height, brows, eyelid shape/spacing, nose width/projection, lips, jaw and chin. Keep the actual short textured crop, natural hairline, temple shape and tapered sides, sparse moustache and chin facial-hair patch. Do not import the earlier generated face or puffier hairstyle, add a dense beard, idealize the jaw or reshape the person into a generic portrait.
+
+Keep the small natural facial asymmetries supported by the footage, especially subtle differences in brows, eyelids and mouth corners. Do not mirror face halves or invent unevenness. Keep eyes naturally dark brown with small ordinary catchlights, without glowing amber/orange irises or brightened sclera. Match the reference-supported complexion with a natural white balance, without bleaching the skin.
+
+Keep forehead lines faint and unobtrusive, consistent with relaxed views; do not deepen or invent creases. Render cheek hollows lightly, retaining slender anatomy without sculpted concavities, dark contouring or artificial fullness. Preserve ordinary skin variation with detail appropriate to the modest-resolution video references. No invented hyper-detailed pores, plastic smoothing, beauty filter, added grain, dramatic contrast, crunchy sharpening or illustrated texture. Do not hide anatomy/likeness problems with blur or darkness.
+
+Return one convincing natural photograph of this specific person, without captions, watermarks or panels. The result is a generated interpretation, not recovered high-resolution source detail or a guarantee of exact likeness. Make one initial portrait only; no automatic variants.

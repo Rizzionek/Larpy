@@ -1,0 +1,31 @@
+{
+  "image_outputs": [
+    {
+      "artifact": "sheet-raw",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\sheet-raw.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "sha256": "9b1fc9d0465e587ebe2f25595038d27a5430a732fa25bc52459f45384f86a255"
+    },
+    {
+      "artifact": "portrait-raw",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\portrait-raw.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831"
+    }
+  ],
+  "successful_generation_calls": 2,
+  "validation_rejections_before_reference_repackaging": 2,
+  "reference_packaging": "Three pixel-exact two-frame panels; sheet master additionally transmitted for sheet only",
+  "automatic_quality_retries": 0,
+  "visual_acceptance": "User rejects standalone front likeness; requests face/expression matching approved front smile only. Raw sheet has not undergone local protected-pixel compositing."
+}

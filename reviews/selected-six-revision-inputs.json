@@ -1,0 +1,805 @@
+{
+  "selected_frames": [
+    {
+      "id": 4,
+      "archive_member": "frame_0:02_27f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/04-frame_0-02_27f.jpeg",
+      "sha256": "04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 1,
+      "archive_member": "frame_0:01_38f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/01-frame_0-01_38f.jpeg",
+      "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 15,
+      "archive_member": "frame_0:22_21f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\15-frame_0-22_21f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/15-frame_0-22_21f.jpeg",
+      "sha256": "2cc4d1becfbc74b045086e92646f5281d0528d44fe2123ad48302c083a85c7c9",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 17,
+      "archive_member": "frame_0:24_27f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\17-frame_0-24_27f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/17-frame_0-24_27f.jpeg",
+      "sha256": "2e236b96219a9febdb3d966d27d88652ad9a5347fa5d918d6100c936887bcd0b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 22,
+      "archive_member": "frame_0:30_7f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\22-frame_0-30_7f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/22-frame_0-30_7f.jpeg",
+      "sha256": "34972ad978f7705dec78d3e0700912c5f4fb871e49f7814bbfa7fdaabd37ffba",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    },
+    {
+      "id": 18,
+      "archive_member": "frame_0:24_29f.jpeg",
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\18-frame_0-24_29f.jpeg",
+      "relative_path": "assets/identity-video-5/frames/18-frame_0-24_29f.jpeg",
+      "sha256": "0c4fbfad31d4df9186dea8116d60fa4c0e6299549503f153041e22ab929ac98b",
+      "dimensions": [
+        480,
+        854
+      ],
+      "mode": "RGB",
+      "exif_orientation": null
+    }
+  ],
+  "master": {
+    "path": "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+    "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  "polygons": {
+    "top_left_head": [
+      [
+        157,
+        94
+      ],
+      [
+        194,
+        64
+      ],
+      [
+        269,
+        49
+      ],
+      [
+        338,
+        64
+      ],
+      [
+        387,
+        109
+      ],
+      [
+        406,
+        175
+      ],
+      [
+        402,
+        248
+      ],
+      [
+        371,
+        308
+      ],
+      [
+        353,
+        343
+      ],
+      [
+        382,
+        369
+      ],
+      [
+        370,
+        405
+      ],
+      [
+        319,
+        438
+      ],
+      [
+        233,
+        442
+      ],
+      [
+        217,
+        393
+      ],
+      [
+        205,
+        356
+      ],
+      [
+        190,
+        337
+      ],
+      [
+        140,
+        337
+      ],
+      [
+        119,
+        316
+      ],
+      [
+        112,
+        291
+      ],
+      [
+        118,
+        268
+      ],
+      [
+        106,
+        241
+      ],
+      [
+        100,
+        227
+      ],
+      [
+        125,
+        206
+      ],
+      [
+        140,
+        174
+      ],
+      [
+        147,
+        136
+      ]
+    ],
+    "top_front_head": [
+      [
+        676,
+        89
+      ],
+      [
+        709,
+        60
+      ],
+      [
+        763,
+        49
+      ],
+      [
+        813,
+        56
+      ],
+      [
+        846,
+        81
+      ],
+      [
+        868,
+        130
+      ],
+      [
+        869,
+        192
+      ],
+      [
+        879,
+        214
+      ],
+      [
+        878,
+        256
+      ],
+      [
+        861,
+        280
+      ],
+      [
+        854,
+        327
+      ],
+      [
+        836,
+        357
+      ],
+      [
+        838,
+        375
+      ],
+      [
+        865,
+        399
+      ],
+      [
+        837,
+        442
+      ],
+      [
+        708,
+        444
+      ],
+      [
+        683,
+        408
+      ],
+      [
+        693,
+        366
+      ],
+      [
+        688,
+        345
+      ],
+      [
+        677,
+        300
+      ],
+      [
+        661,
+        270
+      ],
+      [
+        656,
+        227
+      ],
+      [
+        662,
+        197
+      ],
+      [
+        661,
+        151
+      ]
+    ],
+    "top_right_head": [
+      [
+        1180,
+        83
+      ],
+      [
+        1226,
+        56
+      ],
+      [
+        1302,
+        46
+      ],
+      [
+        1373,
+        65
+      ],
+      [
+        1395,
+        103
+      ],
+      [
+        1407,
+        157
+      ],
+      [
+        1423,
+        200
+      ],
+      [
+        1451,
+        230
+      ],
+      [
+        1454,
+        248
+      ],
+      [
+        1436,
+        257
+      ],
+      [
+        1439,
+        275
+      ],
+      [
+        1431,
+        292
+      ],
+      [
+        1433,
+        320
+      ],
+      [
+        1413,
+        347
+      ],
+      [
+        1387,
+        355
+      ],
+      [
+        1357,
+        348
+      ],
+      [
+        1340,
+        364
+      ],
+      [
+        1345,
+        397
+      ],
+      [
+        1362,
+        430
+      ],
+      [
+        1267,
+        442
+      ],
+      [
+        1190,
+        400
+      ],
+      [
+        1201,
+        357
+      ],
+      [
+        1191,
+        326
+      ],
+      [
+        1172,
+        304
+      ],
+      [
+        1146,
+        268
+      ],
+      [
+        1136,
+        206
+      ],
+      [
+        1142,
+        144
+      ],
+      [
+        1158,
+        106
+      ]
+    ],
+    "bottom_left_hair": [
+      [
+        137,
+        593
+      ],
+      [
+        150,
+        565
+      ],
+      [
+        187,
+        538
+      ],
+      [
+        241,
+        526
+      ],
+      [
+        300,
+        533
+      ],
+      [
+        341,
+        560
+      ],
+      [
+        366,
+        605
+      ],
+      [
+        376,
+        654
+      ],
+      [
+        368,
+        704
+      ],
+      [
+        354,
+        731
+      ],
+      [
+        344,
+        727
+      ],
+      [
+        345,
+        710
+      ],
+      [
+        337,
+        690
+      ],
+      [
+        330,
+        666
+      ],
+      [
+        307,
+        655
+      ],
+      [
+        290,
+        634
+      ],
+      [
+        265,
+        614
+      ],
+      [
+        240,
+        600
+      ],
+      [
+        216,
+        592
+      ],
+      [
+        191,
+        589
+      ],
+      [
+        164,
+        597
+      ],
+      [
+        149,
+        607
+      ]
+    ],
+    "bottom_front_hair": [
+      [
+        670,
+        590
+      ],
+      [
+        700,
+        555
+      ],
+      [
+        754,
+        531
+      ],
+      [
+        802,
+        532
+      ],
+      [
+        838,
+        548
+      ],
+      [
+        862,
+        579
+      ],
+      [
+        877,
+        615
+      ],
+      [
+        879,
+        669
+      ],
+      [
+        867,
+        689
+      ],
+      [
+        853,
+        688
+      ],
+      [
+        850,
+        652
+      ],
+      [
+        840,
+        621
+      ],
+      [
+        817,
+        603
+      ],
+      [
+        785,
+        594
+      ],
+      [
+        746,
+        594
+      ],
+      [
+        714,
+        606
+      ],
+      [
+        695,
+        632
+      ],
+      [
+        690,
+        670
+      ],
+      [
+        679,
+        689
+      ],
+      [
+        663,
+        679
+      ],
+      [
+        661,
+        641
+      ]
+    ],
+    "bottom_right_hair": [
+      [
+        1166,
+        584
+      ],
+      [
+        1190,
+        552
+      ],
+      [
+        1232,
+        530
+      ],
+      [
+        1286,
+        529
+      ],
+      [
+        1338,
+        543
+      ],
+      [
+        1375,
+        570
+      ],
+      [
+        1397,
+        599
+      ],
+      [
+        1400,
+        617
+      ],
+      [
+        1384,
+        620
+      ],
+      [
+        1361,
+        609
+      ],
+      [
+        1335,
+        607
+      ],
+      [
+        1317,
+        619
+      ],
+      [
+        1301,
+        639
+      ],
+      [
+        1279,
+        664
+      ],
+      [
+        1260,
+        689
+      ],
+      [
+        1243,
+        699
+      ],
+      [
+        1220,
+        697
+      ],
+      [
+        1208,
+        688
+      ],
+      [
+        1200,
+        696
+      ],
+      [
+        1190,
+        709
+      ],
+      [
+        1177,
+        720
+      ],
+      [
+        1160,
+        704
+      ],
+      [
+        1148,
+        672
+      ],
+      [
+        1147,
+        629
+      ]
+    ]
+  },
+  "bottom_iris_ellipses": [
+    [
+      187,
+      675,
+      201,
+      687
+    ],
+    [
+      140,
+      678,
+      147,
+      687
+    ],
+    [
+      719,
+      673,
+      733,
+      686
+    ],
+    [
+      798,
+      673,
+      812,
+      686
+    ],
+    [
+      1351,
+      689,
+      1365,
+      701
+    ],
+    [
+      1399,
+      684,
+      1407,
+      695
+    ]
+  ],
+  "boundary": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\sheet-edit-boundary.png",
+  "permitted_pixels": 326277,
+  "protected_pixels": 1246587,
+  "model_reference_transmissions": {
+    "sheet": [
+      "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-1.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-2.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-3.png"
+    ],
+    "single_portrait": [
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-1.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-2.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-3.png"
+    ]
+  },
+  "method": "Full candidate registration check, candidate-only size alignment if aspect and landmarks match; existing tested bounded composite, separate local iris-tone adjustment within ellipses, verify against original sheet. No source resizing.",
+  "source_dry_run": {
+    "preservation_pass": true,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "protected_pixels": 1246587,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+    "edited_sha256": "b1904e26dc0b8144451ded76f745ffcd6e5a4bb189ac2b34891733fac5268a4f",
+    "boundary_sha256": "a0964da746397844518c821eec948a3ad25807d8721bff8e7ec67493c53c8311",
+    "inputs_unchanged": true,
+    "candidate_sha256": "b1904e26dc0b8144451ded76f745ffcd6e5a4bb189ac2b34891733fac5268a4f",
+    "blend_sha256": "7faedb76184b21fb3e3df220156b025f6472407991aac79b21836cb7606cd67a",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      1536,
+      1024
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "automatic_retries": false,
+  "generation_calls_completed": 0,
+  "top_head_boundary_margin_pixels": 4,
+  "reference_file_limit_discovered": 5,
+  "input_validation_failures": [
+    {
+      "output": "sheet",
+      "error": "referenced_image_paths must contain at most 5 paths",
+      "images_returned": 0
+    },
+    {
+      "output": "single_portrait",
+      "error": "referenced_image_paths must contain at most 5 paths",
+      "images_returned": 0
+    }
+  ],
+  "packaging_correction": "Six full frames copied pixel-exact into three 960x882 two-frame panels, with a 28px label strip outside source pixels. All paired image regions verified decoded-equal to original extracted frames.",
+  "model_reference_transmissions_before_packaging_change": {
+    "sheet": [
+      "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\15-frame_0-22_21f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\17-frame_0-24_27f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\22-frame_0-30_7f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\18-frame_0-24_29f.jpeg"
+    ],
+    "single_portrait": [
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\15-frame_0-22_21f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\17-frame_0-24_27f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\22-frame_0-30_7f.jpeg",
+      "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\18-frame_0-24_29f.jpeg"
+    ]
+  },
+  "paired_reference_sha256": {
+    "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-1.png": "1483607fe483a079f18db8bd75859e98d8575dbaf25d686587ca1402630e2fec",
+    "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-2.png": "6f172df77223d3fa9cf9472dab70560432d49de143d26c00b02eb2da3df53707",
+    "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\exact-reference-pair-3.png": "e917d6ea160a1f4a8048b052e5ecb2197d11e6c029f62842fd027494ef4ba5ff"
+  }
+}

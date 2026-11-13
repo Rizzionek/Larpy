@@ -1,5 +1,5 @@
 {
-  "current_task": "Prepare realistic single portrait from 25 supplied real video frames; four selected references and complete package await separate image approval",
+  "current_task": "Requested second-image correction completed: standalone frontal smile composite ready for user likeness review; no other image changes",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -16,10 +16,12 @@
       "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
       "manifest": "reviews/identity-video-5-inputs.json",
       "selected_reference_ids": [
-        5,
-        23,
-        12,
-        16
+        4,
+        1,
+        15,
+        17,
+        22,
+        18
       ],
       "role": "Real user video frames: current identity authority; no approved new portrait yet"
     },
@@ -62,11 +64,10 @@
       "status": "Superseded as identity authority: user reports insufficient likeness; do not use for this portrait"
     },
     "portrait_package": {
-      "document": "prompts/REAL_FRAME_PORTRAIT_PACKAGE.md",
-      "prompt": "prompts/real-frame-portrait.txt",
-      "review": "reviews/real-frame-portrait-package.json",
-      "preview": "outputs/identity-video-5/selected-references.jpg",
-      "approval": "PENDING"
+      "document": "prompts/FRONT_SMILE_CORRECTION_PACKAGE.md",
+      "prompt": "prompts/front-smile-portrait-correction.txt",
+      "review": "reviews/front-smile-correction-inputs.json",
+      "approval": "USER_REQUESTED_THIS_SINGLE_CORRECTION"
     },
     "parked_cafe_handoff": {
       "images": [
@@ -94,24 +95,73 @@
       "prompt": "prompts/other-chat-original-pose.txt",
       "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip",
       "status": "Historical original-pose café pack contains superseded generated identity; do not use for new portrait"
+    },
+    "front_smile_references": [
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\portrait-raw.png",
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\approved-front-smile-reference.png",
+        "dimensions": [
+          500,
+          448
+        ],
+        "sha256": "9ebef8f80bbf1a0d11f8d3b64c64a9deb4b2373c7da48c4367c839ce59a0c1ac"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+        "dimensions": [
+          480,
+          854
+        ],
+        "sha256": "04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+        "dimensions": [
+          480,
+          854
+        ],
+        "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e"
+      }
+    ],
+    "final_portrait": {
+      "path": "outputs/front-smile-correction/portrait-front-smile.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0",
+      "method": "One requested image-tool correction plus bounded local composite; original exterior pixels retained",
+      "verdict": "READY_FOR_USER_LIKENESS_REVIEW; no guarantee of exact likeness"
     }
   },
   "approved_changes": {
-    "master_selection": "Current portrait identity authority: selected real video frames only; café master retained for parked later work",
-    "current_requested_pose": "One near-frontal head-and-shoulders portrait, relaxed closed mouth, natural eye-level perspective",
-    "allowed_identity_edit": "Whole new portrait canvas, preserving reference-supported facial proportions and natural asymmetry; no source-frame edits",
-    "protected": "Immutable source ZIP and extracted real frames; café master untouched because no café edit is included",
+    "master_selection": "Preceding standalone portrait was the compositing master for this correction; real frames remain appearance evidence; café master untouched",
+    "current_requested_pose": "Keep frontal portrait position; natural smile from selected archive example and approved front-smile panel",
+    "allowed_identity_edit": "Completed central face and immediate jaw transition only, using recorded hard boundary and interior blend",
+    "protected": "All 1,229,183 portrait pixels outside the face boundary; all reference media and other images unchanged",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "New single realistic portrait from supplied real frames; faint forehead lines, mild cheek hollows, natural supported asymmetry",
-    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval"
+    "active_portrait_request": "Completed single face/smile correction based on approved FRONT SMILE and archive smile frame; deliberate added asymmetry withdrawn",
+    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval",
+    "active_scope": "Only central face/expression and immediate jaw integration of portrait-raw.png; no deliberate added asymmetry. Other images unchanged.",
+    "earlier_portrait_and_sheet_scope": {
+      "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
+      "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
+    }
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
-    "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
-    "image_package": "REAL_FRAME_PORTRAIT_PACKAGE_READY_FOR_REVIEW; NOT_APPROVED",
-    "visual_result": "No new portrait generated; user reports earlier generated identity insufficiently recognizable",
-    "continuation": "UPDATED_FOR_REAL_FRAME_PORTRAIT_APPROVAL; historical café instructions are parked"
+    "preservation": "FRONT_SMILE_COMPOSITE_PASS: original 1086x1448; zero changed pixels outside boundary; all inputs unchanged",
+    "image_package": "ONE_REQUESTED_CORRECTION_EXECUTED; no further generation approved",
+    "visual_result": "Designer found no obvious critical integration/anatomy defect; exact personal likeness remains for user review",
+    "continuation": "UPDATED_FOR_COMPLETED_FRONT_SMILE_CORRECTION_AND_WAIT"
   },
   "permissions": {
     "local_project_setup": true,
@@ -130,8 +180,9 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Local extraction, inspection, reference selection and complete portrait package; separate package approval pending",
+      "current_request": "One explicitly requested front-smile correction completed",
       "generation_authorized_now": false,
+      "requested_call_consumed": 1,
       "automatic_retries": false,
       "personal_image_binaries_in_git": false
     },
@@ -145,5 +196,5 @@
       "understand/SKILL.md"
     ]
   },
-  "next_action": "User reviews prompts/REAL_FRAME_PORTRAIT_PACKAGE.md and approves or revises the four-frame portrait package. No generation or reference transmission until explicit approval; café editing remains parked."
+  "next_action": "Present the corrected standalone portrait and wait for user feedback. Do not change the sheet, other images or café task, and do not generate again without a new request."
 }

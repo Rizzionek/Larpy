@@ -1,0 +1,28 @@
+{
+  "one_requested_generation": true,
+  "references": "reviews/front-smile-correction-inputs.json",
+  "actual_output": {
+    "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\front-smile-correction\\candidate.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "f1523ffe155e28885e269d129dd08e0fa9c17efb553968fc1073701900eb915f"
+  },
+  "automatic_retries": 0,
+  "visual_verdict": "Designer inspected full frame and native forehead/jaw boundaries; no obvious critical defect; ready for user likeness review",
+  "final_composite": {
+    "path": "outputs/front-smile-correction/portrait-front-smile.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "sha256": "95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0",
+    "method": "One requested image-tool correction plus bounded local composite; original exterior pixels retained",
+    "verdict": "READY_FOR_USER_LIKENESS_REVIEW; no guarantee of exact likeness"
+  },
+  "preservation_report": "reviews/front-smile-correction-preservation.json",
+  "protected_pixels": 1229183,
+  "outside_changed_pixels": 0
+}

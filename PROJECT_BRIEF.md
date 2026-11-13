@@ -1,5 +1,7 @@
 # Precise Personal Photo Editing
 
+Latest result: the requested correction to the second generated image is complete. Standalone portrait outputs/front-smile-correction/portrait-front-smile.png now has a natural front smile guided by the approved FRONT SMILE panel and real archive frame_0:02_27f.jpeg. Bounded compositing verified zero changed pixels outside the face region (1,229,183 protected; 1086 x 1448). Ready for user likeness review, not a guarantee of identity. Deliberate added asymmetry withdrawn; its role in the earlier mismatch is unproven. No other images changed in this correction. Current evidence: reviews/front-smile-correction-review.md. CONTINUE.md and STATE.json govern live state; older proposals below are historical.
+
 Latest task: prepare one realistic portrait from the real frames in Pictures/5.zip. Four selected frames (5, 23, 12, 16), full prompt and proposed transmissions are in prompts/REAL_FRAME_PORTRAIT_PACKAGE.md. No portrait generation/transmission yet: explicit package approval pending. The earlier generated identity sheet is superseded as identity authority. Café editing is parked. CONTINUE.md and STATE.json govern live state; older specifications below are historical.
 
 ## Latest request: original-pose revision

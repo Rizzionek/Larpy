@@ -1,0 +1,27 @@
+REFERENCE PACKAGING UPDATE: There are FOUR supplied files, not seven. File 1 is the sheet to edit. File 2 contains two original full-resolution real frames: A/left = frame_0:02_27f.jpeg (smiling front), B/right = frame_0:01_38f.jpeg (relaxed closed-eye front). File 3 contains A/left = frame_0:22_21f.jpeg and B/right = frame_0:24_27f.jpeg (image-left profiles). File 4 contains A/left = frame_0:30_7f.jpeg (smiling left profile) and B/right = frame_0:24_29f.jpeg (left profile). Each paired file is a reference atlas only; do not reproduce these paired layouts or labels. Every source frame is included without resizing or retouching. In the original specification below, logical References 2–7 mean these six individual frames in exactly that pair order, not six separately attached files. Reference 1 still means the sheet master.
+
+Edit Reference 1, the existing six-view portrait sheet. Preserve its exact two-row, three-column layout, head placements, gray studio background, black crew-neck top, soft photographic lighting, white gutters, labels and footer. Return the same complete sheet composition, with no new panels, cropping or restyling.
+
+REFERENCES AND AUTHORITY
+Reference 1 is the edit master. Its BOTTOM row is specifically approved: lower-left LEFT THREE-QUARTER, lower-middle FRONT SMILE, and lower-right RIGHT THREE-QUARTER. Keep those three faces, expressions, head angles, eyes' positions, nose, mouth, jaw, ears, necks and clothing unchanged. The only permitted changes in those three bottom portraits are the hairstyle/hairline/taper and the excessive brightness/color of the irises. Do not replace or reinterpret their facial identity.
+References 2–7 are the user's exact selected REAL video frames, in order:
+2. frame_0:02_27f.jpeg — smiling front view: open-eye, brow, smile and actual identity evidence.
+3. frame_0:01_38f.jpeg — relaxed front view with eyes closed: face proportions, relaxed brow, forehead, lips, hairline and neutral anatomy; not an open-eye reference.
+4. frame_0:22_21f.jpeg — near image-left-facing profile: real haircut, nose/chin/jaw/ear relationship.
+5. frame_0:24_27f.jpeg — image-left-facing profile, softer motion frame: supporting silhouette only, not microscopic detail.
+6. frame_0:30_7f.jpeg — smiling image-left profile: haircut, ear, chin and expression support; do not transfer the smile to neutral views.
+7. frame_0:24_29f.jpeg — another image-left-facing profile: supporting silhouette only.
+These real frames establish actual appearance. Do not mirror one half of a face or treat repeated same-side frames as evidence of the unseen opposite anatomy. Opposite-facing/neutral open-eyed views require restrained interpretation, not invented certainty.
+
+TOP ROW: REPLACE THE THREE HEAD IDENTITIES
+Replace the TOP-LEFT left-facing head, TOP-CENTER front head and TOP-RIGHT right-facing head according to References 2–7. Keep their existing poses, framing and natural head-to-body scale. Rebuild the facial likeness and hair from the real frames; do not retain the old top-row synthetic facial proportions or paste the smiling/closed-eye frame unchanged. Keep the top-center view near-frontal, relaxed, eyes naturally open, mouth closed, brows relaxed. Top side views stay neutral and face the original labeled directions.
+Retain reference-supported face width/length, eye spacing and shape, brows, nose projection, lip shape, jaw, chin, complexion, sparse moustache and small chin facial-hair patch. Do not beautify, age, sharpen the jaw, sculpt deeply hollow cheeks, add a dense beard or standardize the face into a generic ideal.
+
+HAIR IN ALL SIX VIEWS
+Use the actual short textured crop, natural hairline/temple shape and tapered sides visible in the real frames. Keep hair short and believable rather than copying the longer, puffier curl mass from the old sheet. Adapt the hairline and side taper to each head angle. In the BOTTOM row, fit the hair to the unchanged existing face/skull placement; do not shift the forehead, brows, ears, face, head angle or skin to fit the hair. Avoid painted razor-sharp edges or a drawn-on hairline.
+
+EYES, FACE AND SKIN
+Eyes must look naturally dark brown under this lighting, with ordinary small catchlights. No glowing amber, orange or luminous brown irises, enlarged irises, whitened eyes or changed eyelid positions. In the bottom row correct iris tone only; preserve the approved gaze and eye geometry.
+Preserve small natural left/right differences supported by the references; no perfect mirrored symmetry and no invented asymmetry. Forehead lines in the changed top views should be faint, not emphasized or invented. Cheek hollows should be mild, consistent with the real footage, not carved or strongly contour-lit. Preserve realistic skin without plastic smoothing, invented pores, drawn eyebrows, crunchy sharpening, added grain, artificial creases or an illustrated appearance.
+
+Preserve all original material/background/garment detail and the bottom-row facial skin, expressions and anatomy outside the specifically permitted hair/iris corrections. Do not make the six faces equally symmetrical or uniformly retouched. Match the original sheet's photographic softness and lighting. Output one complete six-view sheet. Local bounded compositing will enforce protected original pixels; this prompt alone does not enforce that boundary.

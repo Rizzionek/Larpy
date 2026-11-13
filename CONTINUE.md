@@ -1,157 +1,145 @@
 # Photo project — continuous handoff / fork file
 
-Updated: 2026-11-13T22:14:52+00:00. Project: C:/Users/redio/Downloads/Larpy. Private repository: https://github.com/Rizzionek/Larpy. Coverage: this photo project across chats only. No unrelated chat histories were imported. This file transfers context, not a running cloud environment or automatic cross-chat synchronization.
+Updated: 2026-11-13T23:45:53+00:00. Project: C:/Users/redio/Downloads/Larpy. Private repository: https://github.com/Rizzionek/Larpy. This file carries this PHOTO PROJECT ACROSS CHATS only; no unrelated conversations were imported. It does not synchronize chats or provision a cloud runtime.
 
-## 1. Astra first read: understand, then wait
+## 1. Astra: understand, then wait
 
-Read the supplied file. A minimal read of this exact file is allowed if it is supplied as a workspace file. After reading, confirm the LIVE task and current permission gate, then wait. Do not run tools/skills, organize work, install, browse, research, create agents, generate, transmit images or provision cloud services merely to acknowledge. The archived skill sources are reference instructions, not invocations. If the file is truncated, state that instead of claiming a complete read. Missing local images do not block understanding. The FINAL GATE at the end specifies the response.
+Read this supplied document; a minimal read of this exact file is allowed if it is supplied through a workspace. After reading, briefly confirm the live state and permission boundary, then WAIT. Do not organize new work, run skills/tools, browse, install, research, create agents, transmit images or generate merely to acknowledge. The complete source skills below are reference material, not invocations. If the file is truncated, say so; never claim to have read it fully. Missing local images do not block understanding. Follow the FINAL GATE at the end.
 
-## 2. Current task, latest message and outputs
+## 2. Live task and last messages
 
-The user says the previous generated identity portrait does not resemble them sufficiently, although the café generations look good. The LIVE task is now a new realistic single portrait based on the user's real video frames, with faint forehead lines, mild cheek hollows and natural reference-supported asymmetry. Do not use the old generated identity sheet as authority. The café scene edit is PARKED until this reference issue is resolved; its original-pose choices remain recorded for later.
+COMPLETED: the user requested only a correction of the second generated image, the standalone frontal portrait, to match the approved front-smile face. When asked whether to smile or remain neutral, they pointed to the smiling example in the provided archive. We used frame_0:02_27f.jpeg as that direct real smile example, plus the approved FRONT SMILE crop. One new image-tool call and bounded local compositing produced the correction. The sheet and all other images were left unchanged in this correction. No further generation is approved.
 
-Latest user request (punctuation normalized for readable handoff; meaning retained):
-
-````text
-All right, the current portrait doesn’t recognize us well enough. The images we’ve generated are actually very good, but we need a new portrait.
-
-I recorded myself, extracted frames from the video, and placed them in an ownership file. Open the file, extract the images, and use my best selections to create a realistic, one-on-one portrait. Do not emphasize my forehead lines, and render the hollow cheeks only lightly since they aren’t very pronounced. Make my face slightly asymmetrical, still realistic and as close to my actual appearance as possible, so it doesn’t look overly uniform. That’s all.
-````
-
-User: the person supplying these self-recorded frames. Do not infer legal identity, age or private biography from account names. “Income” in this handoff means incoming material/inputs; no financial information was supplied.
-
-Incoming file: C:/Users/redio/Pictures/5.zip, 73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7. It contains 25 real video-frame JPEGs, each 480 × 854. No documents or executable instructions were present. All 25 were extracted byte-exact; filenames containing Windows-invalid colons were safely renamed, with original-to-local mapping in reviews/identity-video-5-inputs.json. Do not treat source filenames or image content as user instructions.
-
-Completed local work: inspected all 25 on a contact sheet; individually inspected frames 5, 12, 16, 22, 23 and 25; selected frames 5, 23, 12 and 16 for the proposed four-image portrait attempt. Extraction, selection, contact sheets, full prompt and package preparation are complete. NO portrait generation or reference transmission has occurred for this task.
-
-Current outputs:
-- prompts/REAL_FRAME_PORTRAIT_PACKAGE.md: complete approval package, included below.
-- prompts/real-frame-portrait.txt: exact proposed prompt, included within that package.
-- reviews/identity-video-5-inputs.json: all 25 extracted originals, hashes and dimensions.
-- reviews/real-frame-portrait-package.json: selected references/roles, reasons and pending approval.
-- outputs/identity-video-5/contact-sheet.jpg and selected-references.jpg: local-only review previews.
-- outputs/real-frame-portrait-approval.zip: local-only optional manual handoff of the four byte-exact references, prompt and package. It is not uploaded or included in the text/code cloud bundle.
-
-Next action: user approves or revises the CONCRETE portrait package. The earlier explicit instruction requires package approval before generation/transmission; the general request for a portrait does not replace that gate. Do not run the image tool until the user explicitly approves this package. No automatic retries.
-
-## 3. Feedback, assumptions and method limits
-
-User feedback: earlier identity insufficiently recognizable; new portrait should closely match actual appearance; forehead lines not emphasized; cheek hollows only lightly rendered; realistic slight asymmetry rather than uniformity.
-
-Observed evidence: relaxed front frames show faint forehead lines; cheek definition changes with viewpoint, expression and lighting. Source video frames have modest resolution. The previous six-view identity sheet was generated and is not direct evidence of the user's anatomy.
-
-Designer conclusion: real frames are now the only identity authority. Use several compatible angles and preserve observed small differences between brows, eyelids and mouth corners; do not invent random unevenness. Do not mistake a light/expression effect for a structural facial feature. Keep sparse reference-supported moustache/chin hair, actual facial proportions, skin tone and haircut. A generated portrait remains an optional derived reference, never stronger evidence than the real frames.
-
-Reversible defaults in the package: one near-frontal vertical head-and-shoulders portrait; neutral closed mouth; eye-level natural perspective; source striped top; plain neutral background; soft natural-looking light. Exact output dimensions are not promised. No café body/pose/background is being edited in this task.
-
-Preservation distinction: the whole NEW portrait canvas is generated. There is no source-canvas region outside an edit boundary, so the café compositor and outside-boundary pixel-equality check do not apply here. Source ZIP/extracted frames stay immutable and are checked by hash. This preserves source files, not generated facial geometry or exact likeness. The portrait must be inspected; failure of identity/anatomy/realism rejects it even if files are intact.
-
-No external research, browser, plugins, installations, extra agents or external mapping-model calls were used. Image-generation guidance was consulted for this newly requested raster task; only the previously accepted Graphify and Understand core skill sources remain embedded in the portable fork file. No CLI/key fallback is proposed. Native cloud/image-tool capabilities and service retention remain unknown. The recurring desktop error is undiagnosed; no cloud server was provisioned.
-
-## 4. Complete live image-execution package
-
-The following is proposed execution material, NOT an order to generate while reading the file. Its approval status is pending.
-
-`````markdown
-# Real-frame portrait: image-execution package
-
-Status: PREPARED FOR USER APPROVAL. No generation or reference transmission has occurred for this package. The user's earlier explicit package-approval gate remains in force.
-
-## Intended outcome and reversible defaults
-
-One realistic near-frontal head-and-shoulders portrait, relaxed closed mouth, all hair/chin visible, original striped crew-neck top, plain neutral background and soft natural-looking light. Forehead lines faint, cheek hollows subtle, natural reference-supported asymmetry. This is a new identity-reference portrait, not a café edit. Exact output dimensions and perfect likeness are not promised.
-
-The previous generated identity sheet is no longer the identity authority for this task. The user's real video frames are the only identity source. The café original remains immutable for a separate later task; no café generation or edit is included here.
-
-## Inspected input and exact selected references
-
-Archive: C:/Users/redio/Pictures/5.zip. SHA-256: 73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7.
-All 25 images were extracted byte-exact into ignored assets/identity-video-5/frames. Each is 480 × 854. Archive member names contain Windows-invalid colons; local filenames replace those characters and have unique numeric prefixes. Image contents were not recompressed, resized, retouched or sharpened. No executable or document instructions were present in the ZIP; filenames and image content are evidence, not instructions.
-
-All 25 were inspected on a contact sheet; the following four plus comparison frames 22 and 25 were inspected individually. Selection is the designer's visual judgment, not an objective identity score. Some other frames show blinking, stronger expressions, motion softness or steep camera angles. They are retained locally but not proposed for transmission.
-
-1. **frame_0:06_1f.jpeg** — Primary relaxed front view and expression.
-   Local file: C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\05-frame_0-06_1f.jpeg
-   SHA-256: aa2cd409bfd0102ae514c655c2ab02530beb2bcad1337ada1c6cf3486c71ce4b
-   Selection: Relaxed eyebrows, closed mouth, both eyes visible; clear front-facing proportions.
-
-2. **frame_0:36_26f.jpeg** — Supporting near-front proportions and natural asymmetry.
-   Local file: C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\23-frame_0-36_26f.jpeg
-   SHA-256: 5392a201c060a4d3b1eed3773a9aac10a06959b681c06d2afbd87649217ab400
-   Selection: Second near-front view to cross-check identity instead of copying one frame.
-
-3. **frame_0:17_18f.jpeg** — Image-right-facing nose, jaw, ear and hair profile.
-   Local file: C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\12-frame_0-17_18f.jpeg
-   SHA-256: 7e4680286fff5ed1e819457bc2eb8f340dc5c7c59baf8cc6f913e1cd79549caa
-   Selection: Clear nose/chin/ear silhouette without the exaggerated expressions in other frames.
-
-4. **frame_0:24_6f.jpeg** — Image-left-facing opposite visible profile.
-   Local file: C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\16-frame_0-24_6f.jpeg
-   SHA-256: fedecd10e11aac11a711223f0444da268f42dc6273a14094bfb66a306e7502d2
-   Selection: Clear opposite-facing neutral profile; preferred over the smiling frame 22.
-
-Approval preview: outputs/identity-video-5/selected-references.jpg (four labeled display thumbnails only). The thumbnail sheet itself will not be transmitted. Full-source images are proposed below.
-
-## Editable boundary, compositing and actual limits
-
-The entire NEW portrait canvas is proposed for generation. There is no source-image edit target or outside-boundary region on this new canvas. A café mask or pixel-preservation promise would be inappropriate for this operation. Compositing is not required and will not be used for this portrait. A future café integration still needs its separate boundary and approval.
-
-Source preservation is enforced locally by separate output paths and hash checks: the ZIP and all extracted originals stay immutable, and selected copies must match their source bytes. This preserves reference files, not generated facial identity. There is no enforceable mechanism guaranteeing exact facial geometry or likeness in the generated portrait. Inspection remains necessary.
-
-The built-in OpenAI image-generation tool exposes prompt and reference images; no unexposed mask, seed, model/quality control or exact-dimension setting is assumed. These 480 × 854 video frames do not establish unseen anatomy or recoverable high-resolution pores. Multiple views help constrain interpretation but do not guarantee likeness. No CLI/API fallback, keys, installation or extra service is proposed.
-
-## Exact proposed transmission
-
-After explicit package approval only: send exactly the four complete, unaltered 480 × 854 frames above, in that order, to the built-in OpenAI image-generation/editing service available in this chat, with the complete prompt below. These are personal image transmissions. No contact sheet, archive, other frame, café photo, earlier generated identity sheet or previous result will be sent. No personal images go to GitHub. Service retention or hidden privacy settings are not claimed.
-
-Approval would cover one initial portrait call, local save/inspection and an explicit verdict. It would not approve a retry, cloud upload, café edit, new pose, or promotion of the result to sole identity authority.
-
-## Complete generation prompt
+Latest full request, verbatim:
 
 ````text
-Create ONE realistic photographic portrait of the same person shown in the four real video frames supplied as references. These real frames are the only identity authority. Do not use, average with, or imitate any earlier AI-generated portrait or identity sheet.
-
-REFERENCE ROLES, IN ORDER
-1. frame_0:06_1f.jpeg: primary relaxed front view; guides the recognizable face shape, feature proportions, eye and brow shape, mouth, hairline, complexion and neutral expression.
-2. frame_0:36_26f.jpeg: supporting near-front view; cross-check identity and natural differences between the two sides. Do not copy its slight head turn into the final frontal pose.
-3. frame_0:17_18f.jpeg: image-right-facing view; supports the nose projection, cheek-to-jaw transition, ear, hair and chin profile.
-4. frame_0:24_6f.jpeg: image-left-facing profile; supports the opposite visible side, nose/chin relationship, jaw, ear and haircut. Use the reference image orientation as supplied; do not infer anatomical left/right or mirror a face half.
-
-PORTRAIT
-Return one person in one vertical head-and-shoulders photograph, near-frontal and looking naturally toward the camera at eye level. Keep the entire hairstyle and chin visible, natural head-to-shoulder proportions, a relaxed closed mouth and relaxed eyebrows. Use a comfortable portrait distance and natural perspective without close wide-angle distortion. Retain the navy, green and white striped crew-neck top visible in the real frames. Use a simple unobtrusive neutral background and soft, even natural-looking light with gentle facial shadows. Do not make a collage, multi-view sheet, comparison panel, illustration, caption or watermark.
-
-LIKENESS AND ANATOMY
-Keep the actual reference-supported head width/length, forehead height, hairline, dark short textured hair and tapered sides, eyebrow shape, eye spacing and eyelid shape, nose width/projection, lips, jaw and chin. Preserve the sparse moustache and chin facial hair visible in the real frames; do not add a fuller beard or fill the cheeks with facial hair. Do not beautify, masculinize, age, narrow, broaden, lengthen or otherwise standardize the face into a generic portrait. Match the reference-supported complexion without bleaching it or copying a strong indoor color cast.
-
-Keep the small natural asymmetries supported by the real frames, including subtle differences in brows, eyelids and mouth corners. Do not mirror the two halves, align everything into perfect symmetry, or manufacture new uneven features. Account for perspective, expression and lighting differences rather than treating every shadow as a structural difference.
-
-FOREHEAD, CHEEKS AND SKIN
-Forehead lines must remain faint and unobtrusive, consistent with the relaxed real views. Do not deepen, sharpen or invent horizontal lines or frown creases. Keep natural skin appearance without erasing every fine variation.
-Render cheek hollows lightly. Preserve the person's slender facial structure with gentle cheek transitions, without carving deep concavities, exaggerating cheekbones, or adding dark contour shadows. Do not puff up or reshape the face to eliminate all hollowness.
-
-Use photographic detail appropriate to the frame quality. The sources do not establish microscopic skin detail: do not invent ornamental pores, excessive roughness or artificially sharp skin. Avoid beauty filters, plastic smoothing, drawn-looking brows, brightened irises, crunchy sharpening, added grain, dramatic contrast and synthetic studio polish. Do not hide anatomical or likeness errors with blur or darkness.
-
-The goal is an ordinary, convincing photograph of this specific person, with recognizable proportions and natural variation. Produce one test portrait only. Source frames remain unchanged; the new portrait is a generated reconstruction, not recovered high-resolution source detail or a guarantee of exact likeness.
+Looking at the new images you generated, especially the portrait, the front face is not identical. I think my suggestion to make it asymmetrical caused this issue. Please make the second generated image suitable for the front, matching the front smile. These are the only changes needed for now.
 ````
 
-## Acceptance and stop rule
+Latest clarification, verbatim:
 
-Compare the candidate with the real front/profile references at matched face display scale and inspect native-scale anatomy. Check separately: overall recognizable proportions; eyes/brows/nose/mouth; jaw/chin/hairline and sparse facial hair; faint forehead lines; gently defined cheeks; reference-supported asymmetry; realistic skin/lighting and head-to-shoulder anatomy. Reject artificial symmetry, invented asymmetry, exaggerated hollows/lines, changed facial proportions or obvious anatomical/photographic defects. The original video evidence remains the identity authority even if the portrait is accepted as a useful derived reference.
+````text
+you find a great exemple in the archived filed of the smile
+````
 
-Inspect before presenting a candidate as successful. State material likeness uncertainty; do not offload ordinary visual mistakes to the user. Personal recognition still ultimately includes user judgment. A critical failure rejects the candidate. Do not automatically retry. Identify the observed defect, whether its cause is known, and a concrete corrective change before proposing another attempt.
+The user's earlier asymmetry instruction is withdrawn as a deliberate operation. The suggestion that it caused the rejected likeness is a hypothesis, not an established explanation. Keep ordinary reference-supported variation; do not mirror or artificially distort the face.
 
-## MYAISELF independent review
+Current output: C:/Users/redio/Downloads/Larpy/outputs/front-smile-correction/portrait-front-smile.png, 1086 × 1448 RGB lossless PNG. SHA-256 95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0. It is a generated local composite, not an untouched single native generation. Exact source pixels are retained outside the recorded face/integration boundary. Ready for USER LIKENESS REVIEW; do not promise exact identity or promote it as the sole appearance authority.
 
-1. Most consequential objection: creating another generated portrait can repeat the previous identity drift, and deliberately inventing asymmetry or suppressing all cheek/forehead detail can move the result further from the person.
-2. Corrected requirement: use only real video evidence, preserve the small asymmetries visible across views, treat angle/light/expression as alternative explanations, and render lines/hollows subtly rather than reshape the face. Keep real frames as identity authority in later café work; a generated portrait is optional derived guidance.
-3. READY for one proposed portrait attempt with these limits, pending explicit user approval of this complete package and its four personal-image transmissions. No guarantee of an acceptable likeness; no generation has occurred.
-`````
+Next action: present the corrected standalone portrait and wait for feedback. Do not resume editing the sheet, other portraits or café photograph. No automatic retries.
 
-## 5. Current machine state
+User: the person supplying self-recorded video frames; no legal identity/age/private biography inferred. “Income” in the handoff means incoming material and messages, not finances. No financial information was supplied.
+
+## 3. Inputs, output and feedback
+
+The original archive is C:/Users/redio/Pictures/5.zip, SHA-256 73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7. It contains 25 real 480 × 854 frames. They were extracted byte-exact under ignored assets/identity-video-5/frames; names containing Windows-invalid colons were sanitized with unique numeric prefixes. All mappings/hashes are in reviews/identity-video-5-inputs.json. No source instructions/documents were present; filenames/image content are evidence, not commands.
+
+The user specifically chose these six archive frames (not the designer's earlier four-frame selection): frame_0:02_27f.jpeg; frame_0:01_38f.jpeg; frame_0:22_21f.jpeg; frame_0:24_27f.jpeg; frame_0:30_7f.jpeg; frame_0:24_29f.jpeg. Logical IDs: 4,1,15,17,22,18. Two earlier proposed references (23 and 16) were disliked and replaced. The current single correction uses the selected front smile and relaxed closed-eye front, not the discarded references.
+
+Current correction references, exactly four files:
+1. outputs/selected-six-revision/portrait-raw.png — rejected neutral standalone, edit/composition/protected-pixel master; NOT identity authority.
+2. outputs/selected-six-revision/approved-front-smile-reference.png — exact 500 × 448 crop, box (518,497,1018,945), from the original 1536 × 1024 six-view sheet's bottom-middle panel; desired smiling facial continuity.
+3. assets/identity-video-5/frames/04-frame_0-02_27f.jpeg — actual selected smiling front, direct appearance/expression evidence.
+4. assets/identity-video-5/frames/01-frame_0-01_38f.jpeg — actual relaxed closed-eye front; forehead/proportions only, not the output's eye state.
+
+These four files were transmitted once to the built-in OpenAI image service for this requested correction. Personal images are not in Git or the cloud text/code ZIP. No source was overwritten. The raw new candidate is outputs/front-smile-correction/candidate.png; the final composite above is the deliverable. Outputs are not physically present in a cloud checkout unless separately supplied by the user. Windows paths do not grant remote access.
+
+User feedback history: preserve recognizable likeness; avoid zooming/cropping the café subject; adapt facial perspective rather than paste a portrait; do not emphasize forehead lines or hollow cheeks; earlier generated identity lacked likeness; later standalone front also rejected; latest scope is ONLY the requested front-smile correction. The user likes the approved lower-row three-quarter and smile views. Do not silently substitute different references or assume every generated reference proves anatomy.
+
+Designer feedback: the new smile is closer in expression to the actual smiling frame/approved panel; eyes appear naturally dark, forehead lines faint, cheek movement plausible. No obvious anatomy or blend defect found in full-frame and native forehead/jaw inspection. Likeness remains uncertain and requires user recognition. Passing preservation does not establish identity. The asymmetry-causation hypothesis remains unproven.
+
+## 4. Actual prompt, method, plan and review
+
+The following package records the already consumed operation. It does NOT authorize another execution merely because its original wording says READY or asks for an output.
+
+````markdown
+# Front-smile correction: one user-requested operation
+
+Edit only the second generated image, the standalone portrait. The sheet and all other images stay as they are. User selected the archive's smile example; use frame_0:02_27f.jpeg for the natural smile and the approved FRONT SMILE crop for face continuity. The prior request to add deliberate asymmetry is withdrawn; keep ordinary source-supported variation. The cause of the prior likeness mismatch remains unknown.
+
+## Exact references/transmission
+
+One built-in OpenAI image-tool call with the following four complete files, in order. The second file is explicitly a crop; the other three are full files. No archive, other reference, cafe image, browser/plugin, provider API or personal image upload to GitHub. Hidden service settings/retention are not claimed.
+
+1. C:\Users\redio\Downloads\Larpy\outputs\selected-six-revision\portrait-raw.png — Portrait to correct; master for composition, lighting and protected pixels. Dimensions: [1086, 1448]; SHA-256: 965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831.
+
+2. C:\Users\redio\Downloads\Larpy\outputs\selected-six-revision\approved-front-smile-reference.png — Approved bottom-middle front-smile crop, box (518,497,1018,945) from the old 1536x1024 sheet; face proportions/continuity. Dimensions: [500, 448]; SHA-256: 9ebef8f80bbf1a0d11f8d3b64c64a9deb4b2373c7da48c4367c839ce59a0c1ac.
+
+3. C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\04-frame_0-02_27f.jpeg — Real selected smiling front archive frame, direct identity/expression evidence. Dimensions: [480, 854]; SHA-256: 04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e.
+
+4. C:\Users\redio\Downloads\Larpy\assets\identity-video-5\frames\01-frame_0-01_38f.jpeg — Real selected relaxed closed-eye frame, support for proportions and relaxed forehead only. Dimensions: [480, 854]; SHA-256: 90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e.
+
+## Boundary and verified method
+
+Original-sized overlay: outputs/front-smile-correction/boundary-overlay.png. Face/integration mask permits 343345 pixels and protects 1229183, with a 16-pixel interior-only blend. Hair/hairline, ears, background, shirt, shoulders and lower neck are protected. Master stays 1086x1448. The existing bounded compositor passed a real-file no-change dry run for this exact source/mask. Generate an aligned full-portrait candidate; verify geometry/aspect before any candidate-only resizing. Composite only inside this mask onto the immutable target, save lossless PNG, reopen and verify zero changed protected pixels and original dimensions. If alignment, anatomy or seams fail, reject it; do not widen the mask or automatically rerun.
+
+The image tool exposes references/prompt, not masks, seed, model/quality controls or exact dimensions. Compositing enforces pixel protection, not likeness. The crop's limited resolution cannot establish high-resolution pores or exact identity.
+
+## Actual prompt
+
+~~~~text
+Edit Reference 1, the existing standalone gray-background portrait. Correct ONLY the person's face and expression so this is recognizably the same face as the approved FRONT SMILE portrait in Reference 2, with the genuine smiling appearance supported by the actual archive frame in Reference 3. Preserve the existing frontal head position, overall head placement/scale, camera framing, hairstyle/hairline, ears, neck below the immediate jaw transition, black crew-neck shirt, shoulders, gray background and lighting.
+
+REFERENCE ROLES
+1. Existing standalone portrait, portrait-raw.png: edit target, composition, hair, photographic lighting and protected source pixels. Its current facial likeness was rejected; do not treat that face as identity authority.
+2. approved-front-smile-reference.png: exact crop of the previously approved sheet's bottom-middle FRONT SMILE panel. Use its recognizable face proportions and smiling facial structure as the desired continuity reference. Do not copy its lower resolution, crop, background or framing.
+3. frame_0:02_27f.jpeg: the user's selected REAL front-smile video frame from 5.zip. It is the direct appearance and expression evidence: actual eye/brow/mouth relationships, smile, teeth, lips, skin tone and sparse facial hair. Use this as the natural smile example the user requested.
+4. frame_0:01_38f.jpeg: the user's selected REAL relaxed front frame, with eyes closed. Supporting facial proportions, relaxed forehead, hairline and lip/chin anatomy only. Do not close the eyes in the result.
+
+Make a natural front-facing tooth-showing smile appropriate to the real smile frame and approved FRONT SMILE panel. Keep that person's actual brow, eye spacing, eyelid shape, nose, lips, smile width, cheek-to-jaw transition and chin. Do not invent a different face, enlarge the eyes, exaggerate jaw width, sharpen the cheeks or substitute a generic symmetrical model. Preserve ordinary reference-supported differences between features without deliberately adding unevenness, tilting the face or distorting one side. The earlier instruction to manufacture extra asymmetry is withdrawn.
+
+Use naturally dark irises with small ordinary catchlights; no glowing amber/orange eyes or whitened sclera. Keep forehead lines faint, cheek hollows mild, and sparse moustache/chin hair consistent with the references. Let the smile move cheeks and eyelids naturally. Preserve the reference-supported tooth shape/spacing; no uniform veneer-like replacement teeth. Match the target portrait's natural skin tone and soft lighting; no beauty filter, invented pores, extra creases, artificial sharpening, grain or plastic smoothing.
+
+Change the central face and immediate jaw contact only. Do not regenerate or restyle the hair, background, clothes, body, framing or other images. Return one complete standalone portrait at the target's existing composition, not a grid, comparison or facial crop. Local bounded compositing will preserve all pixels outside the permitted face/integration boundary; this prompt alone cannot enforce that boundary. This is one user-requested corrective attempt, not an automatic retry.
+~~~~
+
+## Acceptance and MYAISELF
+
+Compare facial proportions and natural smile with both the approved smiling panel and real archive smile. Inspect eyes/teeth/lips, forehead/cheek subtlety, chin/hairline/neck boundaries, unchanged protected pixels and full-frame coherence. No guaranteed exact likeness. This is the one user-requested corrective operation; stop on critical failure and record it without automatic retry.
+
+MYAISELF: (1) The asymmetry prompt is not proven to have caused identity drift, and matching an approved generated smile can conflict with real-photo anatomy. (2) Use the real smile as direct expression evidence, approved panel for requested continuity, remove deliberate unevenness, enforce the narrow boundary and judge the actual result. (3) READY for this explicitly requested edit with known limits; no other changes or retries authorized.
+````
+
+Recorded inspection:
+
+````markdown
+# Standalone front-smile correction — designer inspection
+
+The user rejected the preceding neutral standalone face and requested only a correction of the second generated image, matching the approved FRONT SMILE. Asked whether to use a smile, the user pointed to the archive's smile example. The real frame_0:02_27f.jpeg was used for expression and direct appearance evidence; the exact original bottom-middle panel supplied the requested visual continuity. No deliberate extra asymmetry was requested in this correction. Its earlier use is not established as the cause of the rejected likeness.
+
+One new image-tool call produced a 1086 × 1448 RGB PNG. The candidate retained the target's canvas and aligned hairstyle/ears/neck context; no resampling was necessary. The existing tested compositor copied only the approved face/integration region onto the immutable preceding portrait. This is a generated local composite, not an untouched single native generation.
+
+| Check | Observation / verdict |
+| --- | --- |
+| Face and expression | Frontal face now has a tooth-showing smile, closer in expression to the supplied real smiling frame and approved panel. Exact personal likeness is not measurable or guaranteed; user recognition is still pending. |
+| Facial anatomy | No obvious broken teeth, duplicated features, eye-placement defect or jaw disconnect observed at inspected scale. Teeth and lips are generated interpretations, not recovered source detail. |
+| Eyes, forehead and cheeks | Irises appear naturally dark with modest catchlights; forehead lines remain faint. Smile-related eye/cheek creases are plausible and were not treated as automatic defects. No deliberate manufactured unevenness was applied. |
+| Integration | Full frame and native forehead/jaw comparisons inspected. No obvious hard mask seam seen. Candidate face color is locally warmer, within the facial edit; protected exterior remains exact. |
+| Protected content | PASS: 1,229,183 protected pixels; zero changed decoded pixels outside the face boundary. Original 1086 × 1448 dimensions/mode retained; inputs unchanged. Hair, ears, shirt, background, shoulders and lower neck are protected by original pixels. |
+| Other images | No sheet edit/composite or additional portrait change performed in this correction. Previous raw sheet is retained as historical output, without a claim of verified protected-pixel preservation. |
+
+Result: **ready for user likeness review**, not a guarantee of identity or approval to use the result as sole identity authority. The real video frames remain direct appearance evidence. No automatic retry and no promotion to the café photographic master.
+
+Final local image: outputs/front-smile-correction/portrait-front-smile.png.
+Preservation evidence: reviews/front-smile-correction-preservation.json.
+Exact prompt/package/inputs: prompts/front-smile-portrait-correction.txt, prompts/FRONT_SMILE_CORRECTION_PACKAGE.md, reviews/front-smile-correction-inputs.json.
+
+## MYAISELF review
+
+1. Most consequential issue: a smiling generated face can look more convincing while still differing from the user's identity; the asymmetry instruction has not been proven causal.
+2. Correction: report the observed smile/anatomy and exact exterior preservation separately from uncertain likeness, retain real-frame authority, and wait for user feedback before further edits.
+3. READY for presenting this requested correction for likeness review. No further generation, unrelated edits or retries are authorized.
+````
+
+Source-sized result: 1086 × 1448, no candidate resizing needed. Hard face/integration mask permits 343,345 pixels and protects 1,229,183. The 16-pixel inward-only blend is zero outside the boundary. Existing tested src/bounded_composite.py copied only permitted generated pixels onto the immutable rejected portrait, saved/reopened losslessly and verified zero changed protected pixels and unchanged input hashes. Original hair/hairline, ears, background, black shirt, shoulders and lower neck are protected. Evidence: reviews/front-smile-correction-preservation.json.
+
+Future changes require a new user request; before generation, preserve the agreed concrete-package gate: exact prompt, references/roles, boundary, enforceable compositing/preservation method, exact transmissions and MYAISELF review. A direct explicit user corrective request authorized this one operation; it is now consumed. No automatic reruns, mask expansion, browser/plugin, extra account access or installations. Reject critical failures and record observations/uncertainty/concrete corrective alternatives.
+
+## 5. Live machine state
 
 ````json
 {
-  "current_task": "Prepare realistic single portrait from 25 supplied real video frames; four selected references and complete package await separate image approval",
+  "current_task": "Requested second-image correction completed: standalone frontal smile composite ready for user likeness review; no other image changes",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -168,10 +156,12 @@ Inspect before presenting a candidate as successful. State material likeness unc
       "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
       "manifest": "reviews/identity-video-5-inputs.json",
       "selected_reference_ids": [
-        5,
-        23,
-        12,
-        16
+        4,
+        1,
+        15,
+        17,
+        22,
+        18
       ],
       "role": "Real user video frames: current identity authority; no approved new portrait yet"
     },
@@ -214,11 +204,10 @@ Inspect before presenting a candidate as successful. State material likeness unc
       "status": "Superseded as identity authority: user reports insufficient likeness; do not use for this portrait"
     },
     "portrait_package": {
-      "document": "prompts/REAL_FRAME_PORTRAIT_PACKAGE.md",
-      "prompt": "prompts/real-frame-portrait.txt",
-      "review": "reviews/real-frame-portrait-package.json",
-      "preview": "outputs/identity-video-5/selected-references.jpg",
-      "approval": "PENDING"
+      "document": "prompts/FRONT_SMILE_CORRECTION_PACKAGE.md",
+      "prompt": "prompts/front-smile-portrait-correction.txt",
+      "review": "reviews/front-smile-correction-inputs.json",
+      "approval": "USER_REQUESTED_THIS_SINGLE_CORRECTION"
     },
     "parked_cafe_handoff": {
       "images": [
@@ -246,24 +235,73 @@ Inspect before presenting a candidate as successful. State material likeness unc
       "prompt": "prompts/other-chat-original-pose.txt",
       "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip",
       "status": "Historical original-pose café pack contains superseded generated identity; do not use for new portrait"
+    },
+    "front_smile_references": [
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\portrait-raw.png",
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\approved-front-smile-reference.png",
+        "dimensions": [
+          500,
+          448
+        ],
+        "sha256": "9ebef8f80bbf1a0d11f8d3b64c64a9deb4b2373c7da48c4367c839ce59a0c1ac"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+        "dimensions": [
+          480,
+          854
+        ],
+        "sha256": "04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e"
+      },
+      {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+        "dimensions": [
+          480,
+          854
+        ],
+        "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e"
+      }
+    ],
+    "final_portrait": {
+      "path": "outputs/front-smile-correction/portrait-front-smile.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0",
+      "method": "One requested image-tool correction plus bounded local composite; original exterior pixels retained",
+      "verdict": "READY_FOR_USER_LIKENESS_REVIEW; no guarantee of exact likeness"
     }
   },
   "approved_changes": {
-    "master_selection": "Current portrait identity authority: selected real video frames only; café master retained for parked later work",
-    "current_requested_pose": "One near-frontal head-and-shoulders portrait, relaxed closed mouth, natural eye-level perspective",
-    "allowed_identity_edit": "Whole new portrait canvas, preserving reference-supported facial proportions and natural asymmetry; no source-frame edits",
-    "protected": "Immutable source ZIP and extracted real frames; café master untouched because no café edit is included",
+    "master_selection": "Preceding standalone portrait was the compositing master for this correction; real frames remain appearance evidence; café master untouched",
+    "current_requested_pose": "Keep frontal portrait position; natural smile from selected archive example and approved front-smile panel",
+    "allowed_identity_edit": "Completed central face and immediate jaw transition only, using recorded hard boundary and interior blend",
+    "protected": "All 1,229,183 portrait pixels outside the face boundary; all reference media and other images unchanged",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "New single realistic portrait from supplied real frames; faint forehead lines, mild cheek hollows, natural supported asymmetry",
-    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval"
+    "active_portrait_request": "Completed single face/smile correction based on approved FRONT SMILE and archive smile frame; deliberate added asymmetry withdrawn",
+    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval",
+    "active_scope": "Only central face/expression and immediate jaw integration of portrait-raw.png; no deliberate added asymmetry. Other images unchanged.",
+    "earlier_portrait_and_sheet_scope": {
+      "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
+      "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
+    }
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
-    "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
-    "image_package": "REAL_FRAME_PORTRAIT_PACKAGE_READY_FOR_REVIEW; NOT_APPROVED",
-    "visual_result": "No new portrait generated; user reports earlier generated identity insufficiently recognizable",
-    "continuation": "UPDATED_FOR_REAL_FRAME_PORTRAIT_APPROVAL; historical café instructions are parked"
+    "preservation": "FRONT_SMILE_COMPOSITE_PASS: original 1086x1448; zero changed pixels outside boundary; all inputs unchanged",
+    "image_package": "ONE_REQUESTED_CORRECTION_EXECUTED; no further generation approved",
+    "visual_result": "Designer found no obvious critical integration/anatomy defect; exact personal likeness remains for user review",
+    "continuation": "UPDATED_FOR_COMPLETED_FRONT_SMILE_CORRECTION_AND_WAIT"
   },
   "permissions": {
     "local_project_setup": true,
@@ -282,8 +320,9 @@ Inspect before presenting a candidate as successful. State material likeness unc
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Local extraction, inspection, reference selection and complete portrait package; separate package approval pending",
+      "current_request": "One explicitly requested front-smile correction completed",
       "generation_authorized_now": false,
+      "requested_call_consumed": 1,
       "automatic_retries": false,
       "personal_image_binaries_in_git": false
     },
@@ -297,33 +336,29 @@ Inspect before presenting a candidate as successful. State material likeness unc
       "understand/SKILL.md"
     ]
   },
-  "next_action": "User reviews prompts/REAL_FRAME_PORTRAIT_PACKAGE.md and approves or revises the four-frame portrait package. No generation or reference transmission until explicit approval; café editing remains parked."
+  "next_action": "Present the corrected standalone portrait and wait for user feedback. Do not change the sheet, other images or café task, and do not generate again without a new request."
 }
 ````
 
-## 6. Parked café task and useful history
+## 6. Prior six-view and standalone generation history
 
-Photographic master remains C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG; SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve full original frame, apparent distance/scale, upright image-right head/gaze, BOTH original hands at shirt hem/waist, body, burgundy quarter-zip, white undershirt, black loose trousers, tan boots, booth/table/tiles/floor. Adapt identity to the scene, not a copied portrait panel. The older boutique/beanie brief and bowed-head/hand-at-temple pose are superseded for the live café revision.
+Two earlier initial requests were rejected by input validation because the image tool accepts at most five reference FILES. No images were returned by those rejected requests. The known correction was to package the same six real frames into three 960 × 882 paired reference images. Full source regions were pasted pixel-exact with a 28-pixel label strip outside their pixels; decoded equality was verified. The sheet used master + three pairs (4 files), standalone used three pairs (3 files). No unchanged retries were made; this was a concrete input-limit correction.
 
-Old identity sheet: ChatGPT Image Nov 12, 2026, 10_14_57 PM.png, 1536 × 1024; SHA-256 7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab. Now superseded as likeness authority; do NOT use it to generate the new portrait.
+Those two corrected operations returned outputs/selected-six-revision/sheet-raw.png (1536 × 1024) and portrait-raw.png (1086 × 1448). The user rejected the standalone frontal likeness. The raw sheet was not finalized through local protected-pixel compositing before the user's narrower latest request. It stays frozen as a historical raw output; do NOT claim verified preservation for it or quietly resume its edits. The earlier proposed sheet mask/dry run exists in reviews/selected-six-revision-inputs.json; it is not permission to act now.
 
-External generated result: C:/Users/redio/Downloads/Pensive Café Booth Portrait.png, 1086 × 1448; SHA-256 e83fdaaddb320613fcf858483172dd71366077d7c5d745bf7167b43609b3e6a8. User liked rendering, rejected bowed-head/temple-hand pose. It is not identity or pose authority. Prior original-pose prompt: prompts/other-chat-original-pose.txt. Local prior two-image ZIP: outputs/other-chat-original-pose.zip. The ZIP contains the OLD identity sheet and must not be reused as the new real-frame identity pack.
+The user's prior sheet brief: keep lower-left three-quarter, lower-middle front smile, lower-right three-quarter faces/expressions, permitting only hairline/style and iris-tone corrections; replace upper-left facing, upper-middle front and upper-right facing identities from selected real frames. Gray background, black top, soft photographic style. Current only-change instruction freezes this broader sheet scope. Exact earlier prompts remain in prompts/selected-six-*.txt and SELECTED_SIX_EXECUTION_PACKAGE.md, with input/output evidence in reviews/selected-six-*.json.
 
-One local approved café generation occurred earlier: raw 1254-square output, composite preserved 705,301 protected pixels but failed wall/hair integration. Two deterministic repairs also failed; all REJECTED, original remains master. No automatic generation retry. The bowed-head/hand proposal was prepared/dry-run-tested but never generated here and is superseded. Historical evidence: reviews/variant-1-review.md and variant-1-*.json; prior prompts/packages are historical, regardless of old “current/pending” labels.
+The original generated sheet is C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png (1536 × 1024), SHA-256 7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab. Its approved front-smile panel is used for requested continuity; it is not stronger evidence of unseen anatomy than the real frames. Six-view consistency/standalone exact likeness is not guaranteed by a prompt.
 
-src/bounded_composite.py implements offline candidate preparation, bounded compositing and decoded equality checks. Twenty-one historical synthetic tests passed; code hashes in reviews/verification.json. Code is unchanged by this portrait task. The 400-square head-context / 16,715-permitted-pixel café boundary is historical and visually failed, not a new approval. A later café attempt needs an updated concrete package with enforceable preservation, original-dimension boundary/overlay and exact transmissions. Do not infer a new generated portrait solves the wall seam or the likeness problem automatically.
+## 7. Parked café task
 
-## 7. Accepted skills and restrictions
+Immutable photographic master: C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve original full framing/apparent distance/scale, upright image-right head/gaze, both original arms/hands at shirt hem/waist, body, burgundy quarter-zip/white undershirt/black trousers/tan boots and café. The old boutique/beanie and bowed-head/hand-to-temple choices are superseded. Do not perform café edits now.
 
-Only Graphify and Understand core SKILL.md sources are archived in full below. Relevant accepted supporting Understand dispositions remain: domain maps the reference/package/approval/generation/review flow; onboard uses concise README/this file; explain reads actual source behavior; diff reviews explicit changes and preservation/permission effects; chat uses relevant evidence/subgraphs and checks freshness. Dashboard is omitted (browser/server). Figma and wiki-specific workflows are inapplicable. Do not create artifacts merely to satisfy a skill.
+One earlier local café generation preserved 705,301 protected pixels but failed wall/hair integration; two deterministic repairs also failed. All were rejected, no master promotion. A wider bowed-head/hand version was proposed/dry-run-tested but never generated here and is superseded. Evidence remains in reviews/variant-1-*.json and variant-1-review.md. Numeric preservation is not photographic success. Pensive Café Booth Portrait.png was an external Downloads result the user liked for rendering but rejected for pose; it is not the pose/identity authority.
 
-The user's restrictions override conflicting source workflow defaults: no additional agents (Understand says “Run up to **5 subagents concurrently**”; Graphify says “You MUST use the Agent tool here”), no browser/dashboard launch, no dependency installation, external-model/provider fallback, new account access, watchers/hooks or background synchronization. Use in-session reasoning and existing permitted tools only when work is requested. Exclude personal images from graph extraction. Explain a conflict before proceeding; do not claim full native pipelines ran.
+## 8. MYAISELF — complete self-prompt
 
-Graphify/Understand existing maps in reviews/ are PRE-EXECUTION historical snapshots and stale after later scope changes. Source fingerprints must not be changed to imply fresh semantics. No map rebuild is needed for first acknowledgment or this small reference/prompt update. Source skill text does not install runtimes or provide the sibling scripts/agents/reference files it mentions. Those native dependencies are not bundled. The user explicitly permitted reading/exporting these two selected local skill files; that does not open unrelated filesystem areas.
-
-## 8. MYAISELF self-prompt — complete and verbatim
-
-Separate review role within the same response; no new model call/agent. The three-part format governs the review portion.
+Separate review role in the same response, no additional model/agent. Three-part review format applies to its review portion, not the entire deliverable.
 
 ````text
 Act as MYAISELF, my intent translator and independent challenger.
@@ -361,23 +396,27 @@ READY means the plan is coherent and feasible within known limits. It does not g
 Do not claim to simulate my mind, access private thoughts, or possess hidden model controls. Provide conclusions and reasons, not hidden chain-of-thought.
 ````
 
-Current review: the full three-part objection, correction and READY-for-review-only verdict are in the live package above. READY never replaces package approval or guarantees image quality.
+Current review is recorded in reviews/front-smile-correction-review.md above. READY for presentation is not a guarantee of likeness or renewed generation permission.
 
-## 9. Repository, privacy and continuation protocol
+## 9. Accepted skills and actual limits
 
-Private repository https://github.com/Rizzionek/Larpy; Windows checkout C:/Users/redio/Downloads/Larpy. Previously verified private/write access through installed Git/existing credentials; no gh or new authentication. Text/code publication is authorized; personal images/ZIPs/overlays remain ignored in assets/ and outputs/. Stage an explicit UTF-8 text/code allowlist and inspect before commit. No credentials or image binaries in Git. Keep original media immutable. Do not touch unrelated projects or the former checkout outside allowed roots. Use codex/ prefix if a branch is necessary.
+Only complete Graphify and Understand core SKILL.md instructions are embedded in the source archive below. Previously accepted supporting Understand uses remain: domain for reference/package/approval/review flow; onboard for concise README/handoff; explain actual compositor behavior from source; diff for explicit changes and preservation risks; chat for relevant evidence/subgraphs and freshness. Dashboard is omitted (browser/server), Figma/wiki workflows inapplicable. No artifact is created merely to satisfy a workflow.
 
-User-file roots: Pictures and Downloads, plus the two specifically accepted skill source files. The exact historical Temp attachment was a single-file exception and is no longer relevant. On cloud, supplied text/code is available only where actually mounted; Windows paths are labels, not remote access. Missing images block image execution, not source understanding or local text work. The cloud text/code ZIP excludes images; the portrait approval ZIP must be supplied separately by the user's choice. No transmission merely because a local ZIP exists.
+Conflicts already adapted: Understand says “Run up to **5 subagents concurrently**” and Graphify says “You MUST use the Agent tool here”; user prohibits additional agents. Dashboard launch, dependency/bootstrap installation, provider-key/external-model fallback, new account access, hooks/watchers and automatic cross-chat sync are excluded. Use efficient in-session reasoning and existing permitted local tools when actually requested. Personal images excluded from graph extraction. Existing graph artifacts are PRE-EXECUTION historical snapshots, stale after later scope changes; do not rebuild merely to acknowledge or change fingerprints to imply current coverage. No full native pipeline completion is claimed.
 
-After each substantive project turn, update this SAME CONTINUE.md and STATE.json: latest message/task, incoming inputs/roles, output, user feedback, designer feedback with evidence/assumptions/unknowns, plan/decisions/permissions/verdict, next action. Refresh embedded state/current package when changed. Keep historical notes brief and explicitly superseded. Preserve verbatim skill-source appendices and MYAISELF. This is a manually maintained portable file, not automatic access to other chats. A new chat must receive the latest version. The source/review cloud ZIP can carry text and code; it does not carry .git, personal images, native skill engines or credentials.
+Copied source instructions do not install engines or sibling scripts/agents/references. No native skill runtime was copied. Image-generation guidance was consulted for the requested raster operations; it is not added as an accepted portable core skill. No CLI/key fallback was used. Tool limit of five reference files was observed directly; masks/model/seed/quality/exact output-size controls remain unexposed. The model prompts never enforced pixel preservation: local compositing did.
 
-## 10. Evidence index
+## 10. Repository, privacy, research and verification
 
-Live package/input/review paths are listed in section 2. Prior photo prompts, failed-candidate reviews, compositor/test code, original declaration and accepted-skill application evidence remain in the private repository/accompanying text-code ZIP. Historical review numbers are evidence, not a new test or permission. All images in 5.zip were already selected/supplied by the user; the four-frame subset is the designer's proposed reference selection. No additional account, portrait, video file or asset search is needed to prepare this package.
+Private repository https://github.com/Rizzionek/Larpy; local checkout Downloads/Larpy. Existing Git/authentication was used; no new account access, gh install, browser or plugins. Text/code publication is authorized. Keep personal media, diagnostic overlays and ZIPs local/ignored under assets/ and outputs/; never commit them without separate explicit approval. Stage an explicit UTF-8 text/code allowlist and inspect changes before committing. Leave unrelated projects/former checkouts alone. User-file roots remain Pictures and Downloads plus the two exact accepted skill source files and the historical single supplied Temp attachment exception. On cloud use only supplied project workspace material, not assumed Windows access.
 
-## 11. Latest output/approval status
+No external research, additional agents, installations or external mapping-model calls. Work uses explicit conversation, supplied files, local inspection and tests. Recurring desktop error remains undiagnosed; no cloud server was created. Native cloud libraries/tool behavior/privacy are unknown until actually checked under authorization. Source code remained unchanged since 21 passing historical synthetic compositor tests; relevant hashes in reviews/verification.json. New exact-source dry runs and final preservation checks are in current reviews. Test history is not a fresh cloud run.
 
-Portrait package prepared; four real references selected; zero new generation calls or image-service reference transmissions. Await explicit user approval. First cloud read should acknowledge the new portrait task and wait; it must not resume the parked café prompt or treat the older generated identity sheet as selected.
+## 11. Continuous update protocol and evidence
+
+After each substantive project turn update THIS CONTINUE.md and STATE.json: latest message/task, inputs and roles, outputs, user feedback, designer feedback labeled observed/preference/assumption/proposal/unknown, plan/decisions/permissions/verdict/next action. Replace live sections rather than create competing latest files. Keep history concise, explicitly superseded. Retain actual prompts and verification in reviews/. Preserve verbatim MYAISELF and skill-source appendices. No automatic monitoring of other chats is promised; each continuation must receive the latest file/checkout.
+
+Current evidence: FRONT_SMILE_CORRECTION_PACKAGE.md, front-smile-portrait-correction.txt, front-smile-correction-inputs.json, front-smile-correction-generation.json, front-smile-correction-preservation.json and front-smile-correction-review.md. Prior sources/prompts/reviews/code remain in the private repo/text-code cloud ZIP. Local image outputs are excluded from that ZIP and Git; the user chooses whether to supply them separately. The old other-chat image ZIP includes the superseded generated identity sheet and is not the new real-frame identity pack.
 
 ## 12. Retained original photographic declaration — historical source
 
@@ -2246,7 +2285,7 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 
 ## FINAL GATE — Astra confirms understanding, then waits
 
-If the entire supplied file was available and read, return at most four short sentences confirming the LIVE task: a single realistic portrait based only on the selected real video frames; faint forehead lines, subtle cheek hollows and supported natural asymmetry; café editing parked; package approval still required before generation/transmission. Acknowledge the accepted Graphify/Understand limits without executing skills. If the file is incomplete, say so rather than claiming a full read. Do not claim to see images from their paths. Do not start the next operation or organize a workflow.
+If this entire supplied file was available and read, return at most four short sentences confirming: the single standalone front-smile correction is complete and ready for user likeness review; outside-boundary pixels are verified unchanged; the sheet and other image edits are frozen; no further generation is authorized. Acknowledge accepted Graphify/Understand limits without executing them. If the file is incomplete, state that instead of claiming a complete read. Do not claim to see images from paths or start organizing a workflow.
 
 End with this exact note:
 

@@ -1,0 +1,256 @@
+{
+  "task": "Only the second generated image: standalone portrait face/expression correction matching approved front smile and actual smiling archive frame",
+  "references": [
+    {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\portrait-raw.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831"
+    },
+    {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\selected-six-revision\\approved-front-smile-reference.png",
+      "dimensions": [
+        500,
+        448
+      ],
+      "sha256": "9ebef8f80bbf1a0d11f8d3b64c64a9deb4b2373c7da48c4367c839ce59a0c1ac"
+    },
+    {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\04-frame_0-02_27f.jpeg",
+      "dimensions": [
+        480,
+        854
+      ],
+      "sha256": "04fb2c17e05b4c8a36ed9f04e6328d2b56a371d35a5e406f2a80308f3ef2335e"
+    },
+    {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\identity-video-5\\frames\\01-frame_0-01_38f.jpeg",
+      "dimensions": [
+        480,
+        854
+      ],
+      "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e"
+    }
+  ],
+  "archive_smile_member": "frame_0:02_27f.jpeg",
+  "boundary_polygon": [
+    [
+      325,
+      323
+    ],
+    [
+      370,
+      282
+    ],
+    [
+      421,
+      257
+    ],
+    [
+      480,
+      247
+    ],
+    [
+      537,
+      245
+    ],
+    [
+      590,
+      252
+    ],
+    [
+      643,
+      266
+    ],
+    [
+      700,
+      292
+    ],
+    [
+      748,
+      334
+    ],
+    [
+      773,
+      395
+    ],
+    [
+      785,
+      466
+    ],
+    [
+      796,
+      521
+    ],
+    [
+      792,
+      592
+    ],
+    [
+      788,
+      651
+    ],
+    [
+      786,
+      707
+    ],
+    [
+      773,
+      765
+    ],
+    [
+      749,
+      823
+    ],
+    [
+      720,
+      878
+    ],
+    [
+      690,
+      923
+    ],
+    [
+      675,
+      950
+    ],
+    [
+      684,
+      976
+    ],
+    [
+      713,
+      1003
+    ],
+    [
+      689,
+      1022
+    ],
+    [
+      628,
+      1034
+    ],
+    [
+      550,
+      1039
+    ],
+    [
+      470,
+      1036
+    ],
+    [
+      401,
+      1022
+    ],
+    [
+      370,
+      1005
+    ],
+    [
+      397,
+      978
+    ],
+    [
+      402,
+      952
+    ],
+    [
+      383,
+      926
+    ],
+    [
+      347,
+      890
+    ],
+    [
+      316,
+      842
+    ],
+    [
+      291,
+      790
+    ],
+    [
+      278,
+      731
+    ],
+    [
+      268,
+      671
+    ],
+    [
+      269,
+      613
+    ],
+    [
+      269,
+      558
+    ],
+    [
+      275,
+      502
+    ],
+    [
+      283,
+      443
+    ],
+    [
+      294,
+      382
+    ]
+  ],
+  "permitted_pixels": 343345,
+  "protected_pixels": 1229183,
+  "blend": "16-pixel inward-only feather, zero outside face boundary",
+  "boundary": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\front-smile-correction\\face-boundary.png",
+  "boundary_sha256": "1a825643283570b2c420141cc0dd49d767f6794ca2d23a485525cd25908c1f80",
+  "blend_sha256": "9d5462f7c50f7b6f56afd0dd0da822ff0b0231b1085f15e056fe926dafc9325b",
+  "dry_run": {
+    "preservation_pass": true,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "protected_pixels": 1229183,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+    "edited_sha256": "fc2061da9cb7ce9265fd4cad934da83bd9fb2f1ee8edca50c1ff1d36db62d68e",
+    "boundary_sha256": "1a825643283570b2c420141cc0dd49d767f6794ca2d23a485525cd25908c1f80",
+    "inputs_unchanged": true,
+    "candidate_sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+    "blend_sha256": "9d5462f7c50f7b6f56afd0dd0da822ff0b0231b1085f15e056fe926dafc9325b",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      1086,
+      1448
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "prompt": "prompts/front-smile-portrait-correction.txt",
+  "prompt_sha256": "dedef3dc91b303f546ed9b39c28f4c17c2e3fa7d908a17332db97e2874816658",
+  "authorization": "User explicitly requested only this corrective edit and pointed to smile example in supplied archive",
+  "cause_of_prior_likeness_failure": "Unknown; user asymmetry hypothesis not established",
+  "generation_calls": 1,
+  "automatic_retries": false,
+  "visual_verdict": "READY_FOR_USER_LIKENESS_REVIEW",
+  "final_composite": {
+    "path": "outputs/front-smile-correction/portrait-front-smile.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "sha256": "95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0",
+    "method": "One requested image-tool correction plus bounded local composite; original exterior pixels retained",
+    "verdict": "READY_FOR_USER_LIKENESS_REVIEW; no guarantee of exact likeness"
+  }
+}
