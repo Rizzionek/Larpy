@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-11-13T21:56:28+00:00",
+  "scope": "This photo project across chats; explicit user answer",
+  "source_commit_before_handoff": "ecd6a095b4f8ca8bb147bfad75f7deebde40c1cb",
+  "handoff": {
+    "path": "CONTINUE.md",
+    "sha256": "c05da4e46e263c10e84f525be3e3450eed7cfd05d3581bb47de6da943d87693e",
+    "bytes": 154941
+  },
+  "core_skill_sources": [
+    {
+      "name": "graphify",
+      "source": "C:\\Users\\redio\\.codex\\skills\\graphify\\SKILL.md",
+      "sha256": "ee90863b7f77161a3d7ef1076137d87724db526d9e87bbc92e74f7f410e377b1"
+    },
+    {
+      "name": "understand",
+      "source": "C:\\Users\\redio\\.agents\\skills\\understand\\SKILL.md",
+      "sha256": "e7c8e1dd1d6470a074d4121efc7e50ea44cc786b03c549298953c79eda86abdb"
+    }
+  ],
+  "supporting_understand": "Relevant adapted dispositions retained; full native pipelines not executed",
+  "cloud_bundle": "outputs/photo-project-cloud-continuation.zip",
+  "personal_images_in_bundle": false,
+  "native_skill_dependencies_bundled": false,
+  "other_chat_history_read": false,
+  "cloud_server_created": false,
+  "error_diagnosed": false,
+  "image_generation_or_transmission_this_task": false,
+  "checks": {
+    "live_prompt_embedded_verbatim": true,
+    "full_myaifself_self_prompt_embedded_verbatim": true,
+    "declaration_embedded_verbatim": true,
+    "live_state_embedded_exactly": true,
+    "both_complete_skill_texts_embedded": true,
+    "final_gate_is_last": true,
+    "historically_tested_source_hashes_unchanged": true,
+    "cloud_zip_roundtrip_all_text_code_byte_exact": true,
+    "no_images_credentials_git_metadata_or_unrelated_projects_in_cloud_zip": true
+  },
+  "MYAISELF": {
+    "issue": "Cloud cannot infer local assets or native runtimes from a text handoff; historical poses may conflict",
+    "correction": "Live scope first, exact source provenance, explicit execution gates and no-action final note",
+    "verdict": "READY_FOR_UNDERSTANDING_TRANSFER_ONLY"
+  },
+  "archive_member_count": 40
+}

@@ -1,5 +1,9 @@
 # Larpy — Precise Personal Photo Editing
 
+## Cloud continuation
+
+CONTINUE.md is the single portable continuation file for this photo project. It includes the current original-pose task, inputs/outputs, feedback, full prompt, state, MYAISELF, declaration, and complete accepted Graphify/Understand core skill sources under the existing restrictions. Its final gate tells Astra to confirm understanding and wait without tools or image generation. Supporting skill source does not install native runtimes. Local text/code-only ZIP: outputs/photo-project-cloud-continuation.zip; personal images are excluded. The separate original-pose two-image ZIP remains local and requires the user's choice to supply it elsewhere. No cloud server has been provisioned and the reported desktop error has not been diagnosed.
+
 Latest request: restore the original upright right-facing pose and BOTH original hand positions after reviewing Pensive Café Booth Portrait.png. Current prompt: prompts/other-chat-original-pose.txt. Current two-image pack: outputs/other-chat-original-pose.zip (ignored). The earlier bowed-head/hand-to-face instructions below are superseded; STATE.json governs the live task. No image was generated for this prompt revision.
 
 Current route: the user requested the second test in another chat. Use the two full, byte-exact source images and detailed prompt in the ignored outputs/other-chat-test-2 pack. Canonical prompt: prompts/other-chat-test-2.txt. Do not generate version 2 here or reuse cropped working previews as the final composition. STATE.json contains the live handoff state; the local package below is an earlier proposal.

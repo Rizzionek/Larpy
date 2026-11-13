@@ -1,5 +1,5 @@
 {
-  "current_task": "Revised original-pose prompt and two-image handoff prepared after reviewing newest Downloads result",
+  "current_task": "Portable photo-project continuation file and text/code cloud bundle prepared; Astra confirms understanding and waits",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -8,7 +8,7 @@
         736,
         981
       ],
-      "role": "caf\u00e9, outfit, body and right-facing head pose, lighting and source pixels"
+      "role": "café, outfit, body and right-facing head pose, lighting and source pixels"
     },
     "identity": {
       "path": "C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
@@ -27,7 +27,7 @@
     },
     "separate_wrist_tone_correction": null,
     "latest_generated_appearance_reference": {
-      "path": "C:\\Users\\redio\\Downloads\\Pensive Caf\u00e9 Booth Portrait.png",
+      "path": "C:\\Users\\redio\\Downloads\\Pensive Café Booth Portrait.png",
       "dimensions": [
         1086,
         1448
@@ -62,20 +62,32 @@
       ],
       "prompt": "prompts/other-chat-original-pose.txt",
       "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip"
+    },
+    "continuation": {
+      "file": "CONTINUE.md",
+      "cloud_bundle_local_only": "outputs/photo-project-cloud-continuation.zip",
+      "coverage": "This photo project across chats only; no unrelated chat histories imported",
+      "accepted_embedded_core_skills": [
+        "graphify",
+        "understand"
+      ],
+      "personal_images_in_cloud_bundle": false
     }
   },
   "approved_changes": {
     "master_selection": "Original Pose (33).jpg remains photographic master; latest generated result is appearance guidance only",
     "current_requested_pose": "Original upright right-facing head/gaze, both original hand/arm gestures near waist, original body placement and apparent camera distance",
     "allowed_identity_edit": "Head/hair, face, ears, necessary visible neck/collar contact and small exposed background only",
-    "protected": "Original body/arms/hands, clothes, caf\u00e9, full framing and source pixels outside permitted head integration"
+    "protected": "Original body/arms/hands, clothes, café, full framing and source pixels outside permitted head integration",
+    "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns"
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
     "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
     "image_package": "ORIGINAL_POSE_REVISION_READY; bowed-head/raised-hand handoff superseded",
-    "visual_result": "User likes latest external result's appearance but rejects its pose; no claim of source-pixel preservation for that result"
+    "visual_result": "User likes latest external result's appearance but rejects its pose; no claim of source-pixel preservation for that result",
+    "continuation": "READY_FOR_UNDERSTANDING_CONFIRMATION_ONLY; cloud tools and local files are not assumed available"
   },
   "permissions": {
     "local_project_setup": true,
@@ -103,7 +115,11 @@
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
       "scope": "Only the exact user-supplied attachment, copied to ignored assets; no Temp folder browsing",
       "local_copy": "assets/hand-pose-reference.png"
-    }
+    },
+    "accepted_skill_source_export": [
+      "graphify/SKILL.md",
+      "understand/SKILL.md"
+    ]
   },
-  "next_action": "User attaches the full original and identity sheet in the other chat, pastes the new original-pose prompt, and uses the latest result only as optional in-chat appearance guidance. No local generation or automatic transmission."
+  "next_action": "User supplies CONTINUE.md or its text/code ZIP to the chosen cloud chat. Astra reads supplied content, confirms the original-pose task and restrictions, ends with the required no-action note, then waits. No tool calls, generation or image transmission merely to acknowledge."
 }
