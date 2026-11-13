@@ -1,31 +1,32 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: replace the head identity in Pose (33).jpg using the user-selected November 12 generated appearance sheet. Preserve the café, burgundy outfit, body/hands and upright right-facing head pose. The earlier boutique/bowed-head plan has been superseded.
+Current state: two requested variants from the original cafe photograph. Version 1 used one model call and was rejected for a wall/hair integration artifact. No generated result is an accepted photographic master. The immutable original remains Pose (33).jpg.
 
-This repository is private. All local project work is in Downloads/Larpy; permitted user-file roots are Pictures and Downloads. Original images remain in place and immutable. Personal image binaries and generated artifacts are Git-ignored. No identity image has been generated or transmitted to an image service.
+Version 2 is a separate proposed pose: head bowed toward the lap, image-left hand raised to the forehead/temple, elbow bent, with nose/mouth/jaw visible. Its concrete package, expanded masks and third reference transmission await explicit approval. See prompts/VARIANT_2_EXECUTION_PACKAGE.md and STATE.json.
 
-## Current gate
+This repository is private. Personal photographs, generated images, diagnostic overlays and the user-supplied gesture attachment stay local and ignored by Git. New project work is under Downloads/Larpy; user-file roots remain Pictures and Downloads, with only the exact explicitly supplied attachment copied from its Temp path.
 
-The concrete proposal is in prompts/IMAGE_EXECUTION_PACKAGE.md. It includes exact references, the complete prompt, original-size boundary artifacts, verified local preservation and named transmissions. Wait for separate explicit user approval before generation or transmission. Current permissions are in STATE.json.
+## Current documents
 
-## Small project structure
+- PROJECT_BRIEF.md: current variant status plus retained photographic requirements.
+- MYAISELF.md: complete self-prompt, declaration, specifications and acceptance rules.
+- STATE.json: current permissions, inputs, verdict and next action; sole authority for live execution approval.
+- prompts/: issued version-1 package and used prompt; proposed complete version-2 package.
+- reviews/: approvals, explicit failure evidence, inputs/hashes, preservation checks and source-grounded mapping.
+- src/: offline prepare/compose/verify utility and 21 passing synthetic tests.
+- assets/ and outputs/: ignored personal images and local diagnostics.
 
-- PROJECT_BRIEF.md: current choices, complete historical photographic declaration, reference roles, method and acceptance rules.
-- MYAISELF.md: complete self-prompt, current specifications, declaration and acceptance criteria.
-- prompts/: actual proposed prompt and full approval package.
-- reviews/: source hashes, preservation dry run, verification and requirements/skill mapping.
-- src/: offline candidate preparation, bounded compositor and synthetic tests.
-- assets/ and outputs/: local ignored images and diagnostics.
+The issued version-1 proposal and pre-execution mapping snapshot are historical source material. They do not override current STATE.json permissions or version-1 rejection.
 
-No additional agents, browser, plugins, installations or external research were used. Existing Git authentication can publish text/code to this user-supplied private repository.
+## Verification and stop rule
 
-## Checks and use
+The compositor has 21 passing synthetic tests. Version 1 preserved all 705,301 protected pixels but failed photographic review. Version 2's exact 512-pixel crop and union mask passed a real-file no-change dry run, protecting 672,244 pixels. Pixel equality is not a visual-quality verdict.
+
+Inspect identity; head pose/scale/anatomy; hair/jaw/neck/collar; hand/arm/wrist anatomy and shadows; protected clothes/environment; full-frame coherence. Reject critical failures, preserve the original, and do not automatically retry.
 
 ~~~powershell
 python -B -m unittest discover -s src -p "test_*.py" -v
 python -B src/bounded_composite.py --help
 ~~~
 
-The prepare command handles candidate-only square resizing; compose requires exact source/candidate/mask/output/report paths and patch origin; verify checks protected decoded pixels. See the package for this task's exact geometry. No utility calls an image model or enforces user approval automatically: the approval gate governs the agent's workflow.
-
-Twenty-one synthetic tests passed. The café JPEG and proposed masks passed a no-change preservation dry run at 736 x 981 with zero changed protected pixels. This is preservation evidence, not a likeness or realism result. Reject any critical visual failure and never promote it to master.
+No additional agents, browser, plugins, installations or external research were used. One approved image-tool generation and its two named reference transmissions have occurred; no version-2 generation or third-reference transmission has occurred.

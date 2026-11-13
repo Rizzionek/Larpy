@@ -1,0 +1,15 @@
+{
+  "input_size": [
+    1254,
+    1254
+  ],
+  "output_size": [
+    400,
+    400
+  ],
+  "resized_candidate_only": true,
+  "removed_opaque_alpha": false,
+  "candidate_sha256": "ff170829ead30e2c97bebf95211a05b38bb7ff6dd84ddb86d53dc4dda9407989",
+  "prepared_sha256": "7c8ce79b6803a67f30317df72ace5060292b6611a16dbdd23b9dadbb5a5fff50",
+  "framing_alignment": "REQUIRES_VISUAL_INSPECTION"
+}

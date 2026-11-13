@@ -1,6 +1,16 @@
 # Precise Personal Photo Editing
 
-## Current approved task
+## Current variant status (supersedes the issued version-1 status below)
+
+- Version 1 consumed one approved generation. Protected-pixel verification passed, but local wall/hair integration failed after the documented repairs. It is REJECTED, not a new master. No automatic regeneration.
+- Version 2 is requested with head down and the supplied raised-hand gesture. Use the image-left arm/hand, bent elbow and partial forehead/temple contact, retaining visible nose/mouth/jaw. The other hand stays in its original place.
+- Raising the hand necessarily changes its forearm/sleeve, local folds, contact shadows and newly exposed small areas. The proposed union permits 49,772 pixels and protects 672,244. Its wider context crop is (112,150,624,662), 512 x 512.
+- The named hand attachment is copied to ignored assets/hand-pose-reference.png; only the exact supplied Temp file was accessed, with no Temp folder browsing. The proposed third transmission is a 400 x 400 gesture-only crop, not the full attachment.
+- The complete version-2 prompt, exact references, boundary, method, known failure and MYAISELF review are in prompts/VARIANT_2_EXECUTION_PACKAGE.md. Its approval and transmissions are PENDING. No second image-tool call has occurred.
+- Current permissions are in STATE.json. The original master remains the source JPEG; no rejected generation or composite is reused as master.
+- More context and a new gesture reference are changed experimental inputs, not evidence that the original photographic integration problem has been solved. Reject the second candidate if it repeats that failure.
+
+## Issued version-1 specification (historical; current status above)
 
 - Repository: https://github.com/Rizzionek/Larpy (verified private; existing Git credentials have write access). Local checkout: C:/Users/redio/Downloads/Larpy. Use this user-supplied repository's existing initial commit; do not import the previous local repository's history or configuration.
 - Only user files under C:/Users/redio/Pictures and C:/Users/redio/Downloads may be accessed for this work. All new project files live inside Downloads/Larpy. Do not read or move the former checkout outside these roots.

@@ -1,3 +1,7 @@
+# Current execution delta
+
+Version 1: one call consumed; protected pixels passed, local wall/hair integration failed. Version 2: head down, hand at forehead/temple, with necessary arm/sleeve changes; proposed 49,772-pixel union and three reference transmissions await approval. See STATE.json and prompts/VARIANT_2_EXECUTION_PACKAGE.md. The map below is the retained pre-generation version-1 map, not live approval state.
+
 # Requirements map — current café task
 
 This map uses the current user choices and selected files only. The original boutique/gray-outfit/bowed-head specifics are superseded. No other project history, instructions or user files outside Pictures/Downloads are used.

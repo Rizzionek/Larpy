@@ -26,8 +26,8 @@
     "Lighting/color/hair/neck/collar integration",
     "All six visual acceptance categories"
   ],
-  "image_generation_calls": 0,
-  "image_reference_transmissions": 0,
+  "image_generation_calls": 1,
+  "image_reference_transmissions": 2,
   "tested_source_sha256": {
     "src/bounded_composite.py": "c7427a528d1aedc75b2c73a7e50ecb2f2011a4eba8b1be2dd71df6cb9536d626",
     "src/test_bounded_composite.py": "2f88ba9b36cd6f3082c0e5f34571c9c5dcfa1820112105fa1c66562cb4cd46de"
@@ -46,5 +46,19 @@
     "image_binary_ignores": true,
     "explicit_text_code_allowlist": true
   },
-  "image_package_sha256": "bd76997a420201cbfaca6187836d8494947c9e015f1079943b8d52857c0a783c"
+  "image_package_sha256": "bd76997a420201cbfaca6187836d8494947c9e015f1079943b8d52857c0a783c",
+  "execution_results": {
+    "variant_1": {
+      "preservation": "PASS_ZERO_CHANGED_PROTECTED_PIXELS",
+      "visual": "REJECTED_WALL_HAIR_JOIN",
+      "report": "reviews/variant-1-review.md",
+      "master_promoted": false
+    },
+    "variant_2": {
+      "generation_calls": 0,
+      "package": "prompts/VARIANT_2_EXECUTION_PACKAGE.md",
+      "approval": "PENDING",
+      "dry_run": "reviews/variant-2-dry-run.json"
+    }
+  }
 }

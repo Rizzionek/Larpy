@@ -1,0 +1,23 @@
+{
+  "tool": "OpenAI image editing tool (image_gen)",
+  "variant": 1,
+  "model_calls": 1,
+  "prompt_file": "prompts/variant-1-used.txt",
+  "references": [
+    "outputs/image-package/cafe-head-context.png",
+    "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png"
+  ],
+  "transparent_background": false,
+  "requested_model_or_seed_or_exact_dimensions": null,
+  "actual_output": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "format": "PNG",
+    "sha256": "ff170829ead30e2c97bebf95211a05b38bb7ff6dd84ddb86d53dc4dda9407989"
+  },
+  "visual_verdict": "REJECTED; see reviews/variant-1-review.md",
+  "master_promoted": false
+}

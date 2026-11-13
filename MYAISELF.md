@@ -1,5 +1,7 @@
 # MYAISELF
 
+Current review context: version 1 is rejected for local wall/hair integration; version 2 has a proposed forehead/temple gesture package pending approval. STATE.json governs live permissions. Read reviews/variant-1-review.md and prompts/VARIANT_2_EXECUTION_PACKAGE.md before using the older specification below.
+
 A separate review role in the current response; no additional model or agent. Review both user assumptions and designer claims.
 
 ## Complete self-prompt (verbatim)
@@ -40,7 +42,7 @@ Do not claim to simulate my mind, access private thoughts, or possess hidden mod
 
 ## Current project specifications and acceptance
 
-## Current approved task
+## Issued version-1 specification (historical)
 
 - Repository: https://github.com/Rizzionek/Larpy (verified private; existing Git credentials have write access). Local checkout: C:/Users/redio/Downloads/Larpy. Use this user-supplied repository's existing initial commit; do not import the previous local repository's history or configuration.
 - Only user files under C:/Users/redio/Pictures and C:/Users/redio/Downloads may be accessed for this work. All new project files live inside Downloads/Larpy. Do not read or move the former checkout outside these roots.

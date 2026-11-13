@@ -1,5 +1,5 @@
 {
-  "current_task": "Await approval of the concrete café identity-edit package",
+  "current_task": "Await version-2 package approval; version 1 rejected after one generation",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -8,7 +8,7 @@
         736,
         981
       ],
-      "role": "café, outfit, body and right-facing head pose, lighting and source pixels"
+      "role": "caf\u00e9, outfit, body and right-facing head pose, lighting and source pixels"
     },
     "identity": {
       "path": "C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
@@ -20,25 +20,59 @@
       "role": "user-approved generated appearance sheet"
     },
     "angle_reference": null,
-    "proposed_boundary": {
-      "path": "outputs/image-package/head-boundary.png",
-      "sha256": "febbe44eb4037acc51d94552429ef9ebd96ec88485323657bf09df6089dcea50",
+    "hand_gesture_reference": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\assets\\hand-pose-reference.png",
+      "size": [
+        1060,
+        1026
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "sha256": "f2602ccf99ff476b7e2650a2dcf2f06a360673fe6482760f68f3886c876dde13",
+      "role": "Raised-hand/forearm gesture only; no outfit, room, reclining body or identity transfer"
+    },
+    "variant_2_proposal": {
+      "package": "prompts/VARIANT_2_EXECUTION_PACKAGE.md",
+      "inputs_record": "reviews/variant-2-inputs.json",
+      "context_box": [
+        112,
+        150,
+        624,
+        662
+      ],
+      "hard_mask": {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\variant-2-package\\combined-boundary.png",
+        "sha256": "6e0da597c55fd7ce289d560681ba138beec5f4dafc1ed58f171ce85afa1db954"
+      },
+      "blend": {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\variant-2-package\\combined-blend.png",
+        "sha256": "afaa6b67dd3cbc95b8e1e537fe62ca92a760988dd286734740776a57c82de640"
+      },
+      "gesture_crop": {
+        "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\variant-2-package\\gesture-context.png",
+        "sha256": "a4cdba4edf99302bf4d539eec081f9f8c50f9ab4c3d1d62025f201082add0891"
+      },
       "status": "PROPOSED_NOT_APPROVED"
     },
-    "wrist_region": null
+    "variant_1_boundary": {
+      "path": "outputs/image-package/head-boundary.png",
+      "sha256": "febbe44eb4037acc51d94552429ef9ebd96ec88485323657bf09df6089dcea50",
+      "status": "USED_FOR_REJECTED_VARIANT_1; NO_RETRY_APPROVED"
+    },
+    "separate_wrist_tone_correction": null
   },
   "approved_changes": {
-    "reference_choice": "Café master and upright right-facing pose explicitly selected; earlier boutique/bowed-head specifics superseded",
-    "proposed_image_edit": "Hair/head identity, ears and visible neck integration; remove source earring/neck tattoo; minimal exposed wall and immediate collar contact inside proposed boundary",
-    "image_edit_status": "PENDING_PACKAGE_APPROVAL",
-    "protected": "Original café, outfit, body, hands, wrists and all pixels outside approved boundary"
+    "master_selection": "Original cafe photograph, outfit and seated body retained as source; no generated image is a master",
+    "variant_1": "One approved right-facing identity attempt consumed and visually rejected; no retry approved",
+    "variant_2_proposal": "Head bowed toward lap, image-left hand at forehead/temple, bent arm and necessary sleeve/contact/exposed-area changes; pending updated package approval",
+    "protected_for_variant_2": "Image-right arm/hand, lower body, other clothes and all cafe pixels outside proposed union"
   },
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
-    "preservation": "21_SYNTHETIC_TESTS_PASS_AND_REAL_MASTER_NO_CHANGE_DRY_RUN_PASS",
-    "image_package": "READY_FOR_REVIEW_NOT_APPROVED",
-    "visual_result": "NOT_GENERATED_NOT_EVALUATED"
+    "preservation": "VERSION_1_ZERO_CHANGED_PROTECTED_PIXELS_BUT_VISUAL_FAIL; VERSION_2_REAL_FILE_DRY_RUN_PASS",
+    "image_package": "VERSION_2_READY_FOR_REVIEW_NOT_APPROVED",
+    "visual_result": "VARIANT_1_REJECTED: tile/hair boundary remains inconsistent after local-only repair; no master promotion"
   },
   "permissions": {
     "local_project_setup": true,
@@ -55,7 +89,28 @@
     "installations": false,
     "browser_or_plugin_use": false,
     "external_research": false,
-    "additional_account_access": false
+    "additional_account_access": false,
+    "approved_image_scope": {
+      "variant_1": {
+        "status": "ATTEMPT_CONSUMED_VISUAL_REVIEW_REJECTED",
+        "attempts_remaining": 0
+      },
+      "variant_2": {
+        "status": "CONCRETE_PACKAGE_PENDING_APPROVAL",
+        "head": "bowed toward lap, eyes down",
+        "hand_request": "Image-left hand raised against forehead/temple with bent elbow, guided by supplied attachment; keep nose/mouth/jaw visible",
+        "generation_authorized_now": false,
+        "package": "prompts/VARIANT_2_EXECUTION_PACKAGE.md",
+        "package_sha256": "f71c23569ed5de2b1555157c2af8b6f4a2ce82f71295b87d302e0119e392df2a"
+      },
+      "automatic_retries": false,
+      "personal_image_binaries_in_git": false
+    },
+    "explicit_attachment_exception": {
+      "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
+      "scope": "Only the exact user-supplied attachment, copied to ignored assets; no Temp folder browsing",
+      "local_copy": "assets/hand-pose-reference.png"
+    }
   },
-  "next_action": "Show the concrete image package with full prompt and overlay, and wait for explicit approval of one generation and the two named reference transmissions."
+  "next_action": "Show version-1 rejection and the complete version-2 package with expanded masks and three transmissions; await explicit approval before the second image-tool call."
 }

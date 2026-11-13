@@ -1,7 +1,7 @@
 {
   "project": {
     "name": "Larpy",
-    "description": "Current café identity edit; source-grounded adapted Understand map. No personal image pixels enter graph extraction.",
+    "description": "Current caf\u00e9 identity edit; source-grounded adapted Understand map. No personal image pixels enter graph extraction.",
     "languages": [
       "Markdown",
       "JSON",
@@ -13,7 +13,8 @@
     ],
     "analyzedAt": "2026-11-13",
     "gitCommitHash": null,
-    "provenance": "Current worktree snapshot; source SHA-256 recorded in mapping-results.json. No native .ua/dashboard pipeline."
+    "provenance": "Current worktree snapshot; source SHA-256 recorded in mapping-results.json. No native .ua/dashboard pipeline.",
+    "snapshot_status": "PRE_EXECUTION_SETUP_SNAPSHOT; current variants and permissions are in STATE.json"
   },
   "nodes": [
     {
@@ -21,7 +22,7 @@
       "name": "Current photographic brief",
       "type": "document",
       "filePath": "PROJECT_BRIEF.md",
-      "summary": "Current café master and right-facing pose, complete historical declaration, method and acceptance criteria",
+      "summary": "Current caf\u00e9 master and right-facing pose, complete historical declaration, method and acceptance criteria",
       "tags": [
         "current_project"
       ],
@@ -108,7 +109,7 @@
       "id": "concept:original_master",
       "name": "Immutable original master",
       "type": "concept",
-      "summary": "Pose (33).jpg establishes café, outfit, original pose and immutable pixels",
+      "summary": "Pose (33).jpg establishes caf\u00e9, outfit, original pose and immutable pixels",
       "tags": [
         "requirement"
       ],

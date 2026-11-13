@@ -1,0 +1,14 @@
+{
+  "input_hashes": true,
+  "context_and_gesture_crops_exact": true,
+  "hard_and_blend_masks_valid": true,
+  "full_prompt_in_package": true,
+  "package_sha256": "f71c23569ed5de2b1555157c2af8b6f4a2ce82f71295b87d302e0119e392df2a",
+  "tested_compositor_unchanged": true,
+  "real_file_dry_run_all_pixels_equal": true,
+  "personal_images_ignored": true,
+  "generation_and_transmission_approval": "PENDING",
+  "permitted_pixels": 49772,
+  "protected_pixels": 672244,
+  "limitations": "Preservation verified; anatomy, likeness, hand pose, tile/hair integration and photographic coherence not established"
+}

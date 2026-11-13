@@ -1,0 +1,12 @@
+{
+  "observed_failure": "First composite has a small kink/ghost in the tile line above/right of hair.",
+  "cause": "Generated wall does not align with unchanged source grout at the composite boundary.",
+  "first_composite_verdict": "REJECTED_FOR_LOCAL_BACKGROUND_SEAM; not promoted to master",
+  "concrete_correction": "Restore already-visible source wall; reconstruct the tiny newly exposed strip with unoccluded tile pixels sampled 60 rows above and one column left. Confined to approved mask and background-classified pixels.",
+  "source_wall_pixels_restored": 1349,
+  "newly_exposed_tile_pixels_sampled": 300,
+  "candidate_pixels_changed": 1647,
+  "new_model_calls": 0,
+  "original_master_changed": false,
+  "next_step": "Recompose once and inspect; no automatic model retry."
+}

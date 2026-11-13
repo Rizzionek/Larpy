@@ -1,0 +1,7 @@
+{
+  "observed_issue": "First repair retained candidate wall pixels beside the old hair because the hair-proximity guard excluded them, despite their being visible wall in the original.",
+  "concrete_change": "Remove the hair-proximity exclusion for source-confirmed low-chroma visible wall only; keep the existing tiny newly exposed tile patch. No face or hair-classified candidate pixels are changed.",
+  "additional_source_wall_pixels_restored": 396,
+  "new_model_calls": 0,
+  "next_step": "Inspect final local correction; reject if a visible seam remains."
+}

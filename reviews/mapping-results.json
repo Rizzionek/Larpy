@@ -101,5 +101,7 @@
     "extra_agents": 0,
     "external_model_calls": 0,
     "session_tokens": null
-  }
+  },
+  "freshness_status": "PRE_EXECUTION_SNAPSHOT; source fingerprints intentionally retained, not refreshed to imply current semantic coverage",
+  "current_authority": "STATE.json and prompts/VARIANT_2_EXECUTION_PACKAGE.md"
 }
