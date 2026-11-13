@@ -1,0 +1,105 @@
+{
+  "understand_integrity": {
+    "nodes": 18,
+    "edges": 30,
+    "unique_ids": true,
+    "valid_endpoints": true,
+    "valid_layers_and_tour": true,
+    "native_schema_validation": "NOT_RUN"
+  },
+  "graphify": {
+    "nodes": 65,
+    "edges": 151,
+    "communities": 9,
+    "cohesion_scores": {
+      "0": 0.24166666666666667,
+      "1": 0.225,
+      "2": 0.2222222222222222,
+      "3": 0.5333333333333333,
+      "4": 0.7333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.5,
+      "7": 1.0,
+      "8": 1.0
+    },
+    "health": {
+      "node_count": 65,
+      "unverified_node_count": 0,
+      "raw_edge_count": 152,
+      "non_object_edges": 0,
+      "missing_endpoint_edges": 0,
+      "dangling_endpoint_edges": 0,
+      "external_reference_edges": 0,
+      "self_loop_edges": 0,
+      "valid_candidate_edges": 152,
+      "exact_duplicate_edges": 0,
+      "directed_unique_endpoint_pairs": 151,
+      "directed_same_endpoint_collapsed_edges": 1,
+      "undirected_unique_endpoint_pairs": 151,
+      "undirected_same_endpoint_collapsed_edges": 1,
+      "same_endpoint_group_count": 1,
+      "relation_variant_groups": 1,
+      "source_file_variant_groups": 0,
+      "source_location_variant_groups": 0,
+      "context_variant_groups": 0,
+      "post_build_graph_type": "DiGraph",
+      "post_build_node_count": 65,
+      "post_build_edge_count": 151,
+      "post_build_error": "",
+      "examples": [
+        {
+          "source": "src_test_bounded_composite",
+          "target": "unittest",
+          "edge_count": 2,
+          "relations": [
+            "imports",
+            "imports_from"
+          ],
+          "source_files": [
+            "src/test_bounded_composite.py"
+          ],
+          "source_locations": [
+            "L6",
+            "L7"
+          ],
+          "contexts": [
+            "import"
+          ]
+        }
+      ]
+    },
+    "external_imports": [
+      "argparse",
+      "hashlib",
+      "json",
+      "numpy",
+      "pathlib",
+      "pil",
+      "tempfile",
+      "unittest"
+    ]
+  },
+  "source_sha256": {
+    "MYAISELF.md": "0c0d3a6e6ee229faf19ab701a81b908c93f4ba5723dda62d89629b6b09ff561b",
+    "PROJECT_BRIEF.md": "f050b1fc0772a6c197649f66fc76f31562069007fcb1015edf68804eb1bbd6ca",
+    "README.md": "e2c615a51f44407b543478cce8b28d0ea7dfe70844725fc2301142fa5fbca3ed",
+    "STATE.json": "05a95e132f0afccca3b5eaf678cf3668eab5a201eab18a08a14c69cd7593f461",
+    "prompts/IMAGE_EXECUTION_PACKAGE.md": "bd76997a420201cbfaca6187836d8494947c9e015f1079943b8d52857c0a783c",
+    "prompts/head-edit.md": "e7626f279bd1dcd053da670ee5c42cbe70dddbfc25b013d86648ee3cf48e3e00",
+    "reviews/image-package-inputs.json": "24c1dae8b3940b60dd7e80321e07ca0337cb61419270e01cd0b6f810e1e58220",
+    "reviews/package-review.md": "d82823cdf10b474cf0c5a99a434c86f90c14c449f3befe8c18ef01ab86d8c806",
+    "reviews/requirements-map.md": "50f5e8f9ac5dda37fa95d7084c578f23735975d22afb40e2e1984c4b16d8915d",
+    "reviews/skill-application.md": "4dd6b1bef85aab42dd0bb9abab5ecf1cf76aa96b596a9a4f0b043217a5e160b3",
+    "src/bounded_composite.py": "c7427a528d1aedc75b2c73a7e50ecb2f2011a4eba8b1be2dd71df6cb9536d626",
+    "src/test_bounded_composite.py": "2f88ba9b36cd6f3082c0e5f34571c9c5dcfa1820112105fa1c66562cb4cd46de"
+  },
+  "warnings": [
+    "Simple directed export merges the test file's import unittest and from unittest import mock into one dependency link; raw extraction retains both."
+  ],
+  "workflow": "Adapted in-session semantic map and local AST/build/cluster/export; no full native pipeline, browser or image corpus",
+  "cost": {
+    "extra_agents": 0,
+    "external_model_calls": 0,
+    "session_tokens": null
+  }
+}

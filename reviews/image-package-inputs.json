@@ -1,0 +1,154 @@
+{
+  "master": {
+    "path": "C:\\Users\\redio\\Pictures\\POSES\\Pose (33).jpg",
+    "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+    "size": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "exif_orientation": null
+  },
+  "identity": {
+    "path": "C:\\Users\\redio\\Downloads\\ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+    "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGB",
+    "exif_orientation": null,
+    "role": "approved generated appearance sheet; no proof of unseen anatomy"
+  },
+  "context_crop": {
+    "box": [
+      160,
+      140,
+      560,
+      540
+    ],
+    "size": [
+      400,
+      400
+    ],
+    "pixels_equal_source_crop": true
+  },
+  "editable_boundary": {
+    "polygon": [
+      [
+        342,
+        202
+      ],
+      [
+        388,
+        196
+      ],
+      [
+        424,
+        202
+      ],
+      [
+        449,
+        218
+      ],
+      [
+        458,
+        245
+      ],
+      [
+        459,
+        269
+      ],
+      [
+        467,
+        286
+      ],
+      [
+        459,
+        296
+      ],
+      [
+        458,
+        311
+      ],
+      [
+        444,
+        327
+      ],
+      [
+        425,
+        338
+      ],
+      [
+        424,
+        349
+      ],
+      [
+        415,
+        361
+      ],
+      [
+        399,
+        371
+      ],
+      [
+        380,
+        355
+      ],
+      [
+        363,
+        338
+      ],
+      [
+        359,
+        315
+      ],
+      [
+        344,
+        298
+      ],
+      [
+        336,
+        274
+      ],
+      [
+        332,
+        244
+      ],
+      [
+        334,
+        220
+      ]
+    ],
+    "size": [
+      736,
+      981
+    ],
+    "permitted_pixels": 16715,
+    "wrist_region": null,
+    "blend": "Four interior one-pixel erosions with alpha 64/128/192/255; zero outside hard mask"
+  },
+  "original_file_unchanged": true,
+  "artifacts": {
+    "cafe-head-context.png": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\image-package\\cafe-head-context.png",
+      "sha256": "67df226df5a9e9011017f8b028132b62730e48210e4154eacfc5aecc980443f4"
+    },
+    "head-boundary.png": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\image-package\\head-boundary.png",
+      "sha256": "febbe44eb4037acc51d94552429ef9ebd96ec88485323657bf09df6089dcea50"
+    },
+    "head-blend.png": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\image-package\\head-blend.png",
+      "sha256": "10aa5e8cc4bb81b16c6d14afc5a0ec03a29331a47bb99d4beda4ff56349d0593"
+    },
+    "editable-boundary-overlay.png": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\image-package\\editable-boundary-overlay.png",
+      "sha256": "6dc257e6ad0affa5a9605c88faeb8d842ebff9446a876d992b343c86cecf052d"
+    },
+    "boundary-native-detail.png": {
+      "path": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\image-package\\boundary-native-detail.png",
+      "sha256": "7190391bbaa474bba0c030e240a01f5e1296ed353075db1233db79da5c8dcaa0"
+    }
+  }
+}

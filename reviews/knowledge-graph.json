@@ -1,0 +1,578 @@
+{
+  "project": {
+    "name": "Larpy",
+    "description": "Current café identity edit; source-grounded adapted Understand map. No personal image pixels enter graph extraction.",
+    "languages": [
+      "Markdown",
+      "JSON",
+      "Python"
+    ],
+    "frameworks": [
+      "Pillow",
+      "NumPy"
+    ],
+    "analyzedAt": "2026-11-13",
+    "gitCommitHash": null,
+    "provenance": "Current worktree snapshot; source SHA-256 recorded in mapping-results.json. No native .ua/dashboard pipeline."
+  },
+  "nodes": [
+    {
+      "id": "document:PROJECT_BRIEF.md",
+      "name": "Current photographic brief",
+      "type": "document",
+      "filePath": "PROJECT_BRIEF.md",
+      "summary": "Current café master and right-facing pose, complete historical declaration, method and acceptance criteria",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "config:STATE.json",
+      "name": "Current permissions and next action",
+      "type": "config",
+      "filePath": "STATE.json",
+      "summary": "References selected; setup/publication approved, image generation and transmission unapproved",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "document:MYAISELF.md",
+      "name": "Independent review role",
+      "type": "document",
+      "filePath": "MYAISELF.md",
+      "summary": "Full self-prompt and three-part challenge format",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "document:prompts/head-edit.md",
+      "name": "Complete proposed generation prompt",
+      "type": "document",
+      "filePath": "prompts/head-edit.md",
+      "summary": "Draft only; no image-tool use",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "name": "Separate image approval package",
+      "type": "document",
+      "filePath": "prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "summary": "Concrete package with exact references, complete prompt, fixed mask and named transmissions; awaiting user approval",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "document:reviews/requirements-map.md",
+      "name": "Requirements and execution map",
+      "type": "document",
+      "filePath": "reviews/requirements-map.md",
+      "summary": "Source-grounded requirements, flow, enforcement and acceptance",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "file:src/bounded_composite.py",
+      "name": "Local bounded compositor",
+      "type": "file",
+      "filePath": "src/bounded_composite.py",
+      "summary": "Candidate-only prepare, explicitly bounded compose and lossless decoded verify",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "file:src/test_bounded_composite.py",
+      "name": "Synthetic preservation tests",
+      "type": "file",
+      "filePath": "src/test_bounded_composite.py",
+      "summary": "21 synthetic tests of bounded edits, preparation, preservation and rejection conditions",
+      "tags": [
+        "current_project"
+      ],
+      "complexity": null
+    },
+    {
+      "id": "concept:original_master",
+      "name": "Immutable original master",
+      "type": "concept",
+      "summary": "Pose (33).jpg establishes café, outfit, original pose and immutable pixels",
+      "tags": [
+        "requirement"
+      ],
+      "status": "SELECTED_VERIFIED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:identity_reference",
+      "name": "Selected identity portrait",
+      "type": "concept",
+      "summary": "User selected November 12 six-view appearance sheet; no proof of unseen anatomy",
+      "tags": [
+        "requirement"
+      ],
+      "status": "SELECTED_GENERATED_APPEARANCE",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:head_boundary",
+      "name": "Small head and integration boundary",
+      "type": "concept",
+      "summary": "16,715 permitted head/hair/ear/neck pixels; 705,301 protected source pixels",
+      "tags": [
+        "requirement"
+      ],
+      "status": "PROPOSED_NOT_APPROVED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:wrist_boundary",
+      "name": "Separate optional wrist region",
+      "type": "concept",
+      "summary": "No wrist operation or wrist mask for first attempt",
+      "tags": [
+        "requirement"
+      ],
+      "status": "NONE_IN_PACKAGE",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:bounded_compositing",
+      "name": "Masked local compositing",
+      "type": "concept",
+      "summary": "Masked local compositing",
+      "tags": [
+        "requirement"
+      ],
+      "status": "IMPLEMENTED_SYNTHETICALLY_TESTED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:pixel_verification",
+      "name": "Decoded equality outside boundary",
+      "type": "concept",
+      "summary": "Decoded equality outside boundary",
+      "tags": [
+        "requirement"
+      ],
+      "status": "IMPLEMENTED_SYNTHETICALLY_TESTED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:visual_acceptance",
+      "name": "Six-category photographic inspection",
+      "type": "concept",
+      "summary": "Six-category photographic inspection",
+      "tags": [
+        "requirement"
+      ],
+      "status": "NOT_EVALUATED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:image_approval",
+      "name": "Explicit image-package approval",
+      "type": "concept",
+      "summary": "Explicit image-package approval",
+      "tags": [
+        "requirement"
+      ],
+      "status": "NOT_GRANTED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:transmission_approval",
+      "name": "Explicit named-reference transmission approval",
+      "type": "concept",
+      "summary": "Explicit named-reference transmission approval",
+      "tags": [
+        "requirement"
+      ],
+      "status": "NOT_GRANTED",
+      "evidence_file": "reviews/requirements-map.md"
+    },
+    {
+      "id": "concept:stop_rule",
+      "name": "Reject critical failures and justify next attempt",
+      "type": "concept",
+      "summary": "Reject critical failures and justify next attempt",
+      "tags": [
+        "requirement"
+      ],
+      "status": "REQUIRED",
+      "evidence_file": "reviews/requirements-map.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:original_master",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:identity_reference",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:head_boundary",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:wrist_boundary",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:bounded_compositing",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:pixel_verification",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:visual_acceptance",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:image_approval",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:transmission_approval",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:PROJECT_BRIEF.md",
+      "target": "concept:stop_rule",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "PROJECT_BRIEF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "config:STATE.json",
+      "target": "concept:image_approval",
+      "type": "configures",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "STATE.json",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "config:STATE.json",
+      "target": "concept:transmission_approval",
+      "type": "configures",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "STATE.json",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:MYAISELF.md",
+      "target": "concept:visual_acceptance",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "MYAISELF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:MYAISELF.md",
+      "target": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "MYAISELF.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:image_approval",
+      "target": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "concept:original_master",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "concept:identity_reference",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "concept:head_boundary",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "concept:transmission_approval",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "document:prompts/head-edit.md",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+      "target": "concept:bounded_compositing",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:bounded_compositing",
+      "target": "concept:head_boundary",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:bounded_compositing",
+      "target": "concept:original_master",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "file:src/bounded_composite.py",
+      "target": "concept:bounded_compositing",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "src/bounded_composite.py",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "file:src/bounded_composite.py",
+      "target": "concept:pixel_verification",
+      "type": "documents",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "src/bounded_composite.py",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "file:src/test_bounded_composite.py",
+      "target": "file:src/bounded_composite.py",
+      "type": "imports",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "src/test_bounded_composite.py",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:pixel_verification",
+      "target": "concept:original_master",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:visual_acceptance",
+      "target": "concept:identity_reference",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:stop_rule",
+      "target": "concept:visual_acceptance",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    },
+    {
+      "source": "concept:stop_rule",
+      "target": "concept:pixel_verification",
+      "type": "depends_on",
+      "direction": "outgoing",
+      "weight": 1,
+      "evidence_file": "reviews/requirements-map.md",
+      "evidence_status": "EXTRACTED_FROM_PROJECT_SPECIFICATION"
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:authority",
+      "name": "Requirements and authority",
+      "description": "User declaration, current permissions, review role",
+      "nodeIds": [
+        "document:PROJECT_BRIEF.md",
+        "config:STATE.json",
+        "document:MYAISELF.md"
+      ]
+    },
+    {
+      "id": "layer:package",
+      "name": "Image approval package",
+      "description": "References, prompt, masks and named transmissions before generation",
+      "nodeIds": [
+        "document:prompts/head-edit.md",
+        "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+        "concept:image_approval",
+        "concept:transmission_approval",
+        "concept:original_master",
+        "concept:identity_reference",
+        "concept:head_boundary",
+        "concept:wrist_boundary"
+      ]
+    },
+    {
+      "id": "layer:preservation",
+      "name": "Local preservation",
+      "description": "Compositor and meaningful synthetic verification",
+      "nodeIds": [
+        "file:src/bounded_composite.py",
+        "file:src/test_bounded_composite.py",
+        "concept:bounded_compositing",
+        "concept:pixel_verification"
+      ]
+    },
+    {
+      "id": "layer:review",
+      "name": "Acceptance and stop gate",
+      "description": "Map, designer inspection and critical-failure rejection",
+      "nodeIds": [
+        "document:reviews/requirements-map.md",
+        "concept:visual_acceptance",
+        "concept:stop_rule"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Read approved scope",
+      "description": "Use current brief and STATE permissions",
+      "nodeIds": [
+        "document:PROJECT_BRIEF.md",
+        "config:STATE.json"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Inspect separate approval package",
+      "description": "Inspect selected references, full prompt, fixed proposed masks and named transmissions; image approval pending",
+      "nodeIds": [
+        "document:prompts/IMAGE_EXECUTION_PACKAGE.md",
+        "document:prompts/head-edit.md"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Understand preservation and its limits",
+      "description": "Check implementation, synthetic tests, and requirements map",
+      "nodeIds": [
+        "file:src/bounded_composite.py",
+        "file:src/test_bounded_composite.py",
+        "document:reviews/requirements-map.md"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Apply independent acceptance review",
+      "description": "MYAISELF challenges assumptions; user approves execution separately",
+      "nodeIds": [
+        "document:MYAISELF.md",
+        "concept:visual_acceptance",
+        "concept:stop_rule"
+      ]
+    }
+  ]
+}

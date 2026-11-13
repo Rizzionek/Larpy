@@ -1,0 +1,61 @@
+{
+  "current_task": "Await approval of the concrete café identity-edit package",
+  "selected_inputs": {
+    "photographic_master": {
+      "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
+      "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+      "dimensions": [
+        736,
+        981
+      ],
+      "role": "café, outfit, body and right-facing head pose, lighting and source pixels"
+    },
+    "identity": {
+      "path": "C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png",
+      "sha256": "7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "role": "user-approved generated appearance sheet"
+    },
+    "angle_reference": null,
+    "proposed_boundary": {
+      "path": "outputs/image-package/head-boundary.png",
+      "sha256": "febbe44eb4037acc51d94552429ef9ebd96ec88485323657bf09df6089dcea50",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    "wrist_region": null
+  },
+  "approved_changes": {
+    "reference_choice": "Café master and upright right-facing pose explicitly selected; earlier boutique/bowed-head specifics superseded",
+    "proposed_image_edit": "Hair/head identity, ears and visible neck integration; remove source earring/neck tattoo; minimal exposed wall and immediate collar contact inside proposed boundary",
+    "image_edit_status": "PENDING_PACKAGE_APPROVAL",
+    "protected": "Original café, outfit, body, hands, wrists and all pixels outside approved boundary"
+  },
+  "latest_verdict": {
+    "local_setup": "READY",
+    "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
+    "preservation": "21_SYNTHETIC_TESTS_PASS_AND_REAL_MASTER_NO_CHANGE_DRY_RUN_PASS",
+    "image_package": "READY_FOR_REVIEW_NOT_APPROVED",
+    "visual_result": "NOT_GENERATED_NOT_EVALUATED"
+  },
+  "permissions": {
+    "local_project_setup": true,
+    "private_text_code_publication_to": "https://github.com/Rizzionek/Larpy",
+    "allowed_user_file_roots": [
+      "C:/Users/redio/Pictures",
+      "C:/Users/redio/Downloads"
+    ],
+    "selected_skills_with_documented_adaptations": true,
+    "image_generation": false,
+    "reference_transmission": false,
+    "personal_image_binaries_in_git": false,
+    "additional_agents": false,
+    "installations": false,
+    "browser_or_plugin_use": false,
+    "external_research": false,
+    "additional_account_access": false
+  },
+  "next_action": "Show the concrete image package with full prompt and overlay, and wait for explicit approval of one generation and the two named reference transmissions."
+}
