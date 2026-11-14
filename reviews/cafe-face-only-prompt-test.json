@@ -1,0 +1,34 @@
+{
+  "stage": "PROMPT_AND_REFERENCES_ONLY_NO_GENERATION",
+  "image_1": {
+    "name": "Pose (33).jpg",
+    "role": "Original cafe photograph: pose, gaze, scale, outfit, framing and lighting authority",
+    "included_in_zip": false,
+    "source": "Use the original photo supplied in the latest user message; original bytes are unavailable in this cloud workspace.",
+    "historical_dimensions": [
+      736,
+      981
+    ],
+    "historical_hash_not_reverified": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538"
+  },
+  "included_files": [
+    {
+      "name": "prompt.txt",
+      "source_repo_path": "prompts/cafe-face-only-pose-test.txt",
+      "sha256": "763d9613b973e26b6090a73c4e7d78db7a6bcd9f278a12d88ef22d28d5d75c19",
+      "bytes": 3805
+    },
+    {
+      "name": "02-identity-sheet.png",
+      "source_repo_path": "images/sheet-fixed.png",
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05",
+      "bytes": 1664457
+    },
+    {
+      "name": "03-neutral-front.png",
+      "source_repo_path": "images/front-neutral.png",
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+      "bytes": 2048211
+    }
+  ]
+}

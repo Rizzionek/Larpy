@@ -4,61 +4,57 @@ Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Current clo
 
 ## 1. Goal and response requirements
 
-The goal is a convincing photograph with recognizable personal likeness, plausible pose/anatomy, and verified preservation outside agreed edit regions. The current sheet prepares appearance references for later testing. Uploaded generated portraits are the user's chosen replacement sources; they do not independently establish unseen anatomy or real-world likeness.
+The goal is a convincing photographic result with recognizable personal likeness, plausible anatomy/perspective and preservation outside the agreed edit area. For SCENE edits, the original scene photograph controls head turn/tilt, gaze, scale, camera projection, expression, body pose, clothing and surroundings. The portrait sheet and standalone images supply facial appearance evidence; adapt those features to the scene's actual projection. Do not transfer a sheet pose, interpret a literal 180° as the requested camera angle, or paste/rotate a flat portrait. This is a durable correction from the user's latest instruction. Direct source copying in the prior SHEET-ASSEMBLY task does not prescribe the scene-edit method.
 
-The user asked whether the goal, plan and expected response were understood. Read the live state, photographic declaration and MYAISELF instructions; explain the concrete method and evidence, label preferences/assumptions/unknowns, and challenge ineffective methods. MYAISELF is a review role in the same response, without an extra agent: (1) most consequential objection, (2) corrected requirement or practical alternative, (3) READY or BLOCKED with a brief reason. READY does not authorize further work or guarantee an image outcome.
+The current scope is FACE ONLY: preserve original hair/head silhouette, ears/earring, neck/tattoo, body, hands, outfit and environment. Older café prompts permitting changes to hair, ears, neck, tattoos, hands or pose are superseded for this test. Small integration blending must stay inside the agreed facial boundary.
+
+Respond with concrete requirements, method and evidence; distinguish observed evidence, preferences, assumptions and unknowns. MYAISELF reviews both user requirements and the designer's method in the same response, without an extra agent: (1) most consequential objection, (2) practical correction, (3) READY or BLOCKED with a reason. READY is not execution permission or a guarantee of photographic success.
 
 ## 2. Latest request and live task
 
-The user clarified that only the two center views inside the marked rectangle should be replaced: neutral FRONT above and FRONT SMILE below, using the prepared standalone portraits. The four side panels and labels stay fixed. The user supplied photos.zip, containing exactly three PNGs and no documents/instructions.
+The user supplied a visible attachment of Pose (33).jpg, identified it as the pose AND outfit to preserve, and asked for a saved test prompt plus the images to attach. This is PROMPT/REFERENCE PREPARATION ONLY. No new face edit, generation or image-service transmission was requested or performed in this turn.
 
-Latest execution request, verbatim:
-
-```text
-alright generate the fixed sheet and pushed all this image in github
-```
-
-Latest clarification about response expectations, verbatim:
+Latest request, verbatim:
 
 ```text
-so have you read the goal and the plan we try to acheive and how should you be ersponded?
+Alright, this is the pose and, at the same time, the drip. The only element that must be changed is the face, and the face doesn’t have to be a replica of portrait sheet .\
+\
+MY images and my portrait sheet must match the direction the actual person is looking in adapable way basically editing it to fit in that postiion. That way we don’t create something that doesn’t fit the face, body, and viewing direction. Got it?\
+\
+Because on the portrait sheet I’m turning my face 180°, you have to place my whole face at 180° and expect it to look good. No, it must be accurate. Remember, this is something you must learn. lets test first with the prompt then you when you preserved the prompt give along side it the image that  should attatch it to it
 ```
 
-The sheet replacement is complete locally and the four authorized image files are included in this repository revision for the requested push. Present the finished sheet for user likeness review. No café test was performed, and no automatic additional generation is approved. The previous final-gate freeze and no-images-in-Git rule were superseded only for this expressly requested sheet operation and its four image files.
+Prepared: prompts/cafe-face-only-pose-test.txt; prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md; local outputs/cafe-face-only-prompt-test.zip. The ZIP includes the exact prompt, byte-exact copies of the fixed sheet and neutral portrait, attachment instructions and manifest. The original café photo is visible in the conversation, but its original file bytes are not available in this cloud workspace and it is NOT inside the ZIP. Tell the user to attach the original they just supplied as Image 1. No failed edit or generated candidate exists for this prompt test.
 
 ## 3. Current files and input roles
 
-| Versioned path | Uploaded name / role |
-| --- | --- |
-| images/front-neutral.png | ChatGPT Image 14 Nov 2026, 01_06_07.png; neutral standalone, top-center FRONT. |
-| images/front-smile.png | ChatGPT Image 14 Nov 2026, 01_07_13.png; smiling standalone, bottom-center FRONT SMILE. |
-| images/sheet-original.png | ChatGPT Image 14 Nov 2026, 01_06_19.png; clean 1536 × 1024 sheet before center replacement. |
-| images/sheet-fixed.png | Current 1536 × 1024 sheet with direct source-derived center faces. |
+Attach the following to a later external test in this order:
+1. Pose (33).jpg — complete original café photo supplied in the latest message; sole authority for pose, gaze, head/body placement, framing, outfit, lighting and scene. Historical Windows path C:/Users/redio/Pictures/POSES/Pose (33).jpg. Historical dimensions 736 × 981; historical SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. These original file bytes were NOT reverified or copied here. Windows paths do not provide cloud access.
+2. images/sheet-fixed.png — complete multi-view appearance sheet; prepared as 02-identity-sheet.png in the local ZIP. The right-facing views help interpret identity in this scene, but the scene remains the angle authority.
+3. images/front-neutral.png — supporting high-resolution facial identity detail; prepared as 03-neutral-front.png. Do not import its frontal projection or studio lighting. No standalone smile is needed for this neutral scene test.
 
-All three uploaded originals retain their exact bytes. The smile upload matches the historical generated candidate f1523ffe155e28885e269d129dd08e0fa9c17efb553968fc1073701900eb915f, not the historical final composite 95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0; that distinction was reported to the user before they authorized this operation. Use their supplied version for the current replacements. No real video frames or café photograph were supplied to this cloud checkout.
-
-Hashes and exact edit rectangles are recorded in reviews/sheet-center-swap.json. See images/README.md for previews and file roles. Other historical media remain unavailable unless separately supplied.
+Existing versioned images remain images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png, under the previous explicit publication approval. Their hashes and previous sheet-preservation evidence remain in reviews/sheet-center-swap.json. The current reference-pack manifest is reviews/cafe-face-only-prompt-test.json. Real video frames remain unavailable in this cloud checkout. Generated portraits guide desired appearance and do not prove unseen anatomy.
 
 ## 4. Method, verification and MYAISELF
 
-One image-tool edit used the full clean sheet plus the two full uploaded standalone portraits as references; prompt: prompts/sheet-center-swap.txt. The generated candidate reinterpreted center faces and changed exterior pixels. It was not accepted as the finished sheet. No further generation call was made.
+Saved the exact standalone prompt and complete reference roles. It derives the facial perspective from Pose (33).jpg, preserves that person's current image-right look and body/head connection, edits facial identity only, and keeps the full frame and source outfit. It explicitly excludes the old bowed-head/hand-to-temple plan and wider head/hair/neck edits. It does not force the sheet's smile or numeric face rotation.
 
-The final sheet uses direct source compositing with ImageMagick: uniformly reduce each uploaded portrait to 34% (369 × 492), place at (+65,+27) within its center panel, retain opaque source head/face pixels, and blend only background and lower-neck edges into the generated layout. Copy the completed center panels onto the immutable original sheet. This is a local composite with generated layout/integration support, not an untouched native generation or pixel identity at original resolution.
+Prompt/reference preparation verification: the ZIP opens successfully; its prompt matches the saved prompt byte-for-byte; its two PNGs match the versioned originals byte-for-byte. No image edits, masks, exterior-pixel tests or generation were performed for this new scene test. A written prompt cannot enforce pixel preservation; an actual verified edit needs the original file, an agreed facial mask, bounded compositing and post-edit comparisons. Do not present historical preservation results as checks of this unexecuted test.
 
-Permitted rectangles (x0,y0,x1,y1; upper bounds exclusive): FRONT (518,10,1018,458), FRONT SMILE (518,496,1018,945). Verification PASS: original 1536 × 1024 dimensions; 1,124,364 protected pixels and zero changes outside these rectangles; 96,820 fully opaque source pixels per panel exactly match the resized supplied portrait. Uploaded originals are byte-exact. Full sheet inspected for face placement and integration; user likeness approval remains pending. Exact source-byte checks, transforms, generated-candidate hash and final file hash are in reviews/sheet-center-swap.json.
+MYAISELF:
+1. Objection: copying a portrait-sheet pose can mismatch the original head/body/gaze, and text instructions alone cannot prove pixel preservation.
+2. Correction: source-photo projection controls the edit; use sheet/neutral references for identity, keep hair/ears/neck/outfit fixed, and verify a bounded face edit separately from likeness during execution.
+3. READY for this saved prompt and attachment package. Generation and final-image verification have not occurred and are not authorized by a prompt-only request.
 
-MYAISELF review:
-1. Objection: generating from portrait references can redraw the very faces that were meant to be identical; pixel preservation alone does not establish likeness.
-2. Correction: final center faces come directly from the uploaded portraits after uniform resampling; preserve all exterior pixels and report source fidelity separately from real-person recognition.
-3. READY for user review and the explicitly requested GitHub publication. No renewed generation permission or automatic café test follows from this verdict.
+Previous completed sheet assembly: images/sheet-fixed.png uses uniformly resized supplied frontal faces, with zero changed pixels outside its two center panels; that is historical sheet evidence, not a method for pasting a flat face into this scene. Details: reviews/sheet-center-swap.json.
 
 ## 5. Permissions and next action
 
-The latest user request explicitly authorizes publication to the existing Rizzionek/Larpy repository of images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png. .gitignore contains only these four image exceptions. Other media and local intermediates remain ignored. The earlier broad no-personal-images-in-Git rule continues for all other files.
+Current authorization covers prompt/reference preparation and durable text/code project updates. No new image generation, reference transmission to an image service, café edit or automatic retry is authorized for this stage. The locally created ZIP stays under ignored outputs/.
 
-The requested single image-tool call was consumed; no automatic retries or further generation are authorized. Existing GitHub access was used for the requested repository. Additional agents, installations, external research, unrelated account access and automatic cross-chat synchronization remain excluded. Accepted Graphify/Understand source snapshots below remain references and were not executed.
+The prior user request approved GitHub publication of exactly images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png. The newly supplied café photograph is not part of that allowlist and has not been uploaded to GitHub. Other personal media and intermediates stay ignored. Existing GitHub access is confined to the project repository; additional agents, installations, unrelated account access and external research remain excluded. Accepted Graphify/Understand snapshots remain unexecuted reference material.
 
-Next action: show images/sheet-fixed.png, report the preservation and source-face checks, and wait for user likeness feedback or a concrete next test. Keep café editing parked until that test and its inputs are available. STATE.json is the current machine-readable companion to this handoff. Sections below retain earlier history and source requirements; conflicts are superseded by sections 1–5.
+Next action: give the user the saved prompt and reference images in order; Image 1 is their full original café photo from the latest message, which must be added separately because its bytes are not included in the local ZIP. Wait for their external test result or next concrete editing request. Preserve this projection/identity distinction in future responses and tests.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -70,9 +66,9 @@ The user's prior sheet brief: keep lower-left three-quarter, lower-middle front 
 
 The original generated sheet is C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2026, 10_14_57 PM.png (1536 × 1024), SHA-256 7c45d0f66087f74d48437040e1348b15a85e1a50cdc99e68247a68f9c3851dab. Its approved front-smile panel is used for requested continuity; it is not stronger evidence of unseen anatomy than the real frames. Six-view consistency/standalone exact likeness is not guaranteed by a prompt.
 
-## 7. Parked café task
+## 7. Café source and earlier test history
 
-Immutable photographic master: C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve original full framing/apparent distance/scale, upright image-right head/gaze, both original arms/hands at shirt hem/waist, body, burgundy quarter-zip/white undershirt/black trousers/tan boots and café. The old boutique/beanie and bowed-head/hand-to-temple choices are superseded. Do not perform café edits now.
+Immutable photographic master: C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve original full framing/apparent distance/scale, upright image-right head/gaze, both original arms/hands at shirt hem/waist, body, burgundy quarter-zip/white undershirt/black trousers/tan boots and café. The old boutique/beanie and bowed-head/hand-to-temple choices are superseded. The latest request prepares a face-only prompt: retain original hair, ears/earring and neck/tattoo as well as the outfit and pose. Do not perform café edits during prompt preparation.
 
 One earlier local café generation preserved 705,301 protected pixels but failed wall/hair integration; two deterministic repairs also failed. All were rejected, no master promotion. A wider bowed-head/hand version was proposed/dry-run-tested but never generated here and is superseded. Evidence remains in reviews/variant-1-*.json and variant-1-review.md. Numeric preservation is not photographic success. Pensive Café Booth Portrait.png was an external Downloads result the user liked for rendering but rejected for pose; it is not the pose/identity authority.
 
@@ -116,7 +112,7 @@ READY means the plan is coherent and feasible within known limits. It does not g
 Do not claim to simulate my mind, access private thoughts, or possess hidden model controls. Provide conclusions and reasons, not hidden chain-of-thought.
 ````
 
-The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
+The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md. The prior sheet review remains in reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
 
 ## 9. Accepted skills and actual limits
 
@@ -2003,6 +1999,6 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 | All others | 0.5 (default) |
 ````
 
-## FINAL GATE — confirm the current sheet result, then wait
+## FINAL GATE — present the saved prompt and attachment references
 
-Confirm the current two-center-panel replacement and the four versioned image paths. Refer to the preservation report for unchanged exterior pixels and direct source-face checks; do not guarantee real-world likeness. Distinguish the historical standalone correction from the current sheet task. The explicit image-publication request supersedes the earlier no-images-in-Git rule for these four files only. Do not regenerate, launch skills or agents, or resume café work merely to acknowledge the handoff. Use MYAISELF's three-part review when assessing a proposed next operation.
+Current stage is prompt/reference preparation only. Present prompts/cafe-face-only-pose-test.txt and the local ZIP plus exact attachment order: original café photo from the user's message, fixed sheet, neutral frontal portrait. State that the ZIP contains only the two identity images; the café original bytes are unavailable in the cloud workspace. The source photograph controls projection/pose/outfit; identity references must adapt to it. Only the face may change in a subsequent test. Do not generate or claim a verified edited image merely to acknowledge this handoff. Use the MYAISELF review to assess the next method and preserve its distinction between READY and authorization.
