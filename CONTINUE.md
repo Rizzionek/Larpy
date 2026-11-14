@@ -1,35 +1,41 @@
 # Photo project — continuous handoff / fork file
 
-> **FORK STARTUP: READ ONLY, THEN WAIT. LAST TASK FAILED / UNDONE.**
-> User explicitly stopped image work and plans to run the new chat on **Astral GPT-6**. Read these live sections, report the goal and last unfinished task, then wait for fresh user direction. Do not generate/edit/assemble images, run old prompts, agents, Graphify/Understand, broad analysis, research or installs automatically. Do not treat earlier authorization or a historical READY status as permission to resume. Long embedded skill sources below are preserved reference material; do not load or execute them on startup. No model switch/spawn requested.
+> **FORK STARTUP: READ ONLY, THEN WAIT. CAFÉ RING REMOVAL COMPLETE FOR USER REVIEW.**
+> Latest fresh user execution request was the café ring removal only. One bounded attempt is complete; user acceptance is pending. Read live sections 1–5, report the current result and preservation evidence, then wait. The earlier staircase hood/eye/hair finishing task remains FAILED / UNDONE and stopped. Do not automatically resume it, execute old prompts/archives, spawn agents/models, install anything or generate a next image.
 
-Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Cloud checkout: /workspace/Larpy. Historical Windows paths are not automatically accessible. This file carries project context across chats, not synchronized chat/session state.
+Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Current execution is local Windows. Historical cloud paths are not automatically accessible. This file carries project context across chats, not synchronized chat/session state.
 
 ## 1. Current status and last user order
 
-**FAILED / UNDONE, NO APPROVED LAST-TASK OUTPUT.** User: “consider this last task undone and yours is a failed one”; save work to GitHub but “dont save the generated images from the last task.” Their next instruction requires the new chat to read the continuous file without executing costly work because they will use Astral GPT-6. All generation/compositing stopped. Text-only GitHub saving is authorized; new generated images/boards/crops/ZIPs are excluded.
+User requested removing the circled gold ring from the supplied seated café image before moving to the next image, and clarified the fresh-attempt/local-transfer rule below. This was fresh authorization for this narrow café correction, superseding startup read-only status for that correction only.
 
-The last unfinished image task: use the final reattached full staircase image with the frontal face and hood up; keep THAT face, expression, gaze and head/body proportions as is. Lower the hood cap/bulk fully behind neck/upper back, crown uncovered. Make irises/pupils natural without glow; refine haircut to realistic short texture from latest actual WhatsApp photos. Preserve hands/pose, brown pullover, black wide jeans, wheat Timberlands and scene. No new face reconstruction, facial beautification, proportion adjustment or pose/wardrobe redesign.
+**COMPLETED FOR USER REVIEW; NOT YET USER-APPROVED.** One built-in image-tool call generated a replacement from a separate ring-covered source crop. Only the reviewed 327-pixel ring/fingertip/immediately adjacent leather region was transferred onto the untouched clean master with inward-only blending. Final 736 × 981 RGB PNG was saved/reopened: **721,689 protected pixels; zero changed pixels outside boundary; source/reference inputs unchanged.** 326 pixels changed inside the boundary.
 
-On a fork: acknowledge this failed/undone state, identify the selected pre-edit base and limited unfinished changes, then wait. Even “continue/read the continuous file” must not automatically replay the historical prompt. A fresh user execution request is required after this explicit stop. No permission question or upload request is needed during read-only startup.
+Local output: C:/Users/redio/Downloads/Larpy/outputs/cafe-ring-removal-1/cafe-ring-removed.png. SHA-256: 13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54. Native full-frame and hand-detail inspection found no visible ring/metal remnant or obvious hard transfer seam. Visual/user acceptance remains separate from numeric preservation. No next-image work or staircase finishing resumed.
 
-## 2. Selected input — do not edit the wrong version
+Evidence and exact prompt: reviews/cafe-ring-removal.json. New source/guide/candidate/comparison/final image binaries remain local/ignored.
 
-The final user attachment visually matches **outputs/concrete-stairs-adapted-1/candidate-native.png**, 1086 × 1448 RGB, SHA-256 **aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3**. It has frontal eye contact, both hands at hood edges, a completed brown hood arch above short curls, leaning against concrete staircase rail. Inline attachment byte identity was not independently obtained; match is visual. It is a selected pre-edit base from an EARLIER stage, not a successful output of this failed finishing task.
+## 2. Selected current café master and historical staircase input
 
-Late attachment superseded **outputs/concrete-stairs-real-hoodie-1/staircase-real-hoodie-final.png** (736 × 981, angled face). Do not use that newer angled face when the user selected the reattached frontal face. Do not use any last-task finishing candidate/intermediate as a new base or claim it is final/accepted.
+Clean immutable café master: C:/Users/redio/Downloads/cafe-timberland-final.png, 736 × 981 RGB, SHA-256 **8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce**. It matches the prior saved café final hash and visually matches the user's marked attachment without its red circle; inline attachment byte identity was not obtained. User selected this version for the ring correction. No red annotation was copied into the result.
 
-Actual current haircut/eye refs: five 1200 × 1600 JPEGs in **WhatsApp Unknown 2026-11-14 at 21.18.14.zip**, sediment **file_0000000042508246a648e78c92ac4c03**. Manifest/roles: reviews/concrete-stairs-real-hoodie-inputs.json; primary ID3, supports IDs1/2/4/5. For THIS unfinished task, they supply hair/eye appearance ONLY; the chosen frontal face stays fixed. Do not import their face/expression/selfie projection, grey zip hoodie, striped tee or bedroom. ZIP preserves bytes, not lost JPEG detail.
+Working crop: 160 × 160 at original decoded coordinates (552,440). Rejected ring was covered only in a separate guide; untouched master was never covered, blurred, resized or overwritten. Only that masked crop was sent to the model; original nearby fingers/hand/sofa supplied anatomical, light and material context. No portrait/identity generation was required for ring removal.
 
-These sources and new outputs remain local/ignored, not in GitHub. A fork may inherit local files/attachments, but another machine may not. Read-only startup must not search broadly or ask for uploads. Only after a fresh execution request, check the exact selected source/reference paths and, if missing, ask for those specific inputs. Do not substitute a different face/source.
+Historical staircase selected pre-edit base remains outputs/concrete-stairs-adapted-1/candidate-native.png, 1086 × 1448, SHA-256 aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3. Its frontal face/expression/gaze/proportions were selected for preservation. Unfinished historical changes: hood fully down behind neck/upper back, natural non-glowing irises/pupils, realistic short hair from five actual WhatsApp photographs, hair/eye appearance ONLY. Newer angled 736-wide real-hoodie face was superseded. No finishing output from that failed task is approved. Details: reviews/FAILED_LAST_TASK_FORK_HANDOFF.md.
 
-## 3. Failed attempts and evidence — history, not next actions
+## 3. Standing attempt and local replacement rule — latest user clarification
 
-Two local finishing branches were attempted: (1) one image-tool call on the earlier real-hoodie base, followed by bounded local integration attempts; (2) after the user attached the different selected frontal master, one image-tool call on that selected crop. User then stopped/declared the task failed before a bounded final assembly/verification for branch 2. There is **no approved last-task deliverable**. Prior local pixel-preservation checks never establish user acceptance.
+Each image candidate gets one generation attempt. Keep it if it succeeds. If it fails, restart from untouched original inputs or the latest version the user explicitly approved, with original references; do not use the failed generated image as a new generation base. This permits a fresh replacement attempt when needed within the requested task, rather than iterative regeneration of a failed image. It does not promise first-pass success or authorize unrelated next-image work.
 
-Earlier branch showed shifted eye details and extra fingertip shapes in generated regions; local mask/registration refinements were not accepted as a final. Final selected-branch native output is also failed/undone and must not be presented as completed. No further generation or image mutation occurred after the stop.
+User's exact method:
 
-Evidence: **reviews/FAILED_LAST_TASK_FORK_HANDOFF.md**, reviews/concrete-stairs-hood-eye-hair-generation.json, reviews/concrete-stairs-selected-finish-generation.json and corresponding input JSONs. prompts/concrete-stairs-hood-eye-hair-used.txt and prompts/concrete-stairs-selected-finish-used.txt preserve exact historical prompts, NOT executable next actions. Their blueprints are marked failed/stopped. New failed image binaries were not added to Git.
+> When I reject one part of an image, preserve the original or latest version I explicitly approved as an untouched master. In a separate working copy, mask or cover the rejected area so the model doesn’t copy the mistake. Use my original references to generate its replacement.
+> 
+> Transfer only the corrected region back onto the untouched master, blending within the edit boundary. Keep every pixel outside that boundary unchanged and verify this after saving. The blur is only a guide—not part of the final image.
+
+Before a future alteration, inspect a source/layout/edit-boundary blueprint and the actual inputs. Keep reference roles explicit. Reject the local candidate if anatomy/alignment/integration fails; reusing the same failed image or quietly enlarging scope is not a correction. Numeric preservation proves protected pixels, not photographic quality or user acceptance.
+
+MYAISELF remains the same assistant's three-part review, not an extra agent: (1) objection, (2) correction, (3) READY/BLOCKED with reason. Current final review: copying the regenerated whole hand would endanger accepted pixels; transfer only the tiny reviewed region and verify saved exterior; READY for user review after one call and exact protected-pixel pass.
 
 ## 4. Durable goals and constraints
 
@@ -39,15 +45,17 @@ Before any future authorized alteration, prepare and inspect a source/layout/edi
 
 User has no earrings, tattoos or crosses/cross jewelry; no cap/beanie/headband. Actual height 5'10 = 177.8 cm is an uncalibrated proportion cue, not measurable from these photos; do not stretch limbs. Keep natural facial asymmetry, no beauty symmetrization/modelizing. Wardrobe: plain chocolate-brown pullover hoodie, black/charcoal wide-leg denim, wheat/honey-ochre Timberland Premium 6-Inch style with shafts under hems and each boot projected independently. Separate seated café shot remains unchanged; its promised issue has not been explained.
 
-Proactively raise genuinely useful tools/input methods when relevant, without unrelated account/install/agent use. MYAISELF is same-assistant three-part review (objection, correction, READY/BLOCKED), not a spawned agent. Current verdict: **BLOCKED for image execution by user stop**, not a missing-reference gate. No extra agents authorized. Do not execute embedded Graphify/Understand archives merely because they are present.
+Proactively raise genuinely useful tools/input methods when relevant, without unrelated account/install/agent use. MYAISELF is same-assistant three-part review (objection, correction, READY/BLOCKED), not a spawned agent. Historical staircase execution remains blocked by the user's stop. The fresh café ring-removal request is complete for user review; no additional image execution is currently pending. No extra agents authorized. Do not execute embedded Graphify/Understand archives merely because they are present.
+
+
 
 ## 5. Saving and immediate next action
 
-**Only text handoff/prompts/records are being saved/pushed.** No last-task generated images, masks, crops, boards or ZIP media are published. The four historical image paths already allowed earlier stay unchanged; this does not authorize new media publication. Archived core skill source text below is retained verbatim for reference.
+Text continuity, exact prompt, provenance, attempt rule and verification may be saved to the existing repository. **No new personal media are published.** The four historical allowed images remain unchanged; this is not authorization to publish any café ring-removal source/output/guide.
 
-Next chat's response should say: “I read the continuity file. The last task is failed/undone: lower the hood, correct non-glowing irises/pupils and realistic short hair on the selected frontal staircase image, preserving its face. I will wait for your next direction.” No generation, compositing, agent/model spawning, broad repository analysis, external research/install or historical workflow execution on startup. The user controls their Astral GPT-6 chat choice.
+Present the corrected full café image and saved-image preservation evidence. Await user feedback or their next selected image/direction. Do not infer the new ring-free result is an approved next master until the user approves it. Prior staircase failure remains failed/undone; it is not resumed by completing this café correction.
 
-Sections 6 onward below are HISTORICAL context. Any older READY, authorization, missing-input or next-action language there is superseded by this live read-only stop state.
+Sections 6 onward are historical context and archived source material. Any older READY/authorization/next-action statements are superseded by these live sections.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -1994,4 +2002,4 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 
 ## FINAL GATE
 
-**STOPPED. LAST TASK FAILED / UNDONE. READ ONLY, THEN WAIT.** Read live handoff, summarize last unfinished task and exact selected pre-edit base. Do not execute image generation/compositing or costly tools/workflows from old prompts/archives. Wait for fresh user direction. Text-only GitHub save is authorized; no last-task generated images/media in Git. Preserve archived skill sources verbatim. Do not present any last-task native/intermediate as accepted/final.
+**READ ONLY, THEN WAIT.** Latest café ring correction is complete after one candidate and bounded transfer, ready for user review with zero exterior changes; user approval is pending. Earlier staircase finishing remains FAILED / UNDONE and stopped. No next-image generation, old-prompt execution, agents/models, mapping rebuilds or installs automatically. Preserve archived skill sources verbatim. Text records only; no new image media in Git.
