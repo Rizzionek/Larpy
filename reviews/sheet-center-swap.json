@@ -1,0 +1,117 @@
+{
+  "date_utc": "2026-11-14",
+  "user_request": "alright generate the fixed sheet and pushed all this image in github",
+  "method": "One image-tool edit created a layout candidate. Final facial identity is from direct compositing of the supplied portraits: uniform 34% Lanczos resize, position (+65,+27) within each center panel, opaque head/face, feathered background and lower-neck integration into the candidate. Only the two completed center panels were copied onto the original sheet.",
+  "generation_calls": 1,
+  "generation_prompt": "prompts/sheet-center-swap.txt",
+  "reference_order": [
+    "images/sheet-original.png",
+    "images/front-neutral.png",
+    "images/front-smile.png"
+  ],
+  "panel_rectangles_xyxy_exclusive": [
+    [
+      518,
+      10,
+      1018,
+      458
+    ],
+    [
+      518,
+      496,
+      1018,
+      945
+    ]
+  ],
+  "original_dimensions": [
+    1536,
+    1024
+  ],
+  "protected_pixels": 1124364,
+  "changed_protected_pixels": 0,
+  "changed_inside_panels": 446739,
+  "source_uploads_unchanged": true,
+  "raw_generation_changed_protected_pixels": 1080542,
+  "raw_generation_sha256": "9862c6cb20ba13875d1d76fc9754527031f341fd8e81e74ae2159aed7fbbf2e8",
+  "files": [
+    {
+      "path": "images/front-neutral.png",
+      "size_bytes": 2048211,
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "images/front-smile.png",
+      "size_bytes": 1910203,
+      "sha256": "f1523ffe155e28885e269d129dd08e0fa9c17efb553968fc1073701900eb915f",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "images/sheet-original.png",
+      "size_bytes": 1864850,
+      "sha256": "9b1fc9d0465e587ebe2f25595038d27a5430a732fa25bc52459f45384f86a255",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "images/sheet-fixed.png",
+      "size_bytes": 1664457,
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "likeness": "Head and face directly sourced from user-supplied portraits after uniform resampling. This does not independently establish real-world identity. User likeness review remains pending.",
+  "publication_authorized_paths": [
+    "images/front-neutral.png",
+    "images/front-smile.png",
+    "images/sheet-original.png",
+    "images/sheet-fixed.png"
+  ],
+  "notes": [
+    "The smiling upload is the earlier generated candidate f1523ffe..., not historical final composite 95bd826c....",
+    "User explicitly authorized publishing these three supplied images and the fixed sheet in Rizzionek/Larpy. Other media remain excluded.",
+    "No cafe test was performed."
+  ],
+  "portrait_transform": {
+    "uniform_resize_percent": 34,
+    "resized_dimensions": [
+      369,
+      492
+    ],
+    "offset_within_panel": [
+      65,
+      27
+    ],
+    "alpha_formula": "max(0,min(1,min(min((i-65-max(0,j-300))/40,(434-i-max(0,j-300))/40),min(j/20,(395-j)/25))))",
+    "face_operation": "Source-derived resized pixels, no generated face pixels inside the opaque source region."
+  },
+  "direct_portrait_checks": [
+    {
+      "panel": "FRONT",
+      "opaque_source_pixels": 96820,
+      "changed_opaque_source_pixels": 0,
+      "opaque_face_check": "Exactly matches the supplied portrait after uniform resize and integer translation."
+    },
+    {
+      "panel": "FRONT SMILE",
+      "opaque_source_pixels": 96820,
+      "changed_opaque_source_pixels": 0,
+      "opaque_face_check": "Exactly matches the supplied portrait after uniform resize and integer translation."
+    }
+  ]
+}

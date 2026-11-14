@@ -1,0 +1,14 @@
+Edit the supplied six-view portrait sheet, Reference 1. This is a precise two-panel replacement request, using the two already prepared portrait images, NOT a request to invent different faces.
+
+REFERENCE ROLES:
+1. Clean six-view sheet (1536 x 1024): immutable composition and all four side portraits, typography, labels, margins, and footer.
+2. Neutral standalone frontal portrait (1086 x 1448): exact intended image for TOP CENTER, labeled FRONT.
+3. Smiling standalone frontal portrait (1086 x 1448): exact intended image for BOTTOM CENTER, labeled FRONT SMILE.
+
+Replace only the two CENTER photographic panels with Reference 2 (top) and Reference 3 (bottom). Transfer the supplied faces faithfully, with their precise facial proportions, skin, eyes, lips, eyebrows, teeth, expressions, and hair. No re-interpretation, beautification, new asymmetry, face blending with the previous center faces, or synthesizing a third facial identity. Keep the neutral expression above and the teeth-showing smile below. Scale the portraits uniformly without stretching; frame each with full hair, face, ears and upper chest visible, using their existing gray backgrounds. Keep the center subjects' scale coherent with the four side portraits, without cropping away hair or chin.
+
+Keep the same original landscape 3-column x 2-row sheet, with all six panels and the exact original labels:
+LEFT-FACING | FRONT | RIGHT-FACING
+LEFT THREE-QUARTER | FRONT SMILE | RIGHT THREE-QUARTER
+Keep the footer "RECREATED FROM SOURCE FRAMES — REVIEW LIKENESS."
+The two center panel rectangles in the original 1536 x 1024 sheet are approximately (518,11)-(1018,458) and (518,497)-(1018,945). Preserve every other region. Do not add red outlines, comparison arrows, extra labels, logos, extra faces, or additional panels. Return one finished sheet, same 1536 x 1024 composition.

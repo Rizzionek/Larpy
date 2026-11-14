@@ -20,3 +20,9 @@ __pycache__/
 *.[gG][iI][fF]
 *.[dD][nN][gG]
 *.[rR][aA][wW]
+
+# Explicitly approved for publication by the user on 2026-11-14.
+!/images/front-neutral.png
+!/images/front-smile.png
+!/images/sheet-original.png
+!/images/sheet-fixed.png

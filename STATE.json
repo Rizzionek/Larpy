@@ -1,5 +1,5 @@
 {
-  "current_task": "Requested second-image correction completed: standalone frontal smile composite ready for user likeness review; no other image changes",
+  "current_task": "Two center sheet views replaced with the user-supplied frontal portraits; original side panels and labels preserved; four images included for explicitly requested GitHub publication.",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -8,7 +8,7 @@
         736,
         981
       ],
-      "role": "café, outfit, body and right-facing head pose, lighting and source pixels",
+      "role": "caf\u00e9, outfit, body and right-facing head pose, lighting and source pixels",
       "status": "PARKED_CAFE_TASK_ONLY; not a portrait generation input"
     },
     "identity": {
@@ -33,7 +33,7 @@
     },
     "separate_wrist_tone_correction": null,
     "latest_generated_appearance_reference": {
-      "path": "C:\\Users\\redio\\Downloads\\Pensive Café Booth Portrait.png",
+      "path": "C:\\Users\\redio\\Downloads\\Pensive Caf\u00e9 Booth Portrait.png",
       "dimensions": [
         1086,
         1448
@@ -94,7 +94,7 @@
       ],
       "prompt": "prompts/other-chat-original-pose.txt",
       "archive": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\other-chat-original-pose.zip",
-      "status": "Historical original-pose café pack contains superseded generated identity; do not use for new portrait"
+      "status": "Historical original-pose caf\u00e9 pack contains superseded generated identity; do not use for new portrait"
     },
     "front_smile_references": [
       {
@@ -130,7 +130,40 @@
         "sha256": "90cf85f853ffc45d886b610154ec3d3c862db50efd83263c964e82f8b6868b3e"
       }
     ],
-    "final_portrait": {
+    "current_uploaded_images": [
+      {
+        "path": "images/front-neutral.png",
+        "size_bytes": 2048211,
+        "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "mode": "RGB"
+      },
+      {
+        "path": "images/front-smile.png",
+        "size_bytes": 1910203,
+        "sha256": "f1523ffe155e28885e269d129dd08e0fa9c17efb553968fc1073701900eb915f",
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "mode": "RGB"
+      },
+      {
+        "path": "images/sheet-original.png",
+        "size_bytes": 1864850,
+        "sha256": "9b1fc9d0465e587ebe2f25595038d27a5430a732fa25bc52459f45384f86a255",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "mode": "RGB"
+      }
+    ],
+    "current_uploaded_archive": "User-supplied photos.zip, containing the three PNGs mapped in images/README.md; no attached instructions.",
+    "historical_final_front_smile": {
       "path": "outputs/front-smile-correction/portrait-front-smile.png",
       "dimensions": [
         1086,
@@ -139,29 +172,42 @@
       "sha256": "95bd826c71bf31fab22ae04546a1e6e4ea7e1ec9b8bc5b3490454eb5ddab7fc0",
       "method": "One requested image-tool correction plus bounded local composite; original exterior pixels retained",
       "verdict": "READY_FOR_USER_LIKENESS_REVIEW; no guarantee of exact likeness"
+    },
+    "fixed_sheet": {
+      "path": "images/sheet-fixed.png",
+      "size_bytes": 1664457,
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "method": "One image-tool edit created a layout candidate. Final facial identity is from direct compositing of the supplied portraits: uniform 34% Lanczos resize, position (+65,+27) within each center panel, opaque head/face, feathered background and lower-neck integration into the candidate. Only the two completed center panels were copied onto the original sheet.",
+      "verdict": "READY_FOR_USER_LIKENESS_REVIEW; source-derived center faces; real-world likeness is not independently established."
     }
   },
   "approved_changes": {
-    "master_selection": "Preceding standalone portrait was the compositing master for this correction; real frames remain appearance evidence; café master untouched",
-    "current_requested_pose": "Keep frontal portrait position; natural smile from selected archive example and approved front-smile panel",
-    "allowed_identity_edit": "Completed central face and immediate jaw transition only, using recorded hard boundary and interior blend",
-    "protected": "All 1,229,183 portrait pixels outside the face boundary; all reference media and other images unchanged",
+    "master_selection": "images/sheet-original.png is immutable master for the sheet exterior. Uploaded neutral/smile portraits supply the center faces.",
+    "current_requested_pose": "FRONT neutral above, FRONT SMILE below, other four original views retained.",
+    "allowed_identity_edit": "Only the two center panel rectangles recorded in reviews/sheet-center-swap.json. Head/face copied directly after uniform resize; background and lower-neck edges blended.",
+    "protected": "1,124,364 original sheet pixels outside the two center rectangles; all three uploaded originals retained byte-exact.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Completed single face/smile correction based on approved FRONT SMILE and archive smile frame; deliberate added asymmetry withdrawn",
-    "cafe_task": "Parked while likeness reference is corrected; retain original café/full frame/right-facing pose/both original hands for later separate approval",
-    "active_scope": "Only central face/expression and immediate jaw integration of portrait-raw.png; no deliberate added asymmetry. Other images unchanged.",
+    "active_portrait_request": "Completed sheet-center replacement using the uploaded standalone neutral and smile portraits.",
+    "cafe_task": "Parked while likeness reference is corrected; retain original caf\u00e9/full frame/right-facing pose/both original hands for later separate approval",
+    "active_scope": "Publish the three uploaded source images and completed sheet to Rizzionek/Larpy. No cafe test performed.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
-    }
+    },
+    "image_publication": "Explicit user authorization on 2026-11-14 for images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png only."
   },
   "latest_verdict": {
     "local_setup": "READY",
-    "remote": "VERIFIED_PRIVATE_WITH_EXISTING_WRITE_ACCESS",
-    "preservation": "FRONT_SMILE_COMPOSITE_PASS: original 1086x1448; zero changed pixels outside boundary; all inputs unchanged",
-    "image_package": "ONE_REQUESTED_CORRECTION_EXECUTED; no further generation approved",
-    "visual_result": "Designer found no obvious critical integration/anatomy defect; exact personal likeness remains for user review",
-    "continuation": "UPDATED_FOR_COMPLETED_FRONT_SMILE_CORRECTION_AND_WAIT"
+    "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
+    "preservation": "PASS: 1536x1024; zero changed pixels outside the center panels; fully opaque face pixels match resized uploaded portraits exactly.",
+    "image_package": "ONE_GENERATION_USED_FOR_LAYOUT; final center faces directly composited from supplied portraits; no further generation authorized.",
+    "visual_result": "Full sheet inspected after compositing; face identity comes from supplied portraits, with user likeness approval pending.",
+    "continuation": "UPDATED_FOR_SHEET_REPLACEMENT_AND_EXPLICIT_IMAGE_PUBLICATION"
   },
   "permissions": {
     "local_project_setup": true,
@@ -173,18 +219,24 @@
     "selected_skills_with_documented_adaptations": true,
     "image_generation": false,
     "reference_transmission": false,
-    "personal_image_binaries_in_git": false,
+    "personal_image_binaries_in_git": true,
     "additional_agents": false,
     "installations": false,
     "browser_or_plugin_use": false,
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "One explicitly requested front-smile correction completed",
+      "current_request": "One sheet correction completed; all four image files authorized for GitHub publication.",
       "generation_authorized_now": false,
       "requested_call_consumed": 1,
       "automatic_retries": false,
-      "personal_image_binaries_in_git": false
+      "personal_image_binaries_in_git": true,
+      "published_image_allowlist": [
+        "images/front-neutral.png",
+        "images/front-smile.png",
+        "images/sheet-original.png",
+        "images/sheet-fixed.png"
+      ]
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -194,7 +246,24 @@
     "accepted_skill_source_export": [
       "graphify/SKILL.md",
       "understand/SKILL.md"
-    ]
+    ],
+    "personal_image_binaries_in_git_allowlist": [
+      "images/front-neutral.png",
+      "images/front-smile.png",
+      "images/sheet-original.png",
+      "images/sheet-fixed.png"
+    ],
+    "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Present the corrected standalone portrait and wait for user feedback. Do not change the sheet, other images or café task, and do not generate again without a new request."
+  "next_action": "Present images/sheet-fixed.png for user likeness review and continue with the next specifically requested test. No cafe generation performed or automatically scheduled.",
+  "latest_user_requests": [
+    {
+      "request": "alright generate the fixed sheet and pushed all this image in github",
+      "scope": "Finish two center replacements and publish uploaded portraits, original sheet and fixed sheet in the existing repository."
+    },
+    {
+      "request": "so have you read the goal and the plan we try to acheive and how should you be ersponded?",
+      "response": "Read live handoff, declaration and MYAISELF instructions. Reviewed identity drift risk and corrected the final faces to direct source compositing; report evidence and uncertainty with the three-part MYAISELF review."
+    }
+  ]
 }
