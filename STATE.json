@@ -1,5 +1,5 @@
 {
-  "current_task": "FAILED_AND_UNDONE_USER_STOPPED — text-only save; next fork must read handoff and wait, no automatic image/workflow execution.",
+  "current_task": "CAFE_RING_REMOVAL_COMPLETED_FOR_USER_REVIEW — one generation, bounded transfer, zero exterior changes; await feedback. Earlier staircase finishing remains FAILED_UNDONE_STOPPED.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/concrete-stairs-upward-1/original.png",
@@ -767,6 +767,18 @@
       "record": "reviews/concrete-stairs-selected-finish-inputs.json",
       "role": "Latest selected face/pose/scale master; replaces previous current real-hoodie finishing base.",
       "status": "LATEST_USER_SELECTED_PRE_EDIT_BASE_ONLY; LAST_FINISHING_TASK_FAILED_UNDONE"
+    },
+    "cafe_ring_removal": {
+      "master": "C:\\Users\\redio\\Downloads\\cafe-timberland-final.png",
+      "master_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+      "dimensions": [
+        736,
+        981
+      ],
+      "record": "reviews/cafe-ring-removal.json",
+      "output": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\cafe-ring-removal-1\\cafe-ring-removed.png",
+      "output_sha256": "13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54",
+      "user_acceptance": "PENDING"
     }
   },
   "approved_changes": {
@@ -784,7 +796,7 @@
     },
     "image_publication": "Explicit user authorization on 2026-11-14 for images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png only."
   },
-  "latest_verdict": "USER_DECLARED_LAST_TASK_FAILED_AND_UNDONE; NO_APPROVED_FINISHING_OUTPUT",
+  "latest_verdict": "READY_FOR_USER_REVIEW; RING_REMOVAL_PRESERVATION_PASS; USER_ACCEPTANCE_PENDING",
   "permissions": {
     "local_project_setup": true,
     "private_text_code_publication_to": "https://github.com/Rizzionek/Larpy",
@@ -795,14 +807,14 @@
     "selected_skills_with_documented_adaptations": true,
     "image_generation": false,
     "reference_transmission": true,
-    "personal_image_binaries_in_git": true,
+    "personal_image_binaries_in_git": false,
     "additional_agents": false,
     "installations": false,
     "browser_or_plugin_use": true,
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Latest reattached native front-facing version, keep face, hood fully down, realistic short hair and non-glowing iris/pupil.",
+      "current_request": "Café ring removal only; executed once and complete for review.",
       "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
@@ -819,7 +831,7 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": "USER_STOP_AND_READ_ONLY_FORK_INSTRUCTION; requires fresh user direction, not missing-input permission.",
+      "execution_blocker": "Current ring-removal request complete; wait for feedback/new direction. Historical staircase stop remains.",
       "timberland_replacement_generation_calls": 1,
       "retained_face_clothing_reused_as_local_pixels": true,
       "second_stage_generation_calls": 1,
@@ -831,7 +843,7 @@
       "real_hoodie_generation_calls": 1,
       "camera_facing_generation_calls": 1,
       "adapted_generation_calls": 1,
-      "current_request_status": "FAILED_UNDONE_USER_STOPPED",
+      "current_request_status": "CAFE_RING_REMOVAL_COMPLETE_USER_REVIEW_PENDING",
       "hood_eye_hair_generation_calls": 1,
       "selected_finish_generation_calls": 1,
       "final_approved_finishing_output": null
@@ -858,7 +870,7 @@
     "image_editing_authorized_now": false,
     "new_task_generated_media_publication": false
   },
-  "next_action": "Read CONTINUE.md live sections and STATE.json, summarize goal/last unfinished task/exact selected base, then wait for fresh user direction. NO imagegen, agents, Graphify/Understand, research/install or broad analysis automatically.",
+  "next_action": "Present the corrected café full image and preservation evidence, then wait for feedback or fresh direction. Do not resume the stopped staircase task or start another image automatically.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -954,7 +966,12 @@
       "resolution": "Fresh original 400-square upper-body crop and detailed primary-portrait analysis prepared; generation not yet called."
     },
     "2026-11-14: last face width rejected; five actual hoodie photos supplied in WhatsApp ZIP; use coherent smaller head/body scale, handsome relaxed expression and natural asymmetry.",
-    "2026-11-14 FINAL: Last task failed/undone; stop image work, save text to GitHub without last-task generated images; fork must read continuous file and wait, no costly automatic execution. User will use Astral GPT-6."
+    "2026-11-14 FINAL: Last task failed/undone; stop image work, save text to GitHub without last-task generated images; fork must read continuous file and wait, no costly automatic execution. User will use Astral GPT-6.",
+    {
+      "request_summary": "Before the next image, remove the ring from selected café image. One candidate per attempt; failed replacement restarts from untouched original/latest explicitly approved master with rejected region covered in a separate guide; use original references, transfer only correction, inward blend, verify saved exterior.",
+      "result": "One image-tool call; ring removal ready for review; 721689 protected pixels identical, no outside changes.",
+      "record": "reviews/cafe-ring-removal.json"
+    }
   ],
   "durable_scene_edit_rule": {
     "projection_authority": "Original scene photo",
@@ -970,7 +987,13 @@
     "scope": "Suggestions do not authorize unrelated accounts, installations, agents, transmissions or generation. Follow the current task authorization and explicit instruction to wait for the next chosen image.",
     "blueprint_before_every_image_alteration": "Prepare and inspect source/layout/edit-boundary overlay before changing an image; blueprint is a planning aid, actual source/pixel checks verify preservation.",
     "restart_from_originals": "Every replacement/generation attempt starts from original inputs and references. Never use a rejected generated result as a new generation base; avoid cumulative texture drift.",
-    "footwear_projection": "Each shoe/boot must follow its own original foot pitch/roll/foreshortening and ankle axis, not rotate a shared flat cut-out. Boot shafts lie under trouser hems; match distinct views, scale, light and floor/contact shadows."
+    "footwear_projection": "Each shoe/boot must follow its own original foot pitch/roll/foreshortening and ankle axis, not rotate a shared flat cut-out. Boot shafts lie under trouser hems; match distinct views, scale, light and floor/contact shadows.",
+    "rejected_region_replacement": {
+      "user_verbatim": "When I reject one part of an image, preserve the original or latest version I explicitly approved as an untouched master. In a separate working copy, mask or cover the rejected area so the model doesn’t copy the mistake. Use my original references to generate its replacement.\n\nTransfer only the corrected region back onto the untouched master, blending within the edit boundary. Keep every pixel outside that boundary unchanged and verify this after saving. The blur is only a guide—not part of the final image.",
+      "attempt_rule": "Each candidate gets one generation attempt. If it fails, discard it as a generation base and restart the replacement from untouched original/latest explicitly approved master and original references. A fresh attempt must not refine a failed generated image. Successful candidate is kept for user review; technical success does not establish user approval.",
+      "guide_only": "Cover/blur/mask only in a separate working copy; never transfer the guide or rerender the full accepted master.",
+      "saved_verification": "After lossless save/reopen require zero changed pixels outside reviewed boundary."
+    }
   },
   "last_test_user_assessment": {
     "rating": "50/50",
@@ -994,20 +1017,21 @@
     "first_attempt_success_guaranteed": false
   },
   "pending_seated_feedback": {
-    "status": "USER_WILL_EXPLAIN_AFTER_STAIR_GENERATION",
-    "details": null,
-    "image": "outputs/lounge-timberland-1/cafe-timberland-final.png",
-    "unchanged_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
-    "no_repair_executed": true
+    "status": "RING_REMOVAL_COMPLETED_FOR_USER_REVIEW",
+    "details": "User identified the visible ring on the selected cafe version. Ring removal completed in one bounded attempt; no other cafe issue was inferred or edited.",
+    "image": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\cafe-ring-removal-1\\cafe-ring-removed.png",
+    "source_image_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+    "output_sha256": "13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54",
+    "user_acceptance": "PENDING"
   },
   "fork_startup_guard": {
     "mode": "READ_ONLY_THEN_WAIT",
-    "source": "Explicit latest user instruction; user plans Astral GPT-6 in new chat",
+    "source": "Latest ring request completed; startup remains read-only until fresh direction.",
     "read_first": [
       "CONTINUE.md live sections 1-5 and FINAL GATE",
       "STATE.json current_task/latest_verdict/next_action/fork_startup_guard"
     ],
-    "response": "State last task is failed/undone, identify selected attached face/master and limited unfinished changes; wait for user.",
+    "response": "Report café ring removal complete for review, one generation, zero exterior changes, user approval pending; previous staircase task remains failed/stopped; then wait.",
     "prohibited_until_fresh_user_direction": [
       "image generation/editing/compositing",
       "running historical prompts/blueprints",
@@ -1039,6 +1063,7 @@
       "scene/lighting/textures outside allowed edits"
     ],
     "last_task_approved_output": null,
-    "summary_record": "reviews/FAILED_LAST_TASK_FORK_HANDOFF.md"
+    "summary_record": "reviews/FAILED_LAST_TASK_FORK_HANDOFF.md",
+    "scope": "HISTORICAL_STOPPED_STAIRCASE_TASK; NOT_RESUMED_BY_CAFE_RING_REQUEST"
   }
 }
