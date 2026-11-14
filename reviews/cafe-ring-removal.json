@@ -1,0 +1,145 @@
+{
+  "task": "Remove only gold ring from image-right resting hand",
+  "source": "C:\\Users\\redio\\Downloads\\cafe-timberland-final.png",
+  "source_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "dimensions": [
+    736,
+    981
+  ],
+  "crop_origin": [
+    552,
+    440
+  ],
+  "crop_size": [
+    160,
+    160
+  ],
+  "boundary_polygon": [
+    [
+      639,
+      528
+    ],
+    [
+      647,
+      529
+    ],
+    [
+      651,
+      534
+    ],
+    [
+      651,
+      543
+    ],
+    [
+      647,
+      548
+    ],
+    [
+      638,
+      548
+    ],
+    [
+      633,
+      544
+    ],
+    [
+      632,
+      538
+    ],
+    [
+      635,
+      533
+    ]
+  ],
+  "allowed_pixels": 327,
+  "protected_pixels": 721689,
+  "reference_roles": {
+    "masked-hand-guide.png": "Exact source crop; rejected jewelry covered in a separate working copy. Reconstruct bare finger and immediately adjacent sofa only.",
+    "blueprint-detail.png": "Local planning only; not generated content."
+  },
+  "generation_calls": 1,
+  "preflight": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 721689,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+    "edited_sha256": "e8121c8a873fd22afc6bfb4ecf7c976fde78473bba77ecd1faa1b22c94c5c765",
+    "boundary_sha256": "f8d0340de4e4e13e511a5c4ab7807851b0c3dce9089d935c6ca32cb1cf2e3745",
+    "inputs_unchanged": true,
+    "candidate_sha256": "3c9d868b53487fea46f1182629bc2f651d44161aa925c43987810046d51f14d6",
+    "blend_sha256": "0448d1bf1a2cc86ac1a80c2fd27eab43ebf9912923920b7c52982c8030983f27",
+    "candidate_origin": [
+      552,
+      440
+    ],
+    "candidate_size": [
+      160,
+      160
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "myaiself": {
+    "objection": "Ring removal must not redraw hand geometry or any accepted image area.",
+    "correction": "Cover rejected ring in source working guide; generate one local replacement, assemble only reviewed region onto untouched clean master; verify saved exterior.",
+    "verdict": "READY for user-requested one local generation; photographic result still to inspect"
+  },
+  "publication": "New source, guides and image outputs remain local; text records only may be saved.",
+  "status": "COMPLETED_FOR_USER_REVIEW",
+  "preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 721689,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 326,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+    "edited_sha256": "13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54",
+    "boundary_sha256": "f8d0340de4e4e13e511a5c4ab7807851b0c3dce9089d935c6ca32cb1cf2e3745",
+    "inputs_unchanged": true,
+    "candidate_sha256": "2d4948f2e3df77d8df222a8911f241368b2c61d9e45ea3624f916f6b74b5180c",
+    "blend_sha256": "0448d1bf1a2cc86ac1a80c2fd27eab43ebf9912923920b7c52982c8030983f27",
+    "candidate_origin": [
+      552,
+      440
+    ],
+    "candidate_size": [
+      160,
+      160
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "output": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\cafe-ring-removal-1\\cafe-ring-removed.png",
+  "output_sha256": "13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54",
+  "visual_review": {
+    "ring": "No visible gold ring or bright metallic remnant in inspected full frame and native hand enlargement.",
+    "integration": "Bare finger tip and adjacent dark leather inspected; no obvious hard transfer seam at native/full-frame scale. Other fingers and hand outside boundary remain exact source pixels.",
+    "user_acceptance": "PENDING",
+    "verdict": "READY_FOR_USER_REVIEW"
+  },
+  "method": "One built-in image-tool call on source-derived ring-covered working crop, candidate-only uniform resize to 160 square, bounded transfer onto untouched 736x981 master, inward blending, lossless save/reopen verification.",
+  "reference_transmission": "Only masked-hand-guide.png sent through referenced_image_paths; no full image, marked attachment, original jewelry, personal portrait references or blueprint sent to model.",
+  "myaiself_final": [
+    "Objection: an attractive regenerated hand would violate the accepted image if copied broadly.",
+    "Correction: transfer only the 327-pixel ring/fingertip/local-leather region, keeping all 721689 exterior pixels from the untouched master; inspect saved result.",
+    "READY for user review: no ring observed, saved exterior comparison passed; user approval remains pending."
+  ],
+  "exact_prompt": "Use case: precise-object-edit. Edit the supplied masked 160-by-160 source hand crop. Return ONE clean square photographic crop with exactly the same framing, hand size, perspective and placement, at higher native resolution if needed. The image shows the person's hand hanging naturally over a dark brown leather sofa, dark chocolate hoodie cuff above it, warm cafe lighting.\n\nOnly the small dark-brown covered patch at the lowest tip of the IMAGE-RIGHT outermost curled finger is unfinished. A gold ring was there and has been deliberately covered in this separate working guide so you do not copy it. Reconstruct that finger as BARE SKIN without any ring, band, stone, jewelry, metallic highlight or gold remnant. Continue the same existing small finger from the preserved upper section immediately above the patch, respecting its natural bend, width and endpoint. Keep finger size modest, consistent with the other fingers. Reconstruct immediately adjacent dark sofa where the ring previously protruded. Use the visible untouched finger/hand as the anatomical, skin tone, softness and lighting reference. Retain natural warm highlights and deep shadow, ordinary local texture and photographic softness. No beauty smoothing or sharpening.\n\nPreserve the wrist, back of hand, all other fingers and their exact positions, cuff, brown sleeve, sofa folds and reflection, wood background and camera framing. Do not move, lengthen, straighten, duplicate or add fingers. No new accessories, fingernails or gestures. No crop shift, zoom or changed camera angle. Do not reproduce the opaque guide patch, colored marks, text or labels. The original accepted full image is immutable; only the small reviewed ring-removal boundary from your candidate will be composited onto it, with all other original pixels retained. Exact alignment to source context is essential.",
+  "user_rule_verbatim": "When I reject one part of an image, preserve the original or latest version I explicitly approved as an untouched master. In a separate working copy, mask or cover the rejected area so the model doesn’t copy the mistake. Use my original references to generate its replacement.\n\nTransfer only the corrected region back onto the untouched master, blending within the edit boundary. Keep every pixel outside that boundary unchanged and verify this after saving. The blur is only a guide—not part of the final image.",
+  "attempt_rule": "Each candidate gets one generation attempt. If it fails, discard it as a generation base and restart the replacement from untouched original/latest explicitly approved master and original references. A fresh attempt must not refine a failed generated image. Successful candidate is kept for user review; technical success does not establish user approval."
+}
