@@ -1,0 +1,49 @@
+{
+  "status": "POSE_PLAN_COMPLETE_BLOCKED_ORIGINAL_STAIRCASE_REFERENCE_UNAVAILABLE_TO_MODEL",
+  "user_feedback": "Rejected phone/downward-gaze pose. Wants both hands holding hood edges, chin/gaze slightly upward toward sky, restrained tilt; new attached hood-holding portrait is gesture guide only.",
+  "latest_pose_reference": "Current user inline close-up, black hoodie held by both hands near head, forward gaze, different person and earring. Use only hand/hood relationship, adapting upward gaze; do not copy identity, earring or black garment color.",
+  "scene_required": "Original concrete-staircase photo from prior user message, not old wood stairs or generated phone output.",
+  "source_file_available_locally": false,
+  "original_source_hash": null,
+  "original_outside_recent_five_images": true,
+  "image_tool_limit": "Can use local referenced_image_paths OR up to five most-recent conversation images, not both. Original concrete photo is outside that recent window and has no local path.",
+  "missing_input": "Original concrete-staircase photo, reattached preferably as original file or ZIP. Current pose reference is visible; no need to resend it at this stage.",
+  "generation_requested": true,
+  "generation_calls_this_replacement": 0,
+  "failed_generated_image_submitted_as_generation_base": false,
+  "technical_blocker_not_permission": true,
+  "blueprint": {
+    "path": "outputs/concrete-stairs-upward-plan/layout-blueprint.png",
+    "sha256": "ab42c02ae9b7425a3d7e5fad5e55edf3fdb1ff90b30ee8c9104b406c032ca5ce",
+    "role": "Source-observation schematic only, not a real source copy/pixel mask."
+  },
+  "retained_outfit_master": {
+    "path": "assets/shared-outfit/accepted-cafe-look.png",
+    "sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+    "role": "Outfit/hood appearance only, not pose/background or sole identity authority."
+  },
+  "rejected_pose_output": {
+    "path": "outputs/concrete-stairs-1/staircase-final.png",
+    "sha256": "ab785357f01f4d0e0dc8648c5e999f6748a535879a423440ee0073bf9b4a3e58",
+    "status": "USER_REJECTED_PHONE_AND_DOWNWARD_POSE; immutable history, not new generation base."
+  },
+  "seated_image_unchanged": true,
+  "phone_request_superseded": true,
+  "new_pose_requires_regeneration_of": [
+    "hands/fingers",
+    "forearms and sleeves",
+    "shoulders/hood tension and folds",
+    "head tilt/gaze/neck transitions"
+  ],
+  "keep": [
+    "original concrete scene/light/framing",
+    "lower body lean/leg arrangement/feet on respective steps",
+    "saved brown hoodie/black wide-leg jeans/wheat boots appearance",
+    "no hat/beanie/headband/earrings/tattoos/crosses"
+  ],
+  "myaiself": [
+    "Objection: changing only the phone region cannot create a coherent two-hands-at-hood/upward-head pose; source original is unavailable inside the tool\u2019s five-image reference window.",
+    "Correction: allow coordinated upper-body/head/hood changes, keep gaze modest and adapt identity to tilt, retain scene/lower stance/outfit, restart from reattached original instead of failed phone output.",
+    "BLOCKED on original scene input only, not permission. The revised pose is coherent and generation is already requested."
+  ]
+}

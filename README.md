@@ -1,6 +1,12 @@
 # Larpy — Precise Personal Photo Editing
 
-Current result: **the user's selected concrete-staircase edit is generated and ready for review**. It uses their new inline photo, with user appearance, saved brown hoodie/black wide-leg jeans/wheat Timberlands, and one white iPhone 16 Pro Max replacing the old camera equipment. Hood up/slightly back/front curls, no cap/headband/cross/source graphics. One fresh generation; native 1086 × 1448 saved at `outputs/concrete-stairs-1/staircase-final.png` (local/ignored).
+Current task: **replace the rejected phone/downward pose with both hands holding the hood and a modest upward gaze**. Same selected brown hoodie, black wide-leg jeans and wheat boots; preserve original concrete scene/lower-body stance. The new attached model guides gesture only, not face/earring/black clothing. Phone requirement is superseded.
+
+[Prepared pose blueprint](prompts/CONCRETE_STAIRS_UPWARD_BLUEPRINT.md) · [Prepared prompt — not executed](prompts/concrete-stairs-upward-prepared.txt) · [Missing-input/readiness record](reviews/concrete-stairs-upward-readiness.json)
+
+Generation is requested, but the ORIGINAL concrete-stair photo is outside the image tool's five-most-recent-image window and has no local source file. Reattach the original, preferably file/ZIP, to restart fresh without editing the rejected phone render. Current gesture reference is visible; no new image generation or photo edit occurred this stage. This is an input blocker, not an approval gate. Seated image remains unchanged; its separate issue has not been explained.
+
+Previous result (pose rejected by user): **the user's selected concrete-staircase edit is generated and ready for review**. It uses their new inline photo, with user appearance, saved brown hoodie/black wide-leg jeans/wheat Timberlands, and one white iPhone 16 Pro Max replacing the old camera equipment. Hood up/slightly back/front curls, no cap/headband/cross/source graphics. One fresh generation; native 1086 × 1448 saved at `outputs/concrete-stairs-1/staircase-final.png` (local/ignored).
 
 [Pre-edit blueprint](prompts/CONCRETE_STAIRS_BLUEPRINT.md) · [Actual prompt](prompts/concrete-stairs-used.txt) · [Source/reference limits](reviews/concrete-stairs-inputs.json) · [Generation/hashes](reviews/concrete-stairs-generation.json) · [Native visual review](reviews/concrete-stairs-review.md)
 
