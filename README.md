@@ -1,13 +1,15 @@
 # Larpy — Photo project continuity
 
-> **FORK STARTUP: READ ONLY, THEN WAIT. Last task FAILED / UNDONE.**
+> **FORK STARTUP: READ ONLY, THEN WAIT. Café ring removal complete for user review.**
 
-Start with [CONTINUE.md](CONTINUE.md), live sections 1–5 and final gate. Then summarize the goal, selected base and unfinished task; wait for fresh user direction. User explicitly stopped image work and plans the next chat on **Astral GPT-6**. Do not automatically generate/assemble images, run old prompts, spawn agents/models, execute Graphify/Understand archives, perform broad analysis/research or install anything. Historical authorizations/READY records do not resume this stopped task.
+Start with [CONTINUE.md](CONTINUE.md), live sections 1–5 and final gate, plus [STATE.json](STATE.json).
 
-The last unfinished task is to lower the hood cap fully behind neck/upper back, make irises/pupils natural without glow and refine short hair using recent WhatsApp photos, **preserving the face in the user's final reattached frontal staircase image**. Keep expression, gaze, head/body scale, hands/pose, brown hoodie, black wide denim, wheat boots and scene.
+Latest task: remove the ring from the user's selected seated café image. One image-tool candidate was generated using a separate ring-covered source crop; only the 327-pixel reviewed correction region was transferred onto the untouched 736 × 981 clean master. Saved/reopened output has **zero changed pixels outside the boundary** (721,689 protected). User acceptance is pending. Exact prompt, method, hashes and review: [cafe-ring-removal.json](reviews/cafe-ring-removal.json).
 
-Selected pre-edit base visually matches `outputs/concrete-stairs-adapted-1/candidate-native.png` (1086 × 1448), not the newer angled 736-wide real-hoodie face. Sources and failed outputs are local/ignored and may not exist in a new environment. Do not use failed finishing candidates/intermediates as new bases or final deliveries.
+Standing rule: each candidate gets one attempt. If it fails, restart the replacement from original inputs/latest explicitly approved untouched master and original references. Cover the rejected area only in a working guide; transfer only the replacement region with inward blending and verify saved exterior pixels. Never use a failed generation as the next base.
 
-[Failed-task fork summary](reviews/FAILED_LAST_TASK_FORK_HANDOFF.md) · [Live state](STATE.json) · [Stopped selected finishing record](reviews/concrete-stairs-selected-finish-generation.json) · [Earlier superseded finishing branch](reviews/concrete-stairs-hood-eye-hair-generation.json)
+The previous frontal staircase hood/eye/hair finishing task remains **FAILED / UNDONE and stopped**. Completing this café correction does not resume that task or authorize a next image. Historical details: [failed staircase handoff](reviews/FAILED_LAST_TASK_FORK_HANDOFF.md).
 
-GitHub save contains text handoff, exact historical prompts and failure/provenance records only. **No images generated in the last task are uploaded.** Four historically allowed image files remain unchanged. There is no approved last-task finishing result. The seated café issue is still unspecified and untouched.
+No automatic generation, old-prompt execution, agent/model spawning, Graphify/Understand rebuilds, installs or unrelated research. MYAISELF is same-assistant review, not another model.
+
+GitHub contains text records and the four historically allowed portrait images. **No new café source, guide, candidate, comparison or corrected image is uploaded.** Local image paths may be unavailable on another machine.
