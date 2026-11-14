@@ -6,57 +6,54 @@ Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Current clo
 
 The goal is a convincing photographic result with recognizable personal likeness, plausible anatomy/perspective and preservation outside the agreed edit area. For SCENE edits, the original scene photograph controls head turn/tilt, gaze, scale, camera projection, expression, body pose, clothing and surroundings. The portrait sheet and standalone images supply facial appearance evidence; adapt those features to the scene's actual projection. Do not transfer a sheet pose, interpret a literal 180° as the requested camera angle, or paste/rotate a flat portrait. This is a durable correction from the user's latest instruction. Direct source copying in the prior SHEET-ASSEMBLY task does not prescribe the scene-edit method.
 
-The latest corrective scope is HAIR + TATTOO/EARRING REMOVAL on the user-preferred generated café version. The user now explicitly allows the hairstyle, neck/wrist tattoo regions and earring/lobe cleanup to change; this supersedes the prior face-only preservation instruction for those regions. Preserve the selected face/features, viewing direction, pose, outfit and all pixels outside the recorded correction mask. The portrait sheet supplies hair/hairline guidance only for this correction; do not regenerate the preferred face.
+The latest requested correction is clearer visible eye definition and review of apparent forward upper-lip/midface projection, using the ORIGINAL café photograph again to retain its natural textures. Carry forward the shorter hair and tattoo/earring removal. Use original source pixels outside the bounded edit; the previous generated version supplies preferred appearance guidance only. Do not globally sharpen or re-render the scene to address a small face. The suggested maxillary position is a visual hypothesis, not a measured bone abnormality. The prior cosmetic-only face-preservation constraint is superseded for the currently requested eye/midface correction only.
 
 Respond with concrete requirements, method and evidence; distinguish observed evidence, preferences, assumptions and unknowns. MYAISELF reviews both user requirements and the designer's method in the same response, without an extra agent: (1) most consequential objection, (2) practical correction, (3) READY or BLOCKED with a reason. READY is not execution permission or a guarantee of photographic success.
 
 ## 2. Latest request and live task
 
-Latest user request, verbatim:
+Latest request, verbatim:
 
 ```text
-your version is more likely the one i am going for just must edit the hair remove any tattoes and earring and the image will be perfect
+My eyes are kind of blurry; my irises and pupil don’t appear. I think my maxilla is positioned too far forward and needs to be accurate in adapable way with the orginal photo . Reuse the image because some elements lose their natural texture after the many attempts we fixed (hopefully you understand this).
 ```
 
-The user marked the hairstyle, neck tattoo, earring and image-left wrist/hand ink. Their preference selects the preceding generated café image as the cosmetic-edit master; it is not a measurement of exact personal likeness. Use the clean local version, not the red-marked attachment.
+PREPARED, NOT GENERATED: prompts/cafe-original-eyes-profile-correction.txt and prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md. This request authorizes one corrective edit; its authorization has NOT been consumed. Readiness is blocked only by missing original JPG file bytes. The user supplied an inline view/path of Pose (33).jpg again. It is visible to the conversation/image tool but is not available as a local file for immutable-master compositing.
 
-COMPLETED: one requested image-tool call plus bounded local compositing. Final: outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png, 1086 × 1448 RGB, SHA-256 e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10. Hair now follows the shorter close-curled reference style; neck and wrist/hand tattoo ink and the stud earring are removed. Preferred face features and all exterior pixels are retained. READY for user aesthetic review; do not promise perfection or automatically generate again.
+Workspace search including hidden/ignored files found no JPG. The uploaded photos.zip contains only three generated PNGs. Ask the user to supply the original JPG inside a ZIP so it can be downloaded as source bytes, as photos.zip was. Then verify the file and proceed with the already-authorized correction without asking for renewed permission. Do not generate another full-scene rendition while claiming to restore original pixel textures.
 
-The first composite left a sliver of old hair; it was rejected visually. A deterministic hair-margin refinement using the SAME generated candidate removed that remnant within the requested hair/background region. No second image-tool call occurred. Initial/refined masks, dry runs and composites remain separate in ignored outputs/.
+Evidence: the previous hair/tattoo correction's face-feature region remains exactly equal to the first native café test (zero changed pixels at x=645..700,y=397..491). Thus that last bounded correction did not newly blur the eye/midface. Original-scene textures still need the actual original file, rather than successive generated versions. Current readiness and prepared method: reviews/cafe-original-eyes-profile-readiness.json.
 
 ## 3. Current files and input roles
 
-Exact full-file references used for the completed corrective call:
-1. outputs/cafe-face-only-test-1/candidate.png — CLEAN user-preferred generated café image, 1086 × 1448 RGB, SHA-256 fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce. Immutable composition/face/pixel master for this correction.
-2. images/sheet-fixed.png — multi-view SHORT CLOSE-CURLED HAIR/Hairline guidance only; not a new face or pose source for this correction.
-3. images/front-neutral.png — supporting hair/hairline detail only; do not transfer studio face, pose, background or shirt.
+Planned full-file inputs once the source JPG is available:
+1. ORIGINAL Pose (33).jpg — immutable master for scene texture, geometry, camera, pose, image-right gaze, outfit, light and source pixels. Latest inline attachment is visible but file bytes are missing. Historical Windows path C:/Users/redio/Pictures/POSES/Pose (33).jpg and historical 736 × 981 / SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538 were not reverified. Do not assume Windows-path access or fabricate this file from a generated image.
+2. outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png — preferred facial/hair appearance and tattoo/earring-removal intent only. Eyes and apparent upper-lip/midface projection are being corrected; it is NOT the scene-texture master.
+3. images/sheet-fixed.png — identity proportions across views and short hair. Adapt to the source projection; do not copy its pose or treat generated views as proof of unseen anatomy.
+4. images/front-neutral.png — supporting eye/brow/nose/lip/chin detail; do not transfer studio framing, lighting or frontal projection.
 
-The red circles are correction annotations, not source pixels; they were not sent as an edit master. The three clean references were sent once to the built-in image service for the expressly requested correction. Exact roles, hashes and masks: reviews/cafe-hair-tattoo-correction-inputs.json. Exact prompt: prompts/cafe-hair-tattoo-correction.txt. Package: prompts/CAFE_HAIR_TATTOO_CORRECTION_PACKAGE.md.
-
-Original Pose (33).jpg remains historical scene/pose authority, visible in conversation but without accessible original bytes in this cloud checkout. Historical Windows path C:/Users/redio/Pictures/POSES/Pose (33).jpg; historical 736 × 981 and SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538 were not reverified. Current preservation is measured against the user-chosen 1086 × 1448 generated version, not retroactively against that original JPG.
-
-Existing versioned identity images retain the earlier four-file publication allowlist. Café master/candidate/final, masks, diagnostic overlays and crops remain local/ignored under outputs/.
+The previous completed cosmetic output remains intact at 1086 × 1448 RGB, SHA-256 e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10. Its preservation evidence is valid relative to the user-selected generated master, not relative to the original JPG. Café source/candidates/final/masks/diagnostics remain local and ignored; the four existing identity/sheet images retain their separate publication approval.
 
 ## 4. Method, verification and MYAISELF
 
-One built-in image-tool edit produced an aligned 1086 × 1448 RGB candidate. Existing src/bounded_composite.py copied only hair/background integration, neck-tattoo, earring/lobe and wrist-tattoo regions onto the immutable chosen master. The final is a local composite, not an untouched native generation. Both initial and refined exact-source no-change dry runs passed.
+Prepared method: decode and verify the supplied original JPG, retain it immutably, define/review the local head/face and ink-removal boundary, generate one aligned candidate using the recorded four reference roles, and composite only permitted regions onto the original at its dimensions. Reopen and compare all exterior decoded pixels. Match photographic softness and retain original clothing/wall/table/floor pixels. Do not globally sharpen, denoise or regenerate the image to recover apparent detail.
 
-The initial hard boundary permitted 22,312 pixels but left a visible old-hair remnant when the haircut became smaller. That composite was rejected despite its exterior preservation passing. A local hair-margin refinement within the user-marked hair/background area added 1,517 pixels, retaining the same candidate and all neck/earring/hand masks. Final boundary: 23,829 permitted, 1,548,699 protected. The mean of the boundary and five inward erosions is exactly zero outside the boundary. Final PNG save/reopen checks PASS: selected master's 1086 × 1448 dimensions/mode; zero changed exterior pixels; inputs unchanged; protected facial features unchanged. This does not retroactively verify preservation of the unavailable original café JPG.
+Eye goal: a naturally legible near-eye dark iris/pupil correctly placed within the existing lids/gaze. At full-body near-profile scale these occupy few pixels and may be occluded; do not enlarge/brighten them or invent portrait-resolution texture. Midface goal: restrained, reference-supported profile correction adapted to source perspective, without blindly retracting the jaw/nose or diagnosing skeletal position.
 
-Full frame and native head/hand regions inspected after refinement. No old-hair remnant, visible tattoo ink, stud, obvious hard seam, displaced facial feature or anatomy defect observed. Aesthetic approval remains with the user. Exact evidence: reviews/cafe-hair-tattoo-correction-generation.json, reviews/cafe-hair-tattoo-correction-preservation.json and reviews/cafe-hair-tattoo-correction-review.md.
+Verification this turn: no new generation or face edits; source still absent; current face-feature pixels proven unchanged since the first native test. No original-source mask, final composite or new source-pixel preservation pass is claimed. Existing cosmetic output stays untouched.
 
 MYAISELF:
-1. Objection: pixel equality outside a mask can pass while a hair-edge artifact remains, and skin cleanup can erase ordinary shadows.
-2. Correction: reject the initial hair remnant, refine only its local blending margin using the same candidate, preserve the preferred face and inspect all changed regions separately from numerical preservation.
-3. READY for user review. The requested correction is complete with verified exterior preservation relative to the selected master; no further generation is authorized.
+1. Objection: treating an apparent profile issue as a proven bone position and generating the whole scene again can repeat identity/texture errors; the last local edit did not change eye pixels.
+2. Correction: use actual original source pixels, fit identity to its projection, refine only supported eye/profile features and carry forward prior cosmetic preferences through bounded compositing.
+3. BLOCKED only by missing original JPG bytes. Prompt/method are ready and authorization remains valid; no new generation has occurred.
 
 ## 5. Permissions and next action
 
-The latest request explicitly authorized the hairstyle change and neck/wrist tattoo plus earring removal on the user's chosen version. One corrective image-tool call was made and is consumed. No automatic further generation/retry or change to other facial features, pose, outfit or scene is approved.
+The current request authorizes one fresh-source corrective operation for eyes/profile plus the already requested shorter hair, tattoo removal and earring removal. Authorization remains unconsumed. Wait for original JPG file bytes as the missing input; once they arrive, validate and continue without requesting permission again. Do not substitute full-scene re-rendering for the requested source-texture preservation, automatically retry, install tools, use extra agents or access unrelated accounts.
 
-Café source, candidate, corrected output and diagnostics are NOT included in the earlier four-image GitHub publication allowlist and remain local/ignored. Text/code prompts, review evidence and durable handoff updates remain authorized. No additional agents, browser, installations, unrelated accounts or external research were used. Accepted Graphify/Understand snapshots remain unexecuted reference material.
+Next action: ask the user to upload Pose (33).jpg as a file inside a ZIP. Explain the distinction between a visible inline preview/Windows path and source bytes accessible to the local compositor. The need is a technical source-file requirement, not an approval gate. Use the actual original for untouched outfit/environment pixels and current generated files for appearance guidance only.
 
-Next action: show outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png, report the requested changes and exterior preservation, then wait for user feedback. Keep the selected clean master, native candidate and rejected initial composite as separate historical files. Do not promise exact personal likeness or perfection.
+Café source and new outputs remain outside the four-image GitHub allowlist. Prompt, review and durable text/code updates remain authorized; no new café binaries were uploaded. Cloud-runtime guidance and environment status were read solely to diagnose file availability; Graphify/Understand snapshots remain unexecuted.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -114,7 +111,7 @@ READY means the plan is coherent and feasible within known limits. It does not g
 Do not claim to simulate my mind, access private thoughts, or possess hidden model controls. Provide conclusions and reasons, not hidden chain-of-thought.
 ````
 
-The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and reviews/cafe-hair-tattoo-correction-review.md. The prior native-test review remains in reviews/cafe-face-only-test-1-review.md. The earlier prompt-stage review is in prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md. The prior sheet review remains in reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
+The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md. The completed cosmetic review remains in reviews/cafe-hair-tattoo-correction-review.md. The prior native-test review remains in reviews/cafe-face-only-test-1-review.md. The earlier prompt-stage review is in prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md. The prior sheet review remains in reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
 
 ## 9. Accepted skills and actual limits
 
@@ -2001,6 +1998,6 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 | All others | 0.5 (default) |
 ````
 
-## FINAL GATE — present the completed hair/tattoo/earring correction
+## FINAL GATE — obtain original source bytes, then continue the authorized correction
 
-The user selected the preceding café test and requested shorter reference hair, tattoo removal and earring removal. One corrective call plus bounded local compositing completed that operation. Present outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png; the selected face/features and all 1,548,699 exterior pixels are unchanged. Keep the comparison relative to the selected generated master, not the unavailable original JPG. Wait for aesthetic feedback; do not automatically regenerate or publish café imagery to GitHub.
+The user requested clearer eyes, review of apparent midface projection and reuse of the original photograph to retain scene texture. The exact correction prompt/method are saved, but no new generation occurred because original JPG file bytes are missing. Ask for Pose (33).jpg inside a ZIP; its inline display/Windows path does not provide local compositor access. This is an input limitation, not a permission request. After the original arrives, proceed under the existing authorization, preserve original exterior pixels and use the portrait references only for identity/projection guidance. Do not treat apparent maxillary position as an established skeletal fact or invent high-resolution iris texture at tiny face scale.

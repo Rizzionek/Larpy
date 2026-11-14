@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-11-14",
+  "user_request": "My eyes are kind of blurry; my irises and pupil don\u2019t appear. I think my maxilla is positioned too far forward and needs to be accurate in adapable way with the orginal photo . Reuse the image because some elements lose their natural texture after the many attempts we fixed (hopefully you understand this).",
+  "current_request_authorized": true,
+  "authorization_consumed": false,
+  "current_request_generation_calls": 0,
+  "required_original": "Pose (33).jpg from the user, as accessible JPG/ZIP file bytes",
+  "original_visible_in_conversation": true,
+  "original_file_bytes_available": false,
+  "original_jpg_files_found_in_workspace": [],
+  "available_original_upload_zip": "photos.zip contains only the three previously inspected generated PNGs",
+  "latest_face_feature_box_xyxy_exclusive": [
+    645,
+    397,
+    701,
+    492
+  ],
+  "changed_face_feature_pixels_since_first_native_cafe_test": 0,
+  "anatomical_cause": "Apparent maxilla/upper-lip projection is an unverified visual hypothesis, not a skeletal measurement.",
+  "requested_method": "Original photo as immutable texture/pixel master, one corrective candidate, local bounded compositing and exterior-pixel verification. Carry forward shorter hair and tattoo/earring removal.",
+  "prepared_prompt": "prompts/cafe-original-eyes-profile-correction.txt",
+  "prepared_package": "prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md",
+  "prompt_sha256": "9dcda03a7c841441587d69376e37071cf19803ec2cb41646366b7512748a17a0",
+  "readiness": "BLOCKED_MISSING_ORIGINAL_JPG_BYTES; NOT_AN_APPROVAL_REQUEST",
+  "next_action": "Ask user for original JPG inside a ZIP; verify and continue the already-authorized correction when it arrives.",
+  "publication": "No new cafe binary publication authorized."
+}

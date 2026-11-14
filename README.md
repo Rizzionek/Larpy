@@ -1,8 +1,12 @@
 # Larpy — Precise Personal Photo Editing
 
-Current result: **the user-preferred café version has shorter reference hair, no visible neck/wrist tattoos, and no stud earring**. A bounded local composite retains the selected face/features and all 1,548,699 pixels outside the correction regions. The 1086 × 1448 PNG is ready for aesthetic review at ignored `outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png`. Preservation is relative to the chosen generated version; it does not retroactively verify the unavailable original café JPG.
+Current task: **refine the visible eye and apparent midface projection using the original café photo as the immutable texture/pixel master**. Keep the shorter hair and tattoo/earring removal. The prompt and bounded-edit method are prepared, but the original JPG is visible only as a conversation image/Windows path, not as accessible source bytes. Upload the original JPG inside a ZIP to continue the already-authorized correction. No new image was generated for this request.
 
-[Correction prompt](prompts/cafe-hair-tattoo-correction.txt) · [Execution/refinement record](reviews/cafe-hair-tattoo-correction-generation.json) · [Preservation](reviews/cafe-hair-tattoo-correction-preservation.json) · [Designer/MYAISELF review](reviews/cafe-hair-tattoo-correction-review.md)
+[Prepared prompt](prompts/cafe-original-eyes-profile-correction.txt) · [Method and missing-file explanation](prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md) · [Readiness evidence](reviews/cafe-original-eyes-profile-readiness.json)
+
+The prior completed hair/tattoo/earring correction remains untouched under ignored `outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png`. Its face-feature pixels are identical to the first café test; that last bounded correction introduced no new blur there. Its 1,548,699 unchanged exterior pixels were verified relative to the selected generated version, not the unavailable original JPG.
+
+[Previous cosmetic correction review](reviews/cafe-hair-tattoo-correction-review.md) · [Preservation evidence](reviews/cafe-hair-tattoo-correction-preservation.json)
 
 Earlier face-only test preparation and sheet references:
 

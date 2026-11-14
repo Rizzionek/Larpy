@@ -1,5 +1,5 @@
 {
-  "current_task": "User-preferred café version corrected: shorter reference hair, neck/wrist tattoos and earring removed; chosen face/features and all exterior pixels preserved. Ready for user review.",
+  "current_task": "Original-source eye/profile correction prepared; awaiting original JPG bytes for scene-texture-preserving bounded edit. Current edit authorization is unconsumed; no new generation.",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -251,17 +251,30 @@
       "preservation": "reviews/cafe-hair-tattoo-correction-preservation.json",
       "review": "reviews/cafe-hair-tattoo-correction-review.md",
       "prompt": "prompts/cafe-hair-tattoo-correction.txt"
+    },
+    "original_eyes_profile_correction": {
+      "prompt": "prompts/cafe-original-eyes-profile-correction.txt",
+      "package": "prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md",
+      "readiness_record": "reviews/cafe-original-eyes-profile-readiness.json",
+      "original_jpg_bytes_available": false,
+      "prior_face_feature_changed_pixels_since_first_test": 0,
+      "proposed_reference_order": [
+        "Original Pose (33).jpg file bytes required",
+        "outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png",
+        "images/sheet-fixed.png",
+        "images/front-neutral.png"
+      ]
     }
   },
   "approved_changes": {
-    "master_selection": "User chose clean native café test outputs/cafe-face-only-test-1/candidate.png as pixel/face master for this correction. Original JPG remains historical pose authority.",
+    "master_selection": "Original Pose (33).jpg file bytes required as current immutable scene/texture master; previous cosmetic output is appearance guidance only.",
     "current_requested_pose": "Keep selected right-facing head/face and body pose unchanged.",
-    "allowed_identity_edit": "Hair/hairline only from identity references; preferred face features retain source pixels.",
-    "protected": "1,548,699 pixels outside final hair/neck-ink/earring/wrist-ink boundary; protected facial features unchanged.",
+    "allowed_identity_edit": "Requested visible-eye legibility and restrained reference-supported midface/profile correction; adapt to original source projection.",
+    "protected": "Original source clothing/environment/body/pose pixels outside reviewed local head/face and ink-removal regions; no new verification run because source bytes are missing.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Completed shorter hair plus neck/wrist tattoo and earring removal.",
-    "cafe_task": "Completed local corrected image; no further generation or café-image GitHub publication approved.",
-    "active_scope": "Single corrective call consumed; bounded local composite complete; user aesthetic review pending.",
+    "active_portrait_request": "Eyes/profile correction, retaining shorter hair and tattoo/earring removal.",
+    "cafe_task": "Prepared fresh-source correction; original JPG visible inline but inaccessible as file bytes.",
+    "active_scope": "AUTHORIZED_CORRECTION_WAITING_ORIGINAL_JPG_INPUT; no new generation consumed.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -271,10 +284,10 @@
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "PASS relative to user-selected 1086x1448 generated master: 1,548,699 protected pixels; zero exterior changes; face features and inputs unchanged. Original-JPG preservation not retroactively verified.",
-    "image_package": "ONE_CORRECTIVE_CALL_PLUS_BOUNDED_LOCAL_COMPOSITE_COMPLETE",
-    "visual_result": "Shorter close-curled hair; visible neck/wrist tattoos and earring removed; initial hair remnant corrected with same candidate; ready for user aesthetic review.",
-    "continuation": "UPDATED_FOR_COMPLETED_REQUESTED_COSMETIC_CORRECTION"
+    "preservation": "Not run for current correction; no original bytes/mask/final composite. Prior face ROI unchanged since first native test; prior cosmetic exterior preservation remains historical.",
+    "image_package": "PROMPT_AND_METHOD_READY; BLOCKED_MISSING_ORIGINAL_JPG_BYTES",
+    "visual_result": "User reports eye softness and apparent upper-lip/midface projection; anatomical cause unknown. No new output.",
+    "continuation": "UPDATED_FOR_ORIGINAL_TEXTURE_MASTER_AND_PENDING_JPG_FILE"
   },
   "permissions": {
     "local_project_setup": true,
@@ -284,8 +297,8 @@
       "C:/Users/redio/Downloads"
     ],
     "selected_skills_with_documented_adaptations": true,
-    "image_generation": false,
-    "reference_transmission": false,
+    "image_generation": true,
+    "reference_transmission": true,
     "personal_image_binaries_in_git": true,
     "additional_agents": false,
     "installations": false,
@@ -293,11 +306,13 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Requested hair/tattoo/earring correction completed.",
-      "generation_authorized_now": false,
-      "current_correction_generation_calls": 1,
+      "current_request": "One original-source eye/profile corrective operation authorized; source JPG input pending.",
+      "generation_authorized_now": true,
+      "execution_ready": false,
+      "blocking_input": "Original Pose (33).jpg file bytes, e.g. in a ZIP upload",
+      "authorization_consumed": false,
+      "current_request_generation_calls": 0,
       "automatic_generation_retries": false,
-      "deterministic_local_hair_margin_refinements": 1,
       "personal_image_binaries_in_git": true,
       "published_image_allowlist": [
         "images/front-neutral.png",
@@ -306,8 +321,7 @@
         "images/sheet-fixed.png"
       ],
       "cafe_master_in_git": false,
-      "cafe_candidate_in_git": false,
-      "cafe_corrected_output_in_git": false
+      "cafe_outputs_in_git": false
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -326,7 +340,7 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Present outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png and wait for user aesthetic feedback. No automatic further generation.",
+  "next_action": "Ask for original Pose (33).jpg inside ZIP; then validate it and continue the already-authorized bounded eye/profile/cosmetic correction without renewed permission. Preserve original scene pixels.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -347,12 +361,16 @@
     {
       "request": "your version is more likely the one i am going for just must edit the hair remove any tattoes and earring and the image will be perfect",
       "scope": "One hair/tattoo/earring correction; preserve the preferred café face, pose and outfit."
+    },
+    {
+      "request": "My eyes are kind of blurry; my irises and pupil don’t appear. I think my maxilla is positioned too far forward and needs to be accurate in adapable way with the orginal photo . Reuse the image because some elements lose their natural texture after the many attempts we fixed (hopefully you understand this).",
+      "scope": "Refine visible eye and apparent midface projection; reuse original café master to preserve natural scene textures; retain prior hair/tattoo/earring preferences."
     }
   ],
   "durable_scene_edit_rule": {
     "projection_authority": "Original scene photo",
     "identity_authority": "Supplied appearance references, adapted to the scene projection; generated sources do not prove unseen anatomy.",
     "prohibited_method": "Do not copy a sheet pose or rotate/paste a flat portrait onto the scene.",
-    "current_scope": "Hair, neck/wrist tattoo removal and earring removal on the user-preferred generated café version. Face/features, gaze, pose and all other pixels remain fixed. Latest explicit request supersedes prior preservation rules in these regions only."
+    "current_scope": "Original photo as immutable pixel/texture master, eye/profile refinement with source-directed projection, prior shorter hair and tattoo/earring cleanup. Do not use iterative generated scene copies as texture master."
   }
 }
