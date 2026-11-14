@@ -1,5 +1,5 @@
 {
-  "current_task": "WAIT_FOR_USER_SELECTED_POST_STORY_IMAGE. Last café test rated 50/50: natural source detail good, facial likeness unresolved. Proactive beneficial tools/methods/input suggestions are a standing preference.",
+  "current_task": "WARDROBE_REFERENCE_BLUEPRINT: attached hoodie/jeans/trainers source clarified; original outfit-board file bytes pending. Prepare clothing-only master before two future pose images; no image alteration/generation yet.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/cafe-original-eyes-profile/original.jpg",
@@ -306,17 +306,29 @@
       ],
       "mode": "RGB",
       "method": "One requested image-tool candidate plus bounded local composite onto the user-preferred clean generated version; not an untouched native generation."
+    },
+    "current_wardrobe_reference": {
+      "source": "Latest inline brown hoodie, black wide-leg jeans and brown trainers board",
+      "confirmed_role": "Both wardrobe authority and clothing-only layout example",
+      "original_file_bytes_available": false,
+      "source_hash": null,
+      "source_file_dimensions_verified": false,
+      "source_file_needed": "Original PNG/JPG of THIS outfit board inside ZIP",
+      "blueprint": "prompts/WARDROBE_BLUEPRINT.md",
+      "readiness": "reviews/wardrobe-reference-readiness.json",
+      "pose_images_supplied": 0,
+      "pose_images_expected": 2
     }
   },
   "approved_changes": {
-    "master_selection": "Verified original Pose (33).jpg at 736x981; previous generated café version used only for appearance guidance.",
+    "master_selection": "New outfit board will be wardrobe master; obtain its original file bytes. Café wardrobe is out of scope.",
     "current_requested_pose": "Keep selected right-facing head/face and body pose unchanged.",
     "allowed_identity_edit": "Completed source-directed eye/profile correction with shorter hair and tattoo/earring removal inside the reviewed boundary.",
     "protected": "704,699 original decoded source pixels outside head/neck and wrist-ink boundary; dimensions/mode and inputs unchanged.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Previous café test assessed 50/50; no new corrective request for it.",
-    "cafe_task": "Current original-based 736x981 PNG ready for user review; source file is present and verified.",
-    "active_scope": "No current image work. Wait for user-selected new post/story image and concrete request.",
+    "active_portrait_request": "Prepare isolated clothing reference using the attached hoodie/jeans/trainers, then later two new poses.",
+    "cafe_task": "Previous café test remains 50/50 and is historical; not the new clothing source.",
+    "active_scope": "Wardrobe source/blueprint/file intake; no image altered/generated yet.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -326,10 +338,10 @@
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "PASS against actual original JPG: 736x981 RGB, 704,699 protected pixels, zero exterior changes, source/references unchanged.",
-    "image_package": "ONE_ALREADY_AUTHORIZED_ORIGINAL_SOURCE_CALL_PLUS_BOUNDED_COMPOSITE_COMPLETE",
-    "visual_result": "USER_50_50: natural detail accepted in feedback, facial likeness unresolved/not approved. Do not treat preservation PASS as likeness acceptance.",
-    "continuation": "UPDATED_FOR_50_50_FEEDBACK_PROACTIVE_HELP_AND_WAIT_FOR_SHAREABLE_IMAGE"
+    "preservation": "Not run for new clothing task; actual board file is missing. Previous café proof is historical.",
+    "image_package": "WARDROBE_SOURCE_CLARIFIED; BLUEPRINT_READY; ORIGINAL_BOARD_BYTES_PENDING",
+    "visual_result": "Attached board already isolates brown hoodie, black jeans and brown trainers; direct original-file master preferred over unnecessary fabric re-generation.",
+    "continuation": "UPDATED_FOR_WARDROBE_BLUEPRINT_AND_NEW_STYLE_HEIGHT_RESTART_CONSTRAINTS"
   },
   "permissions": {
     "local_project_setup": true,
@@ -339,7 +351,7 @@
       "C:/Users/redio/Downloads"
     ],
     "selected_skills_with_documented_adaptations": true,
-    "image_generation": false,
+    "image_generation": true,
     "reference_transmission": false,
     "personal_image_binaries_in_git": true,
     "additional_agents": false,
@@ -348,21 +360,26 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Acknowledge standing preferences and wait for user-selected new post/story image; no current edit/generation requested.",
-      "generation_authorized_now": false,
-      "authorization_consumed": true,
-      "current_request_generation_calls": 1,
-      "automatic_generation_retries": false,
-      "original_source_available": true,
-      "personal_image_binaries_in_git": true,
+      "current_request": "Prepare clothing-only wardrobe reference and blueprint from the confirmed outfit board; two new poses later.",
+      "generation_authorized_now": true,
+      "generation_needed": "Prefer original-file master because clothes are already isolated; no unnecessary generation just to duplicate the board.",
+      "execution_ready": false,
+      "blocking_input": "Original file bytes of the NEW outfit board",
+      "authorization_consumed": false,
+      "current_request_generation_calls": 0,
+      "person_image_generation_authorized_now": false,
+      "pose_images_pending": 2,
+      "blueprint_before_alteration": true,
+      "restart_attempts_from_originals": true,
+      "automatic_generation_loop": false,
       "published_image_allowlist": [
         "images/front-neutral.png",
         "images/front-smile.png",
         "images/sheet-original.png",
         "images/sheet-fixed.png"
       ],
-      "cafe_master_in_git": false,
-      "cafe_outputs_in_git": false
+      "new_wardrobe_media_in_git": false,
+      "new_pose_media_in_git": false
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -381,7 +398,7 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Confirm understanding and WAIT. User will choose the next image and announce the task. Proactively suggest beneficial source files, methods or tools during that work; do not start image work now.",
+  "next_action": "Present wardrobe blueprint and ask for the original outfit-board PNG/JPG inside ZIP. After file intake, verify source and draw actual garment boundaries before any alteration, then complete the already-requested clothing-only master. Await both new poses before person edits.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -416,6 +433,11 @@
     {
       "request": "Why haven’t you suggested that when an image inside a compressed file is zipped, we obtain the full texture and quality? That could benefit us, as it aligns with the core concept behind everything we create.\n\nMy knowledge is limited; I can’t think the way you do or generate ideas that might help us. This thought just came out of nowhere. If you hadn’t mentioned it, we would never have known. Please remember that whenever we face trouble or need a tool, you should bring it up. I won’t have to explicitly ask you to share ideas every time, just present them when they are truly beneficial.\n\ncount the previuos test as 50/50 the detail are natural but i had problem with the face you wouldnt understand cuz i cant describe it quite right but i am going to create a post/story i just need you and MYAISELF to understand that next task is important cuz its sharable and if people saw it they must never suspect it was generated so keep in mind once you confirm the understanding i will navigate for a image to edit and  will lets you know",
       "scope": "Record 50/50 feedback and proactive-help preference; confirm sharing-quality priorities, then wait for user to choose the next image."
+    },
+    {
+      "request_summary": "We will create two images that share the same clothing. First, let’s produce a portrait of the garments so you can see the full picture. Extract the clothing and render it alone, similar to the first image I provided, and present the extraction as the attached image.\nWe must succeed on the first attempt to keep the natural texture on each element. If we fail, we need to start from the beginning rather than modifying the same generated image, because we only adjust the amount of generated items around the image.\nI do not wear earrings or have any tattoos or croses. My actual height is 5 feet 10 inches. Draw a blueprint before any image alteration.",
+      "source_clarification_verbatim": "We will use the attached image I gave you, along with two new poses to switch to. The image I provided is only an example of how the extraction output should look and also the element we must work with.",
+      "scope": "Clothing-only reference first, blueprint before every alteration; same wardrobe for two future poses."
     }
   ],
   "durable_scene_edit_rule": {
@@ -429,7 +451,9 @@
     "source_quality": "Prefer accessible original/highest-quality source files early. ZIP transports the existing file losslessly; it does not recover lost detail or undo prior JPEG compression. In this case ZIP supplied original file bytes for the compositor, and retained source pixels provided the texture benefit.",
     "communication": "The user need not know technical or anatomical vocabulary. Treat a likeness mismatch as valid feedback; help isolate it with concrete, evidence-based visual observations or focused comparisons rather than guessing the user's mind.",
     "sharing_review": "Inspect recognizable face, view/pose fit, eye/gaze/anatomy, lighting/color, skin/fabric texture and edit edges at native scale and intended post/story display size. Flag observed editing cues and unresolved likeness candidly. Do not guarantee nobody can detect editing.",
-    "scope": "Suggestions do not authorize unrelated accounts, installations, agents, transmissions or generation. Follow the current task authorization and explicit instruction to wait for the next chosen image."
+    "scope": "Suggestions do not authorize unrelated accounts, installations, agents, transmissions or generation. Follow the current task authorization and explicit instruction to wait for the next chosen image.",
+    "blueprint_before_every_image_alteration": "Prepare and inspect source/layout/edit-boundary overlay before changing an image; blueprint is a planning aid, actual source/pixel checks verify preservation.",
+    "restart_from_originals": "Every replacement/generation attempt starts from original inputs and references. Never use a rejected generated result as a new generation base; avoid cumulative texture drift."
   },
   "last_test_user_assessment": {
     "rating": "50/50",
@@ -437,5 +461,19 @@
     "facial_likeness": "Unresolved; user feels the face is wrong but cannot precisely describe it. Do not treat the image as an approved likeness or a sole identity reference.",
     "next_task": "User will choose a new image for a shareable post/story; confirm understanding and wait.",
     "quality_goal": "Convincingly natural photographic appearance, recognizable likeness and coherent pose/lighting/texture at actual sharing size. Do not promise an undetectable or perfect result."
+  },
+  "personal_style_constraints": {
+    "no_earrings": true,
+    "no_tattoos": true,
+    "no_crosses_or_cross_jewelry": true,
+    "crosses_wording": "User wrote croses; interpretation is crosses/cross jewelry unless later clarified.",
+    "declared_height_ft_in": "5 ft 10 in",
+    "declared_height_inches": 70,
+    "declared_height_cm": 177.8,
+    "height_limit": "Declared target, not a height measured from an uncalibrated photo.",
+    "blueprint_before_each_alteration": true,
+    "restart_rejected_attempt_from_originals": true,
+    "modify_failed_generated_candidate": false,
+    "first_attempt_success_guaranteed": false
   }
 }

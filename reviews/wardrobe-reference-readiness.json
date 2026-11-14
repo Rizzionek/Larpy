@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-11-14",
+  "request_summary": "We will create two images that share the same clothing. First, let’s produce a portrait of the garments so you can see the full picture. Extract the clothing and render it alone, similar to the first image I provided, and present the extraction as the attached image.\nWe must succeed on the first attempt to keep the natural texture on each element. If we fail, we need to start from the beginning rather than modifying the same generated image, because we only adjust the amount of generated items around the image.\nI do not wear earrings or have any tattoos or croses. My actual height is 5 feet 10 inches. Draw a blueprint before any image alteration.",
+  "source_clarification_verbatim": "We will use the attached image I gave you, along with two new poses to switch to. The image I provided is only an example of how the extraction output should look and also the element we must work with.",
+  "source_outfit": "Attached brown pullover hoodie, black wide-leg jeans and brown trainers; attached board is both wardrobe and layout reference.",
+  "previous_cafe_outfit_in_scope": false,
+  "current_stage": "Clothing-only wardrobe reference and blueprint; two new poses will follow.",
+  "original_outfit_file_bytes_available": false,
+  "clothing_image_generation_calls": 0,
+  "clothing_image_alterations": 0,
+  "prepared_blueprint": "prompts/WARDROBE_BLUEPRINT.md",
+  "recommended_method": "Use original already-isolated board as unchanged wardrobe master where possible; obtain exact file bytes before doing a source-pixel extraction/cleanup.",
+  "user_constraints": {
+    "no_earrings": true,
+    "no_tattoos": true,
+    "no_crosses_or_cross_jewelry": true,
+    "crosses_wording": "User wrote croses; interpretation is crosses/cross jewelry unless later clarified.",
+    "declared_height_ft_in": "5 ft 10 in",
+    "declared_height_inches": 70,
+    "declared_height_cm": 177.8,
+    "height_limit": "Declared target, not a height measured from an uncalibrated photo.",
+    "blueprint_before_each_alteration": true,
+    "restart_rejected_attempt_from_originals": true,
+    "modify_failed_generated_candidate": false,
+    "first_attempt_success_guaranteed": false
+  },
+  "next_action": "Give the blueprint and ask for original outfit-board PNG/JPG inside ZIP; verify it and complete the already-requested clothing-only reference, without unnecessary garment re-generation. Await both new pose images before person edits.",
+  "publication": "New wardrobe image, future pose images and generated outputs remain local/ignored unless separately approved for GitHub publication."
+}

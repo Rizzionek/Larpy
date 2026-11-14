@@ -6,7 +6,9 @@ Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Current clo
 
 The goal is a convincing photographic result with recognizable personal likeness, plausible anatomy/perspective and preservation outside the agreed edit area. For SCENE edits, the original scene photograph controls head turn/tilt, gaze, scale, camera projection, expression, body pose, clothing and surroundings. The portrait sheet and standalone images supply facial appearance evidence; adapt those features to the scene's actual projection. Do not transfer a sheet pose, interpret a literal 180° as the requested camera angle, or paste/rotate a flat portrait. This is a durable correction from the user's latest instruction. Direct source copying in the prior SHEET-ASSEMBLY task does not prescribe the scene-edit method.
 
-The latest completed correction refines visible eye definition and reviews apparent forward upper-lip/midface projection using the VERIFIED ORIGINAL café photograph to retain natural source textures. Carry forward the shorter hair and tattoo/earring removal. Use original source pixels outside the bounded edit; the previous generated version supplies preferred appearance guidance only. Do not globally sharpen or re-render the scene to address a small face. The suggested maxillary position is a visual hypothesis, not a measured bone abnormality. The prior cosmetic-only face-preservation constraint is superseded for the currently requested eye/midface correction only.
+Current task: prepare a clothing-only reference from the newly attached brown hoodie, black wide-leg jeans and brown trainers, which the user confirmed as BOTH the target wardrobe and layout example. Two new poses will follow later and must share this wardrobe. The café outfit is not the clothing source. Because the board already isolates the clothes, prefer its original pixels as a common wardrobe master over unnecessary garment re-generation.
+
+New standing constraints: before EVERY image alteration, prepare a source/layout/edit-boundary blueprint on a separate planning copy. Start any replacement attempt from original files and references, never from a rejected generated result. First-pass acceptance is the aim, not a guarantee; inspect actual results before accepting them. User states no earrings, tattoos or croses (interpreted as crosses/cross jewelry unless clarified). User-stated height is 5 ft 10 in = 70 in = 177.8 cm; it is a proportion target, not a height measured from an uncalibrated photo. Do not stretch limbs or invent metric scale.
 
 Standing collaboration preference: raise genuinely useful tools, inputs and methods proactively when they materially help quality or solve a blocker; explain the benefit and limits rather than wait for the user to ask for ideas. The original-file/ZIP route should have been raised earlier. ZIP preserves existing bytes losslessly; it does not recover missing detail or undo existing JPEG compression. In this project it made the original JPG bytes accessible, enabling source-pixel preservation. Prefer original/highest-quality accessible inputs early and keep them immutable.
 
@@ -16,56 +18,52 @@ Respond with concrete requirements, method and evidence; distinguish observed ev
 
 ## 2. Latest request and live task
 
-Latest user message, verbatim:
+The user requested two future images with the same clothing, starting with a clothing-only portrait/extraction. They supplied a brown hoodie, black wide-leg jeans and brown trainers on a light neutral portrait board, requested a blueprint before any alteration, original-source restarts after failed attempts, no earrings/tattoos/crosses, and their actual height 5 ft 10 in.
+
+A single source clarification was asked because this differs from the previous café wardrobe. User clarification, verbatim:
 
 ```text
-Why haven’t you suggested that when an image inside a compressed file is zipped, we obtain the full texture and quality? That could benefit us, as it aligns with the core concept behind everything we create.
-
-My knowledge is limited; I can’t think the way you do or generate ideas that might help us. This thought just came out of nowhere. If you hadn’t mentioned it, we would never have known. Please remember that whenever we face trouble or need a tool, you should bring it up. I won’t have to explicitly ask you to share ideas every time, just present them when they are truly beneficial.
-
-count the previuos test as 50/50 the detail are natural but i had problem with the face you wouldnt understand cuz i cant describe it quite right but i am going to create a post/story i just need you and MYAISELF to understand that next task is important cuz its sharable and if people saw it they must never suspect it was generated so keep in mind once you confirm the understanding i will navigate for a image to edit and  will lets you know
+We will use the attached image I gave you, along with two new poses to switch to. The image I provided is only an example of how the extraction output should look and also the element we must work with.
 ```
 
-LIVE STATE: WAIT FOR THE USER'S CHOSEN NEW IMAGE. They will navigate to it and announce the next edit. Confirm understanding, record their preferences and stop image work. No new generation, image inspection campaign, research, setup or test is requested just to acknowledge this message.
+Source is now clarified: attached hoodie/jeans/trainers board, not the café clothes. The board is visible in conversation, but its PNG/JPG bytes are not available locally. Prepared workflow/layout blueprint: prompts/WARDROBE_BLUEPRINT.md. Readiness and personal/style constraints: reviews/wardrobe-reference-readiness.json. No clothing image alteration or generation has occurred.
 
-Previous original-source café test: **50/50 by user assessment**. Natural detail is liked; face/likeness remains wrong or unresolved and difficult to verbalize. The 736 × 981 composite remains at outputs/cafe-original-eyes-profile/cafe-original-restored.png, SHA-256 22a0c0e81cdd0e040c90bf61e4b01355f4201f93476e68794fc1c4af56e79ee2. Its 704,699 unchanged original exterior pixels are verified technical evidence, not approval of the face. Do not silently promote this test as an accepted likeness or resume it without a new request.
-
-Next task context: public post/story, so convincing natural appearance and recognizable likeness need critical review at actual sharing size as well as native scale. The user wants useful methods/tools/input requirements raised proactively, with no need to explicitly ask for ideas each time. Suggest only when beneficial; do not promise no viewer can detect editing.
+Next input: request the ORIGINAL FILE OF THIS NEW OUTFIT BOARD inside a ZIP before editing, proactively, so real garment pixels can be retained. Do not ask for the old café original again; it is already available. Once the new board arrives, validate it, draw actual garment/edit-boundary overlays before alteration and complete the already-requested clothing-only reference without renewed permission. Since it already isolates the garments, retain the original board as master wherever no new presentation is needed. The two new pose images have not been supplied; do not generate person images yet.
 
 ## 3. Current files and input roles
 
-Exact full-file references used, in order:
-1. outputs/cafe-original-eyes-profile/original.jpg — VERIFIED original Pose (33).jpg, 736 × 981 RGB, EXIF orientation 1, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Immutable pose/camera/scene/texture/pixel master; original subject's facial identity is not the desired identity.
-2. outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png — prior preferred café appearance, shorter hair and no tattoos/earring; eye softness and apparent midface projection were under review. Appearance guidance only, not scene texture master.
-3. images/sheet-fixed.png — identity proportions across views and short hair. Adapt to source projection, not a copied portrait pose.
-4. images/front-neutral.png — supporting eye/brow/nose/lip/chin appearance; no studio pose/lighting transfer.
+Current wardrobe authority: the latest inline brown-hoodie/black-jeans/brown-trainers board, which the user confirmed as both garment reference and layout example. It is already clothing-only. Original file bytes, actual metadata and a source-file hash are not yet available; do not invent them. Request the image as PNG/JPG inside a ZIP. ZIP preserves the existing bytes and does not recover lost photographic detail.
 
-Downloaded source archive: /workspace/attachments/63e377d6-b72a-44f7-b85d-ea1db368f6c0/New Compressed (zipped) Folder.zip. Extracted original: /workspace/attachments/63e377d6-b72a-44f7-b85d-ea1db368f6c0/originals/Pose (33).jpg. The ignored working copy matches it byte-exact. If a future cloud checkout lacks ignored media, reuse the user's source upload file ID rather than assume access to the historical Windows path C:/Users/redio/Pictures/POSES/Pose (33).jpg. Git does not synchronize these media files.
+Current prepared blueprint: prompts/WARDROBE_BLUEPRINT.md. It maps original outfit file → file verification → source-based garment/layout boundaries → immutable clothing-only master → two later pose images. The actual pixel-boundary overlay will be created from the verified source file before changing it. A workflow graph alone does not enforce preservation.
 
-Actual prompt: prompts/cafe-original-eyes-profile-used.txt. Input hashes and binary/blend masks: reviews/cafe-original-eyes-profile-inputs.json. Original upload and output records: reviews/cafe-original-eyes-profile-generation.json. Café originals/candidates/finals and diagnostics remain local/ignored; the four existing identity/sheet images retain their separate publication approval.
+Existing identity references remain images/sheet-fixed.png and images/front-neutral.png, with the earlier café image rated 50/50 and its face unapproved as sole identity authority. Real identity video frames remain unavailable in this cloud workspace; raise better direct identity references proactively when needed for the later person edits, not by inventing anatomy.
+
+Historical café original is already present under outputs/cafe-original-eyes-profile/original.jpg, 736 × 981, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538, from file_000000000bac81f4818dcd0531f9d7c4. The previous source-texture-preserving café composite and evidence remain historical. Neither its burgundy quarter-zip/boots nor its generated face should silently replace the new wardrobe/identity requirements.
+
+The four previously authorized identity/sheet images retain their GitHub publication approval. New wardrobe board, poses, image outputs and diagnostics remain local/ignored unless separately approved for publication.
 
 ## 4. Method, verification and MYAISELF
 
-The original-source binary boundary and inward-only blend were reviewed on native head/hand overlays and passed an exact-source no-change dry run. They permit 17,317 pixels around the old/new head/face/neck and wrist tattoo, protecting 704,699 pixels. One image-tool call produced an aligned native 1086 × 1448 candidate. Its relative aspect error against the source was 0.00033967391304345895, consistent with integer rounding. ONLY the candidate was uniformly resampled with Lanczos to 736 × 981; the original was never resized.
+Prepared but not executed: original-file wardrobe intake, source-based layout/boundary blueprint, and a clothing-only master that retains source pixels wherever possible. The attached board already isolates the clothes; duplicating those original bytes as the master may satisfy this stage without redrawing fabric. If background cleanup/rearrangement is needed, mark exact garment/background boundaries before alteration and inspect edges/source fidelity afterward. Avoid inventing seams, logos, weave or shoe details.
 
-Existing src/bounded_composite.py copied only the permitted regions onto the immutable original JPG. Lossless PNG save/reopen checks PASS: original dimensions/mode, unchanged inputs and zero changed exterior pixels. This is a generated local composite, not an untouched native generation. Source fabric, booth, wall, marble and floor outside the edit retain actual original decoded pixels; no global sharpening, smoothing, denoising or new JPEG compression was applied.
+For later new poses, a consistent wardrobe master guides color, garment construction, texture and footwear. Changed body pose means different drape, occlusion, perspective and lighting; do not promise identical garment pixels everywhere. No person/pose edit is being executed now.
 
-Full frame, native head/hand crops and nearest-neighbor diagnostic enlargements were inspected. The near eye has a dark iris/pupil region with the source-directed gaze; its small scale/near-profile occlusion limit independent iris detail. Facial profile/neck connection appears coherent; no skeletal measurement or exact likeness is claimed. Shorter close-curled hair, no visible neck/wrist ink and no stud earring were carried forward. No obvious hard blend seam, ghost hair, broken grout or anatomy defect was observed in inspected areas. The user later rated the test 50/50: natural source detail is liked, while facial likeness remains unresolved and is not approved.
+Source bytes are pending, so no pixel mask, original-byte test, extraction image or generation pass is claimed. The previous café preservation result is historical and does not apply to this clothing task. Original files must remain immutable; rejected candidates do not become bases for new attempts.
 
 MYAISELF:
-1. Objection: another native full-scene generation or global sharpening would not restore original texture, and apparent maxillary projection/tiny dark eye detail do not establish bone position or high-resolution anatomy.
-2. Correction: verified original as immutable pixel master, source-directed identity/projection, candidate-only resampling, local bounded compositing and actual exterior-pixel checks; carry forward prior cosmetic preferences.
-3. Technical preservation passed, but the user rated the image 50/50 and did not approve the face. READY to receive the next chosen image; wait now and do not automatically edit or generate.
-
-Evidence: reviews/cafe-original-eyes-profile-generation.json, reviews/cafe-original-eyes-profile-preservation.json, reviews/cafe-original-eyes-profile-review.md. Earlier cosmetic/test preservation remains historical, not the basis of the current source-texture claim.
+1. Objection: regenerating an already-isolated clothing board can unnecessarily alter fabric/seams/shoes; first-pass success and metric height cannot be guaranteed from a diagram or uncalibrated photograph.
+2. Correction: obtain original board bytes, retain one shared wardrobe master, prepare actual source-based edit boundaries before changing images, and start each attempt from originals. Use 177.8 cm only as the user's declared target where context permits.
+3. READY for source-file intake and blueprint; image work is waiting for accessible outfit-board bytes. Both future pose images remain pending.
 
 ## 5. Permissions and next action
 
-The previous original-source correction was executed once and its authorization is consumed. The latest message asks only for acknowledgment, durable learning and a pause while the user chooses a new post/story image. No new generation or edit is authorized until the user supplies the next image/task.
+The current request authorizes preparation of the clothing-only reference and a blueprint before alteration. The source outfit is clarified; the remaining missing input is the original file of the NEW outfit board. Ask for it inside a ZIP. Once it arrives, continue the already-requested wardrobe-reference task without a redundant approval request; do not regenerate fabric just to duplicate an existing isolated board.
 
-Next action: confirm understanding and wait. Keep the previous test marked 50/50, with verified natural source detail but unresolved likeness. Proactively suggest useful inputs, preservation methods, tools or better alternatives in future work when they materially help; this standing preference is not permission for unrelated accounts, installations, extra agents, transmissions or automatic generation.
+The two new poses will be provided later. No person-image generation or inferred pose/height deformation is authorized before those inputs and the requested edit are known. No earrings, tattoos or crosses should be introduced. The user-declared 5 ft 10 in height guides plausible proportions but is not a photo-derived measurement.
 
-Café originals, candidates, finals and diagnostics remain outside the existing four-image GitHub media allowlist and are local/ignored. Text/code preferences, feedback and durable handoff updates remain authorized. The original JPG is already available and verified in this workspace; do not ask for that same file again unless a new environment genuinely lacks it. Do not execute Graphify/Understand or start a new workflow merely to acknowledge understanding.
+All new generation attempts must start from original inputs. Do not feed a rejected generated candidate into another generation. A failed deliverable is rejected; review the cause and rebuild from the immutable sources. A blueprint is mandatory before each image alteration and is kept separate from the final clean image. No automatic generation loop, extra agents, installations or unrelated account use.
+
+Text/code blueprint, preferences and durable handoff updates remain authorized. New wardrobe/pose/source/final image binaries remain outside the old four-image GitHub publication allowlist and stay local/ignored.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -2010,6 +2008,6 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 | All others | 0.5 (default) |
 ````
 
-## FINAL GATE — confirm understanding, then WAIT for the new image
+## FINAL GATE — wardrobe source clarified; obtain its original file and show blueprint
 
-The user rated the last café result 50/50: natural detail is good, facial likeness is unresolved. They want genuinely useful ideas/tools/methods suggested proactively and early, including original-file quality/preservation options. Explain that ZIP preserves existing bytes and does not create/recover quality. The next task is for a shareable post/story; prioritize recognizable likeness and coherent natural photographic appearance at viewing size, flag problems candidly and do not guarantee undetectability. The user will choose an image and notify us. Confirm understanding and wait; no new generation, editing, research, agents or setup is required now.
+The user confirmed the latest brown hoodie, black wide-leg jeans and brown trainers as the wardrobe and layout reference for two later poses. Current step is clothing-only reference preparation. The board is already isolated but only visible inline; ask for its actual PNG/JPG in a ZIP to retain source texture. Do not confuse this with the already-supplied café original. The workflow blueprint is saved; make a real garment/boundary overlay from the file before any alteration. Preserve one immutable wardrobe master, use original inputs for every attempt, and do not promise first-pass perfection or photo-derived exact height. Remember no earrings/tattoos/crosses and user-declared 5 ft 10 in (177.8 cm). No image has been altered/generated for this task; both new poses are still pending.

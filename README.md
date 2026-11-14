@@ -1,9 +1,12 @@
 # Larpy — Precise Personal Photo Editing
 
-Current state: **waiting for the user's next post/story image**. The last original-source café test was rated **50/50**: source detail looks natural, while facial likeness remains unresolved. Technical preservation does not establish likeness approval.
+Current task: **prepare the new clothing-only wardrobe master before two new pose images**. The user confirmed the attached brown hoodie, black wide-leg jeans and brown trainers as both wardrobe and layout reference. The actual outfit-board file is not yet accessible locally; request its original PNG/JPG in a ZIP early so existing fabric pixels can be retained. No clothing image has been altered/generated.
 
-Standing preference: proactively suggest genuinely beneficial source inputs, methods or tools early. ZIP preserves the file's existing bytes; it does not recover lost quality. Assess the next image for recognizable identity and coherent natural appearance at native and sharing size, and flag editing cues candidly. No new image work is requested until the user chooses the next image.
+[Pre-edit wardrobe blueprint](prompts/WARDROBE_BLUEPRINT.md) · [Source readiness and constraints](reviews/wardrobe-reference-readiness.json)
 
+Standing rules: make a blueprint before every alteration; start each replacement attempt from original files, never a failed generated candidate; proactively suggest useful tools/source inputs; no earrings, tattoos or crosses. User-declared height is 5 ft 10 in (177.8 cm), not a measurement from an uncalibrated photo. The wardrobe board is already isolated, so preserve it as a master rather than unnecessarily redraw fabric. Both new poses are pending.
+
+The earlier café test remains 50/50: natural source detail is good, face/likeness unresolved. It is not an approved sole identity reference or the new wardrobe source. The historical records below retain that earlier work.
 
 Previous test: **the verified original café photo is now the source master for the completed eye/profile correction**. The new ZIP supplied exactly Pose (33).jpg, matching the historical SHA-256. The 736 × 981 final PNG retains 704,699 original pixels outside the head/neck and wrist-ink boundary, preserving actual source fabric, wall, booth, marble and floor textures. Shorter hair and tattoo/earring removal were carried forward. User review rated the test 50/50; facial likeness remains unresolved and is not approved.
 
