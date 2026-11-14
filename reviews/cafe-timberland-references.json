@@ -1,0 +1,167 @@
+{
+  "status": "SEVEN_OFFICIAL_REFERENCES_USED_ONE_FRESH_GENERATION_COMPLETE",
+  "source_page": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713",
+  "selected_model": "Timberland Premium 6-Inch Waterproof Boot TB110061713, Wheat",
+  "selection_basis": "User requested search for the orange Timberland; interpreted as classic wheat model, not verified photo of actual owned pair. Latest request authorizes public boot research beyond earlier Pinterest-only stair-setting scope.",
+  "views": [
+    {
+      "label": "HERO",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199070/TB110061713-HERO/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-HERO.png",
+      "path": "outputs/lounge-timberland-1/references/HERO.jpg",
+      "bytes": 121123,
+      "sha256": "482b2d31cf996c9589d78e71ae84358161ed009922ae1dc45d2b598eeac3b0d7",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "outer side profile"
+    },
+    {
+      "label": "ALT2",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199050/TB110061713-ALT2/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT2.png",
+      "path": "outputs/lounge-timberland-1/references/ALT2.jpg",
+      "bytes": 169936,
+      "sha256": "5cbb807a577be69a71b4434f2ce72144479f5618fec7ccf59642fa6999380b43",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "top view of the pair"
+    },
+    {
+      "label": "ALT3",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199051/TB110061713-ALT3/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT3.png",
+      "path": "outputs/lounge-timberland-1/references/ALT3.jpg",
+      "bytes": 98714,
+      "sha256": "1144688d27587402ca24f0ceed044486f587e55085599c7896ab56e7ca4c4c28",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "lug outsole underside"
+    },
+    {
+      "label": "ALT4",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199053/TB110061713-ALT4/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT4.png",
+      "path": "outputs/lounge-timberland-1/references/ALT4.jpg",
+      "bytes": 151587,
+      "sha256": "a8b5b7e5bd23bfd583e4aa3a16b0fee6ed95bbed7ce569335fc2dd78fbf2def3",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "front/three-quarter pair"
+    },
+    {
+      "label": "ALT5",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199055/TB110061713-ALT5/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT5.png",
+      "path": "outputs/lounge-timberland-1/references/ALT5.jpg",
+      "bytes": 216524,
+      "sha256": "652c270550928fbd81741ff501ff5e3b911f738c9b2b35ed194eec9536a46eaa",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "rear heel/collar pair"
+    },
+    {
+      "label": "ALT6",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199055/TB110061713-ALT6/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT6.png",
+      "path": "outputs/lounge-timberland-1/references/ALT6.jpg",
+      "bytes": 129740,
+      "sha256": "75d089b1498b016ef83ceb4e0a4a4590706f097760dd7cef48c4fcf68b8a98ca",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "inner side profile"
+    },
+    {
+      "label": "ALT7",
+      "url": "https://assets.timberland.com/images/t_img/f_auto,h_650,e_sharpen:60,w_650/dpr_2.0/v1741199056/TB110061713-ALT7/Mens-Timberland-Premium-6Inch-Waterproof-Boot-TBL-Wheat-Nubuck-ALT7.png",
+      "path": "outputs/lounge-timberland-1/references/ALT7.jpg",
+      "bytes": 311438,
+      "sha256": "40791c85251847f13448e0bd8063a2948ddba466959ac02495d1329467732416",
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "dimensions": [
+        1300,
+        1300
+      ],
+      "mode": "RGB",
+      "observed_view": "heel stitching/material/sole detail"
+    }
+  ],
+  "tool_references": [
+    "outputs/lounge-outfit-1/original.jpg",
+    "outputs/lounge-timberland-1/references/angles-contact.png",
+    "outputs/lounge-timberland-1/original-blueprint.png",
+    "outputs/lounge-timberland-1/denim-material-only.png"
+  ],
+  "failed_shoe_image_passed_as_model_base": false,
+  "denim_guide_role": "Small retained black-denim-only crop, excludes rejected shoes, material guide only.",
+  "allowed_pixels_proposed": 23163,
+  "protected_pixels_proposed": 698853,
+  "table_protected": true,
+  "generation_calls": 1,
+  "preflight_dry_run": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 698853,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "6ff3caba5e0974221b22d065948de66ad282b7bb0f3e1b96c1aada9864d5ab58",
+    "edited_sha256": "6ff3caba5e0974221b22d065948de66ad282b7bb0f3e1b96c1aada9864d5ab58",
+    "boundary_sha256": "6e7bfb95069d468e703257d3b1473b6141c5755d2214fcf76df868e011164763",
+    "inputs_unchanged": true,
+    "candidate_sha256": "6ff3caba5e0974221b22d065948de66ad282b7bb0f3e1b96c1aada9864d5ab58",
+    "blend_sha256": "8e078bea352ebab9ca15b2439bec021978d3ce368d9130520c8aef359a1b9034",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "myaiself": [
+    "Objection: catalog orientation is not pose geometry; preserving the existing face/clothes requires local boundaries rather than a global re-render.",
+    "Correction: seven official angle views supply product form; original caf\u00e9 fixes each foot axis; synthesize only boots/hem candidate and retain current face/outfit pixels locally.",
+    "READY for the user-requested fresh-source attempt. Product chosen as classic wheat by latest instruction; actual owned-pair wear remains unknown."
+  ],
+  "reference_sha256": {
+    "outputs/lounge-outfit-1/original.jpg": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143",
+    "outputs/lounge-timberland-1/references/angles-contact.png": "87007e86c534228d76445befa553287bfb4936c2ebc995451e4f7b8b96ec5afb",
+    "outputs/lounge-timberland-1/original-blueprint.png": "66b2777db1a19791a5531ea19a0b9b967cf50202ccec4c52d83cfc3c933441f2",
+    "outputs/lounge-timberland-1/denim-material-only.png": "332c16378bde70913ab04a1609fc8ca2eab6414444b229d3d3be37a72f9c2d29"
+  },
+  "actual_generation_record": "reviews/cafe-timberland-generation.json",
+  "final_review": "reviews/cafe-timberland-review.md"
+}

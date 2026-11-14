@@ -1,6 +1,8 @@
 # Café Timberland replacement — pre-edit blueprint
 
-Status: BLOCKED ON MISSING BOOT REFERENCE, not permission. The user requests a fresh-source replacement of the unnatural trainers with their Timberland boots, retaining the current face and clothing. No boot photo/file/link accompanied the latest message. Do not guess the model, color, material, collar, outsole or wear, and do not silently substitute the tan boots from the historical white-tiled café scene.
+Execution update: user subsequently requested searching the orange Timberland boot angles and starting generation. Official [classic wheat TB110061713 gallery](https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713) supplied seven inspected views. One original-source boot/hem candidate was generated and locally assembled. Final: `outputs/lounge-timberland-1/cafe-timberland-final.png`; face/hoodie/other jeans pixels retained, 705,164 pixels unchanged outside the boot/hem boundary. Actual source-based blueprint: `outputs/lounge-timberland-1/original-blueprint.png`. Evidence: ../reviews/cafe-timberland-references.json, ../reviews/cafe-timberland-generation.json, ../reviews/cafe-timberland-preservation.json, ../reviews/cafe-timberland-review.md. The initial missing-input planning text below is historical; it is no longer a blocker. No further generation is pending.
+
+Initial status (superseded by the latest search instruction): BLOCKED ON MISSING BOOT REFERENCE, not permission. The user requests a fresh-source replacement of the unnatural trainers with their Timberland boots, retaining the current face and clothing. No boot photo/file/link accompanied the latest message. Do not guess the model, color, material, collar, outsole or wear, and do not silently substitute the tan boots from the historical white-tiled café scene.
 
 ## Geometry and appearance requirements
 

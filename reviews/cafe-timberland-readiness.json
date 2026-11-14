@@ -1,5 +1,5 @@
 {
-  "status": "BLOCKED_MISSING_TIMBERLAND_REFERENCE",
+  "status": "HISTORICAL_MISSING_REFERENCE_RESOLVED_BY_USER_SEARCH_REQUEST",
   "user_feedback": "Current shoes look pasted-on/PNG-like and their directions do not convincingly fit the feet. Replace with the user's Timberland boots, shafts under pants; retain face/clothes and generate fresh from original geometry. Only legs/boot integration may change.",
   "observed": "Original and previous final visually inspected. Raised crossed foot is upper image-left; lower foot is beside the table at lower image-left. Their projections differ. No new boot attachment or link is present.",
   "unknown": "Exact boot model/color/material/construction/wear; no actual Timberland reference supplied in this turn.",
@@ -32,5 +32,11 @@
     "Objection: a single rotated boot view cannot serve both feet; broad regeneration risks retained face and cloth texture; exact boot reference is missing.",
     "Correction: distinct original-pose boot projections, shafts occluded by black hems, bounded assembly with retained face/clothes pixels.",
     "BLOCKED on missing reference, not permission; no first-pass success guarantee."
-  ]
+  ],
+  "superseded_by": {
+    "references": "reviews/cafe-timberland-references.json",
+    "generation": "reviews/cafe-timberland-generation.json",
+    "preservation": "reviews/cafe-timberland-preservation.json",
+    "review": "reviews/cafe-timberland-review.md"
+  }
 }

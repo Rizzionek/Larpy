@@ -1,8 +1,12 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: **replace the first café image's rejected trainers with the user's Timberland boots**. The two feet need different perspective/ankle alignment, with boot shafts hidden under the black denim hems. Retain the current face/hoodie/jeans and original room/pose. The actual Timberland reference was not attached, so no replacement has been generated yet. This is a missing-input blocker, not a permission gate.
+Current result: **the first café Timberland replacement is ready for user review**. The user requested the classic orange/wheat boot; seven views from [Timberland's official Wheat Premium 6-Inch gallery](https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713) guided one fresh original-source boot/hem generation. The raised boot follows the crossed ankle; the lower boot points down-left with rug contact; both shafts sit under the black denim hems. The existing face, brown hoodie and remaining jeans were retained, rather than regenerated.
 
-[Timberland pre-edit plan](prompts/CAFE_TIMBERLAND_BLUEPRINT.md) · [Readiness and input hashes](reviews/cafe-timberland-readiness.json). The inspected planning overlay remains local/ignored at `outputs/lounge-timberland-plan/blueprint.png`.
+Final (local/ignored): `outputs/lounge-timberland-1/cafe-timberland-final.png`, 736 × 981 RGB. 705,164 pixels unchanged outside the boot/hem boundary; original protected scene/table/hand checks pass. No automatic generation retries. User acceptance remains pending; exact personally owned boot wear/product microdetail is not claimed.
+
+[Boot blueprint](prompts/CAFE_TIMBERLAND_BLUEPRINT.md) · [Actual prompt](prompts/cafe-timberland-used.txt) · [Official angle references](reviews/cafe-timberland-references.json) · [Generation/assembly](reviews/cafe-timberland-generation.json) · [Preservation](reviews/cafe-timberland-preservation.json) · [Review](reviews/cafe-timberland-review.md)
+
+The missing-reference blocker was resolved by the user's instruction to research the boots and generate. New media remain local, outside the four-image publication allowlist. Staircase remains untouched for later discussion.
 
 Previous result: the first new café outfit/face image was delivered for review; its footwear is now rejected. It uses 2.jpg from elements.zip as the immutable warm wood/leather lounge master, with the provided brown hoodie (up/slightly back, front curls visible, no beanie), black wide-leg jeans and brown trainers. The source cross necklace is removed. The final 736 × 981 PNG is local/ignored at `outputs/lounge-outfit-1/cafe-outfit-final.png`.
 

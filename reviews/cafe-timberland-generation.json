@@ -1,0 +1,48 @@
+{
+  "native_output": "/workspace/generated_images/exec-d938f0dc-8ab7-4e74-9fd1-a6b9ce3dd86b.png",
+  "generation_calls": 1,
+  "native_candidate_sha256": "845812a55145676a425796b9342611555d359fd2d7182167c4e0dd15d5560f70",
+  "candidate_size": [
+    1086,
+    1448
+  ],
+  "candidate_preparation": "Uniform Lanczos candidate-only resize to source canvas; original unchanged.",
+  "prompt": "prompts/cafe-timberland-used.txt",
+  "fresh_source": "Original 2.jpg only as photo-generation base; official boot angle board, original-based blueprint and denim-only material patch as guides. No rejected shoes passed to model.",
+  "local_base": "Original photo plus retained selected face/clothing pixels, reconstruction exact to previous final. No intermediate generated output used as new model base.",
+  "initial_preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 698853,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 23159,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "6ff3caba5e0974221b22d065948de66ad282b7bb0f3e1b96c1aada9864d5ab58",
+    "edited_sha256": "7896fc3795a1478efa1750edda9f11a5b0d69dfc65b6bf7e5e3384674e51054a",
+    "boundary_sha256": "6e7bfb95069d468e703257d3b1473b6141c5755d2214fcf76df868e011164763",
+    "inputs_unchanged": true,
+    "candidate_sha256": "2759749824ee93323ead71d48a6d71190f7cf863ec57fc9d39179d11c8f73b3c",
+    "blend_sha256": "8e078bea352ebab9ca15b2439bec021978d3ce368d9130520c8aef359a1b9034",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "visual_status": "READY_FOR_USER_REVIEW",
+  "final_path": "outputs/lounge-timberland-1/cafe-timberland-final.png",
+  "final_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "final_preservation": "reviews/cafe-timberland-preservation.json",
+  "boundary_refinement": "Tightened local boot/hem contours after provisional integration; each assembly rebuilt from immutable original-plus-retained layers and same unchanged one-pass candidate. No second generation or cumulative generated edit.",
+  "retained_image_used_as_model_base": false
+}

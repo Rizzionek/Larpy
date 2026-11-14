@@ -1,0 +1,43 @@
+{
+  "preservation_pass": true,
+  "dimensions": [
+    736,
+    981
+  ],
+  "protected_pixels": 705164,
+  "outside_changed_pixels": 0,
+  "inside_changed_pixels": 16844,
+  "visual_acceptance": "READY_FOR_USER_REVIEW_NOT_USER_APPROVAL",
+  "mode": "RGB",
+  "master_sha256": "6ff3caba5e0974221b22d065948de66ad282b7bb0f3e1b96c1aada9864d5ab58",
+  "edited_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "boundary_sha256": "ea280d6760241451b6e094467558fd853610a5b1d95801f55e6fc1b3013e9c22",
+  "inputs_unchanged": true,
+  "candidate_sha256": "2759749824ee93323ead71d48a6d71190f7cf863ec57fc9d39179d11c8f73b3c",
+  "blend_sha256": "57b9cd5cb2a5f44280a716da950d0012315888db653a64d467e911a7a545ceee",
+  "candidate_origin": [
+    0,
+    0
+  ],
+  "candidate_size": [
+    736,
+    981
+  ],
+  "coordinate_convention": "decoded pixels; no EXIF transpose",
+  "color_matching": "NOT_EVALUATED; no implicit conversion",
+  "method": "integer masked channel blend; lossless PNG save and reopen",
+  "comparison_master_role": "Original scene reconstructed with retained current face/clothing pixels; pixel-identical to previous final.",
+  "retained_previous_sha256": "0883319584efafc20987078e59a209e2d49f2caef673111df921921c5cfbd7bc",
+  "retained_pixels_unchanged": 705164,
+  "boot_hem_allowed_pixels": 16852,
+  "face_hoodie_entire_frame_above_y490_exact": true,
+  "original_source_sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143",
+  "original_scene_protected_pixels": 569367,
+  "original_scene_outside_changed_pixels": 0,
+  "original_table_pixels_unchanged": 53325,
+  "original_hand_core_rectangles_exact": true,
+  "staircase_unchanged": true,
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "failed_generated_image_used_as_new_generation_base": false
+}

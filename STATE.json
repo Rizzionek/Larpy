@@ -1,5 +1,5 @@
 {
-  "current_task": "CAFE_TIMBERLAND_REPLACEMENT_BLOCKED_MISSING_BOOT_REFERENCE; pre-edit blueprint complete. Retain current face/clothes; fresh boot generation from original geometry, shafts under denim hems. Staircase unchanged.",
+  "current_task": "CAFE_TIMBERLAND_COMPLETE_READY_FOR_USER_REVIEW; one fresh original-source generation, wheat boots adapted to each foot, existing face/hoodie/other jeans retained. Staircase unchanged.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/lounge-outfit-1/original.jpg",
@@ -412,15 +412,17 @@
       "research_status": "BLOCKED_EMPTY_SEARCH_BROWSER_RUNTIME_FAILURE_PUBLIC_HTTP_403"
     },
     "timberland_replacement": {
-      "status": "BLOCKED_MISSING_ACTUAL_REFERENCE",
-      "boot_reference": null,
-      "generation_calls": 0,
-      "blueprint": "prompts/CAFE_TIMBERLAND_BLUEPRINT.md",
-      "overlay": {
-        "path": "outputs/lounge-timberland-plan/blueprint.png",
-        "sha256": "7e6172afc0db633280d506431f8870814651a7f6d8e1bf54c6253043b7d48dcd"
+      "status": "COMPLETE_READY_FOR_USER_REVIEW",
+      "boot_reference": {
+        "official_product": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713",
+        "style": "TB110061713",
+        "color": "Wheat",
+        "interpretation": "Classic orange/wheat Timberland requested by user; not verified actual owned-pair wear.",
+        "views": 7,
+        "records": "reviews/cafe-timberland-references.json"
       },
-      "readiness_record": "reviews/cafe-timberland-readiness.json",
+      "generation_calls": 1,
+      "blueprint": "outputs/lounge-timberland-1/original-blueprint.png",
       "geometry_master": {
         "path": "outputs/lounge-outfit-1/original.jpg",
         "sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143"
@@ -433,7 +435,30 @@
       "scope": "Boot silhouettes and immediately adjacent black denim hems only; keep leg pose/face/hoodie/other jeans/room/table/hands.",
       "projection_A": "Raised crossed foot upper image-left; toe left/slightly up; ankle at right; adapted side/top view.",
       "projection_B": "Lower foot beside table; toe diagonally lower-left; overhead lace/toe view, sole contacting rug.",
-      "shaft_occlusion": "Both boot shafts/collars under black wide-leg trouser hems, realistic folds/thickness/shadows."
+      "shaft_occlusion": "Both boot shafts/collars under black wide-leg trouser hems, realistic folds/thickness/shadows.",
+      "generation_record": "reviews/cafe-timberland-generation.json",
+      "preservation_record": "reviews/cafe-timberland-preservation.json",
+      "review": "reviews/cafe-timberland-review.md",
+      "final": {
+        "path": "outputs/lounge-timberland-1/cafe-timberland-final.png",
+        "dimensions": [
+          736,
+          981
+        ],
+        "mode": "RGB",
+        "sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+        "bytes": 1199084
+      },
+      "retained_pixels_unchanged": 705164,
+      "boot_hem_allowed_pixels": 16852,
+      "original_scene_protected_pixels": 569367,
+      "original_table_pixels_unchanged": 53325,
+      "original_hand_core_rectangles_exact": true,
+      "initial_missing_reference_readiness_record": "reviews/cafe-timberland-readiness.json",
+      "initial_planning_overlay": {
+        "path": "outputs/lounge-timberland-plan/blueprint.png",
+        "sha256": "7e6172afc0db633280d506431f8870814651a7f6d8e1bf54c6253043b7d48dcd"
+      }
     }
   },
   "approved_changes": {
@@ -442,9 +467,9 @@
     "allowed_identity_edit": "None in current boot replacement; retain current face pixels as requested.",
     "protected": "571,239 original exterior pixels; exact foreground table mask (53,325 pixels) and tested source hand regions unchanged. Clothing/face and necessary silhouette integration inside allowed boundary.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Retain first-café face/clothes; footwear rejected; actual Timberland reference missing.",
-    "cafe_task": "First café Timberland boot/hem replacement pending exact reference; retain current brown hoodie/black jeans/face, original scene/pose. White-tile café is historical.",
-    "active_scope": "Fresh bounded Timberland boot/hem replacement authorized, pending actual boot reference. Retain current face/hoodie/black jeans and original pose/scene. No staircase edit.",
+    "active_portrait_request": "Current face/clothing retained by request; footwear replaced with official-reference wheat boots for user review.",
+    "cafe_task": "Current first café has brown hoodie, black jeans, wheat Timberland boots; old white-tiled café remains historical.",
+    "active_scope": "Timberland replacement completed, one fresh generation; retain current face/hoodie/other jeans. Await footwear review; no staircase edit.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -454,10 +479,10 @@
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "Previous exterior checks remain valid history; no new replacement or current replacement checks yet.",
-    "image_package": "TIMBERLAND_BLUEPRINT_READY_INPUT_MISSING",
-    "visual_result": "Previous trainers rejected by user; no replacement generated. Retain face/clothes by request.",
-    "continuation": "UPDATED_FOR_BOOT_FEEDBACK_AND_MISSING_REFERENCE"
+    "preservation": "PASS 705,164 current pixels unchanged outside boot/hem boundary; 569,367 original scene pixels protected; source table and checked hands exact.",
+    "image_package": "TIMBERLAND_COMPLETE_ONE_FRESH_SOURCE_GENERATION",
+    "visual_result": "Two boot projections and under-hem integration inspected; ready for user review, no acceptance/perfection guarantee.",
+    "continuation": "UPDATED_FOR_COMPLETED_TIMBERLAND_SEARCH_GENERATION_AND_PRESERVATION"
   },
   "permissions": {
     "local_project_setup": true,
@@ -467,8 +492,8 @@
       "C:/Users/redio/Downloads"
     ],
     "selected_skills_with_documented_adaptations": true,
-    "image_generation": true,
-    "reference_transmission": true,
+    "image_generation": false,
+    "reference_transmission": false,
     "personal_image_binaries_in_git": true,
     "additional_agents": false,
     "installations": false,
@@ -476,8 +501,8 @@
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "One fresh-source bounded first-café Timberland boot/hem replacement; actual reference missing.",
-      "generation_authorized_now": true,
+      "current_request": "Completed first-café wheat Timberland replacement with one fresh-source generation.",
+      "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
       "new_generation_base_is_original_only": true,
@@ -493,8 +518,8 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": "Missing exact boot reference, not permission.",
-      "timberland_replacement_generation_calls": 0,
+      "execution_blocker": null,
+      "timberland_replacement_generation_calls": 1,
       "retained_face_clothing_reused_as_local_pixels": true
     },
     "explicit_attachment_exception": {
@@ -513,10 +538,10 @@
       "images/sheet-fixed.png"
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload.",
-    "external_research_scope": "Pinterest-only public examples for second image. No other domains or uploads of personal images.",
+    "external_research_scope": "Pinterest-only second-staircase public examples; latest user also authorized public Timberland boot angles, completed using official timberland.com/assets.timberland.com only. No personal-photo uploads to research sites.",
     "browser_or_plugin_scope": "Pinterest-only reference lookup; no account/login changes or installations. Available browser failed before site access."
   },
-  "next_action": "Request the missing Timberland boot image (actual pair, clear side/three-quarter; optional front/top). Then finalize original-based boot/hem boundary and perform already requested bounded fresh-source generation without broad face/clothing regeneration or automatic retries. Staircase untouched.",
+  "next_action": "Present outputs/lounge-timberland-1/cafe-timberland-final.png with boot-angle explanation and preservation evidence; await user footwear feedback/second-image ideas. No more generation or staircase editing now.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -575,6 +600,12 @@
       "request_summary": "Footwear looks pasted-on/PNG-like and directions unrealistic. Replace with these Timberland boots; adapt each boot to its foot, hide shaft under pants. Ask MYAISELF to interpret. Fresh attempt from zero, retain face/clothes, legs only editable.",
       "reference_status": "No new boot image/file/link accompanied message. Exact pair unknown.",
       "response_status": "Original/current inspected, placement blueprint prepared, no photo edit/generation, missing-reference request pending."
+    },
+    {
+      "request": "search for the timblerland boot (the orange one) anlges to get the full view and start generating",
+      "resolution": "Selected official classic Wheat TB110061713, inspected seven views, generated one original-source boot/hem candidate, retained existing face/clothes locally, delivered for review. Earlier missing-reference blocker resolved by this instruction.",
+      "generation_calls": 1,
+      "final_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce"
     }
   ],
   "durable_scene_edit_rule": {
