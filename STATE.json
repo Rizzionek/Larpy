@@ -1,5 +1,5 @@
 {
-  "current_task": "UPWARD_HOOD_POSE_PREPARED_BLOCKED_ORIGINAL_STAIRCASE_INPUT; user rejected phone/downward pose; two hands at hood, modest upward gaze. Zero replacement generation.",
+  "current_task": "UPWARD_HOOD_POSE_PREPARED_WAIT_CORRECT_ORIGINAL; user confirmed here.zip is wrong and will reattach correct concrete-stair photo. No generation.",
   "selected_inputs": {
     "photographic_master": {
       "type": "USER_INLINE_ATTACHMENT",
@@ -634,6 +634,15 @@
         "Correction: allow coordinated upper-body/head/hood changes, keep gaze modest and adapt identity to tilt, retain scene/lower stance/outfit, restart from reattached original instead of failed phone output.",
         "BLOCKED on original scene input only, not permission. The revised pose is coherent and generation is already requested."
       ]
+    },
+    "wrong_here_zip": {
+      "record": "reviews/concrete-stairs-here-zip.json",
+      "file_id": "file_000000007ce08210a2de04cb99f28d98",
+      "status": "WRONG_SOURCE_USER_CONFIRMED_DO_NOT_USE",
+      "entries": 1,
+      "documents": false,
+      "photo_sha256": "3a5595aa9f11eb1028c710be12b9d119afa512a22d7242eda0493a66b2f06142",
+      "generation_calls": 0
     }
   },
   "approved_changes": {
@@ -722,7 +731,7 @@
     "external_research_scope": "User-requested public location research/Pinterest references parked; official Apple phone reference consulted for current requested device. No personal-image uploads to research sites/private saved-Pin access.",
     "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations."
   },
-  "next_action": "Ask user to reattach ORIGINAL concrete-stair photo preferably file/ZIP because required source is outside imagegen five-recent window and no local source exists. Current gesture reference visible. Then continue already-requested fresh hood-holding/modest upward gaze without asking permission again.",
+  "next_action": "Wait for user's promised correct original concrete-stair photo; here.zip explicitly wrong and excluded. Continue prepared fresh original-source hands-on-hood/modest upward-gaze edit once correct input arrives, without re-approval.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -804,6 +813,10 @@
       "request_summary": "Rejected phone pose/constant downward gaze; new forward-facing hood-holding reference should guide both hands on hood, modest upward gaze, no phone.",
       "input": "Inline different-model hood-holding close-up only; original concrete scene not reattached.",
       "result": "Saved/inspected pose schematic and prepared prompt. No new image call. Required original inaccessible to image tool; request source file/ZIP rather than using rejected output."
+    },
+    {
+      "request": "here.zip upload followed by mb that wrong one let me reaatach the correct one",
+      "result": "Inspected single ornate-stair JPEG, marked wrong source and excluded. Wait for correct original; no generation or photo edit."
     }
   ],
   "durable_scene_edit_rule": {

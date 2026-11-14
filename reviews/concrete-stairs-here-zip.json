@@ -1,0 +1,27 @@
+{
+  "archive": "/workspace/attachments/11b67c89-256d-43f5-b659-6dfacd4d6f28/here.zip",
+  "upload_file_id": "file_000000007ce08210a2de04cb99f28d98",
+  "sha256": "6a07540d692a433d40c8a4bac25ba26970c4078133852d898dcc615004929535",
+  "entries": [
+    {
+      "name": "From Klickpin.com- 1059894093756320087-pin-id-1059894093756320087.jpg",
+      "bytes": 169365,
+      "compressed_bytes": 166721,
+      "directory": false,
+      "path": "/workspace/attachments/11b67c89-256d-43f5-b659-6dfacd4d6f28/here/From Klickpin.com- 1059894093756320087-pin-id-1059894093756320087.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "dimensions": [
+        736,
+        981
+      ],
+      "exif_orientation": 1,
+      "sha256": "3a5595aa9f11eb1028c710be12b9d119afa512a22d7242eda0493a66b2f06142"
+    }
+  ],
+  "status": "WRONG_SOURCE_USER_CONFIRMED_DO_NOT_USE",
+  "instruction_documents": false,
+  "user_clarification": "mb that wrong one let me reaatach the correct one",
+  "role": "Rejected incoming source, not generation base or selected location",
+  "generation_calls": 0
+}
