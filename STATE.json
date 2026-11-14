@@ -1,5 +1,5 @@
 {
-  "current_task": "Verified original JPG received; one original-source eye/profile correction and bounded 736x981 composite completed. 704,699 original exterior pixels unchanged; user likeness/profile review pending.",
+  "current_task": "WAIT_FOR_USER_SELECTED_POST_STORY_IMAGE. Last café test rated 50/50: natural source detail good, facial likeness unresolved. Proactive beneficial tools/methods/input suggestions are a standing preference.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/cafe-original-eyes-profile/original.jpg",
@@ -288,7 +288,14 @@
         "bytes": 642898
       },
       "generation_calls": 1,
-      "status": "COMPLETE_READY_FOR_USER_REVIEW"
+      "status": "USER_RATED_50_50; FACE_NOT_APPROVED; ORIGINAL_EXTERIOR_PRESERVATION_REMAINS_VALID",
+      "user_assessment": {
+        "rating": "50/50",
+        "source_detail": "User finds the detail natural.",
+        "facial_likeness": "Unresolved; user feels the face is wrong but cannot precisely describe it. Do not treat the image as an approved likeness or a sole identity reference.",
+        "next_task": "User will choose a new image for a shareable post/story; confirm understanding and wait.",
+        "quality_goal": "Convincingly natural photographic appearance, recognizable likeness and coherent pose/lighting/texture at actual sharing size. Do not promise an undetectable or perfect result."
+      }
     },
     "historical_generated_cosmetic_output": {
       "path": "outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png",
@@ -307,9 +314,9 @@
     "allowed_identity_edit": "Completed source-directed eye/profile correction with shorter hair and tattoo/earring removal inside the reviewed boundary.",
     "protected": "704,699 original decoded source pixels outside head/neck and wrist-ink boundary; dimensions/mode and inputs unchanged.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Original-source eye/profile correction completed; user recognition/profile feedback pending.",
+    "active_portrait_request": "Previous café test assessed 50/50; no new corrective request for it.",
     "cafe_task": "Current original-based 736x981 PNG ready for user review; source file is present and verified.",
-    "active_scope": "Completed one corrective call and bounded original-source composite; no automatic retry.",
+    "active_scope": "No current image work. Wait for user-selected new post/story image and concrete request.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -321,8 +328,8 @@
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
     "preservation": "PASS against actual original JPG: 736x981 RGB, 704,699 protected pixels, zero exterior changes, source/references unchanged.",
     "image_package": "ONE_ALREADY_AUTHORIZED_ORIGINAL_SOURCE_CALL_PLUS_BOUNDED_COMPOSITE_COMPLETE",
-    "visual_result": "Near-eye dark iris/pupil region and source-directed profile reviewed; shorter hair and ink/earring removal retained. No obvious critical integration defect; likeness/profile assessment pending.",
-    "continuation": "UPDATED_FOR_VERIFIED_ORIGINAL_AND_COMPLETED_TEXTURE_PRESERVING_CORRECTION"
+    "visual_result": "USER_50_50: natural detail accepted in feedback, facial likeness unresolved/not approved. Do not treat preservation PASS as likeness acceptance.",
+    "continuation": "UPDATED_FOR_50_50_FEEDBACK_PROACTIVE_HELP_AND_WAIT_FOR_SHAREABLE_IMAGE"
   },
   "permissions": {
     "local_project_setup": true,
@@ -341,7 +348,7 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Original-source eye/profile corrective operation completed after source ZIP arrived.",
+      "current_request": "Acknowledge standing preferences and wait for user-selected new post/story image; no current edit/generation requested.",
       "generation_authorized_now": false,
       "authorization_consumed": true,
       "current_request_generation_calls": 1,
@@ -374,7 +381,7 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Present outputs/cafe-original-eyes-profile/cafe-original-restored.png and original-source preservation result; wait for user likeness/profile review. Do not ask for original upload again or automatically regenerate.",
+  "next_action": "Confirm understanding and WAIT. User will choose the next image and announce the task. Proactively suggest beneficial source files, methods or tools during that work; do not start image work now.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -405,6 +412,10 @@
       "uploaded_file": "New Compressed (zipped) Folder.zip",
       "file_id": "file_000000000bac81f4818dcd0531f9d7c4",
       "result": "Exactly original Pose (33).jpg, 736x981 RGB, historical SHA-256 match; no instruction documents. Resolved missing input and continued prior authorized correction."
+    },
+    {
+      "request": "Why haven’t you suggested that when an image inside a compressed file is zipped, we obtain the full texture and quality? That could benefit us, as it aligns with the core concept behind everything we create.\n\nMy knowledge is limited; I can’t think the way you do or generate ideas that might help us. This thought just came out of nowhere. If you hadn’t mentioned it, we would never have known. Please remember that whenever we face trouble or need a tool, you should bring it up. I won’t have to explicitly ask you to share ideas every time, just present them when they are truly beneficial.\n\ncount the previuos test as 50/50 the detail are natural but i had problem with the face you wouldnt understand cuz i cant describe it quite right but i am going to create a post/story i just need you and MYAISELF to understand that next task is important cuz its sharable and if people saw it they must never suspect it was generated so keep in mind once you confirm the understanding i will navigate for a image to edit and  will lets you know",
+      "scope": "Record 50/50 feedback and proactive-help preference; confirm sharing-quality priorities, then wait for user to choose the next image."
     }
   ],
   "durable_scene_edit_rule": {
@@ -412,5 +423,19 @@
     "identity_authority": "Supplied appearance references, adapted to the scene projection; generated sources do not prove unseen anatomy.",
     "prohibited_method": "Do not copy a sheet pose or rotate/paste a flat portrait onto the scene.",
     "current_scope": "Completed original-source eye/profile correction with shorter hair and tattoo/earring removal; preserve untouched original scene textures outside local boundary. Wait for user feedback."
+  },
+  "standing_collaboration_preferences": {
+    "proactive_help": "Proactively raise genuinely useful inputs, methods and tools as soon as they could materially improve quality, preserve source integrity or resolve a blocker. Explain benefit and limits; do not wait for the user to request ideas.",
+    "source_quality": "Prefer accessible original/highest-quality source files early. ZIP transports the existing file losslessly; it does not recover lost detail or undo prior JPEG compression. In this case ZIP supplied original file bytes for the compositor, and retained source pixels provided the texture benefit.",
+    "communication": "The user need not know technical or anatomical vocabulary. Treat a likeness mismatch as valid feedback; help isolate it with concrete, evidence-based visual observations or focused comparisons rather than guessing the user's mind.",
+    "sharing_review": "Inspect recognizable face, view/pose fit, eye/gaze/anatomy, lighting/color, skin/fabric texture and edit edges at native scale and intended post/story display size. Flag observed editing cues and unresolved likeness candidly. Do not guarantee nobody can detect editing.",
+    "scope": "Suggestions do not authorize unrelated accounts, installations, agents, transmissions or generation. Follow the current task authorization and explicit instruction to wait for the next chosen image."
+  },
+  "last_test_user_assessment": {
+    "rating": "50/50",
+    "source_detail": "User finds the detail natural.",
+    "facial_likeness": "Unresolved; user feels the face is wrong but cannot precisely describe it. Do not treat the image as an approved likeness or a sole identity reference.",
+    "next_task": "User will choose a new image for a shareable post/story; confirm understanding and wait.",
+    "quality_goal": "Convincingly natural photographic appearance, recognizable likeness and coherent pose/lighting/texture at actual sharing size. Do not promise an undetectable or perfect result."
   }
 }

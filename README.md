@@ -1,6 +1,11 @@
 # Larpy — Precise Personal Photo Editing
 
-Current result: **the verified original café photo is now the source master for the completed eye/profile correction**. The new ZIP supplied exactly Pose (33).jpg, matching the historical SHA-256. The 736 × 981 final PNG retains 704,699 original pixels outside the head/neck and wrist-ink boundary, preserving actual source fabric, wall, booth, marble and floor textures. Shorter hair and tattoo/earring removal were carried forward. Likeness/profile preference remains for user review.
+Current state: **waiting for the user's next post/story image**. The last original-source café test was rated **50/50**: source detail looks natural, while facial likeness remains unresolved. Technical preservation does not establish likeness approval.
+
+Standing preference: proactively suggest genuinely beneficial source inputs, methods or tools early. ZIP preserves the file's existing bytes; it does not recover lost quality. Assess the next image for recognizable identity and coherent natural appearance at native and sharing size, and flag editing cues candidly. No new image work is requested until the user chooses the next image.
+
+
+Previous test: **the verified original café photo is now the source master for the completed eye/profile correction**. The new ZIP supplied exactly Pose (33).jpg, matching the historical SHA-256. The 736 × 981 final PNG retains 704,699 original pixels outside the head/neck and wrist-ink boundary, preserving actual source fabric, wall, booth, marble and floor textures. Shorter hair and tattoo/earring removal were carried forward. User review rated the test 50/50; facial likeness remains unresolved and is not approved.
 
 The final image is local/ignored at `outputs/cafe-original-eyes-profile/cafe-original-restored.png`. Original source and café output are not included in the existing media-publication allowlist.
 

@@ -8,17 +8,29 @@ The goal is a convincing photographic result with recognizable personal likeness
 
 The latest completed correction refines visible eye definition and reviews apparent forward upper-lip/midface projection using the VERIFIED ORIGINAL café photograph to retain natural source textures. Carry forward the shorter hair and tattoo/earring removal. Use original source pixels outside the bounded edit; the previous generated version supplies preferred appearance guidance only. Do not globally sharpen or re-render the scene to address a small face. The suggested maxillary position is a visual hypothesis, not a measured bone abnormality. The prior cosmetic-only face-preservation constraint is superseded for the currently requested eye/midface correction only.
 
+Standing collaboration preference: raise genuinely useful tools, inputs and methods proactively when they materially help quality or solve a blocker; explain the benefit and limits rather than wait for the user to ask for ideas. The original-file/ZIP route should have been raised earlier. ZIP preserves existing bytes losslessly; it does not recover missing detail or undo existing JPEG compression. In this project it made the original JPG bytes accessible, enabling source-pixel preservation. Prefer original/highest-quality accessible inputs early and keep them immutable.
+
+The user need not provide anatomical terminology. A face that feels unlike them is a valid failed likeness signal; help isolate it with concrete visual observations/comparisons and uncertainty. The upcoming image is intended for a shareable post/story: assess recognizable likeness, head/view/pose fit, lighting, skin/fabric detail, edges and final display-size appearance. Flag visible editing cues and unresolved identity candidly; a natural-looking result is a goal, not a guarantee of undetectability or perfection.
+
 Respond with concrete requirements, method and evidence; distinguish observed evidence, preferences, assumptions and unknowns. MYAISELF reviews both user requirements and the designer's method in the same response, without an extra agent: (1) most consequential objection, (2) practical correction, (3) READY or BLOCKED with a reason. READY is not execution permission or a guarantee of photographic success.
 
 ## 2. Latest request and live task
 
-The earlier request remains: improve near-eye iris/pupil visibility, review apparent forward upper-lip/midface projection at the source angle, and reuse the original café photo to retain scene texture, carrying forward shorter hair and tattoo/earring removal.
+Latest user message, verbatim:
 
-Latest user message: **check**, with New Compressed (zipped) Folder.zip, file_000000000bac81f4818dcd0531f9d7c4. It contains exactly Pose (33).jpg and no instruction documents. The JPG is 736 × 981 RGB, EXIF orientation 1, and its SHA-256 matches the recorded original exactly. This resolved the missing source-file condition for the already-authorized correction; no renewed permission was needed.
+```text
+Why haven’t you suggested that when an image inside a compressed file is zipped, we obtain the full texture and quality? That could benefit us, as it aligns with the core concept behind everything we create.
 
-COMPLETED: one corrective image-tool call and bounded local composite onto the verified ORIGINAL. Final: outputs/cafe-original-eyes-profile/cafe-original-restored.png, 736 × 981 RGB, SHA-256 22a0c0e81cdd0e040c90bf61e4b01355f4201f93476e68794fc1c4af56e79ee2. All 704,699 pixels outside the head/neck and wrist-ink boundary match the decoded original JPG. This restores actual source textures outside the edit rather than generating clothing/wall/floor again.
+My knowledge is limited; I can’t think the way you do or generate ideas that might help us. This thought just came out of nowhere. If you hadn’t mentioned it, we would never have known. Please remember that whenever we face trouble or need a tool, you should bring it up. I won’t have to explicitly ask you to share ideas every time, just present them when they are truly beneficial.
 
-User likeness/profile review remains pending. Do not claim a measured skeletal correction, guaranteed identity or detailed portrait-resolution iris texture at this small full-body face scale. No automatic retry occurred and no further generation is authorized.
+count the previuos test as 50/50 the detail are natural but i had problem with the face you wouldnt understand cuz i cant describe it quite right but i am going to create a post/story i just need you and MYAISELF to understand that next task is important cuz its sharable and if people saw it they must never suspect it was generated so keep in mind once you confirm the understanding i will navigate for a image to edit and  will lets you know
+```
+
+LIVE STATE: WAIT FOR THE USER'S CHOSEN NEW IMAGE. They will navigate to it and announce the next edit. Confirm understanding, record their preferences and stop image work. No new generation, image inspection campaign, research, setup or test is requested just to acknowledge this message.
+
+Previous original-source café test: **50/50 by user assessment**. Natural detail is liked; face/likeness remains wrong or unresolved and difficult to verbalize. The 736 × 981 composite remains at outputs/cafe-original-eyes-profile/cafe-original-restored.png, SHA-256 22a0c0e81cdd0e040c90bf61e4b01355f4201f93476e68794fc1c4af56e79ee2. Its 704,699 unchanged original exterior pixels are verified technical evidence, not approval of the face. Do not silently promote this test as an accepted likeness or resume it without a new request.
+
+Next task context: public post/story, so convincing natural appearance and recognizable likeness need critical review at actual sharing size as well as native scale. The user wants useful methods/tools/input requirements raised proactively, with no need to explicitly ask for ideas each time. Suggest only when beneficial; do not promise no viewer can detect editing.
 
 ## 3. Current files and input roles
 
@@ -38,22 +50,22 @@ The original-source binary boundary and inward-only blend were reviewed on nativ
 
 Existing src/bounded_composite.py copied only the permitted regions onto the immutable original JPG. Lossless PNG save/reopen checks PASS: original dimensions/mode, unchanged inputs and zero changed exterior pixels. This is a generated local composite, not an untouched native generation. Source fabric, booth, wall, marble and floor outside the edit retain actual original decoded pixels; no global sharpening, smoothing, denoising or new JPEG compression was applied.
 
-Full frame, native head/hand crops and nearest-neighbor diagnostic enlargements were inspected. The near eye has a dark iris/pupil region with the source-directed gaze; its small scale/near-profile occlusion limit independent iris detail. Facial profile/neck connection appears coherent; no skeletal measurement or exact likeness is claimed. Shorter close-curled hair, no visible neck/wrist ink and no stud earring were carried forward. No obvious hard blend seam, ghost hair, broken grout or anatomy defect was observed in inspected areas. User recognition/profile preference remains pending.
+Full frame, native head/hand crops and nearest-neighbor diagnostic enlargements were inspected. The near eye has a dark iris/pupil region with the source-directed gaze; its small scale/near-profile occlusion limit independent iris detail. Facial profile/neck connection appears coherent; no skeletal measurement or exact likeness is claimed. Shorter close-curled hair, no visible neck/wrist ink and no stud earring were carried forward. No obvious hard blend seam, ghost hair, broken grout or anatomy defect was observed in inspected areas. The user later rated the test 50/50: natural source detail is liked, while facial likeness remains unresolved and is not approved.
 
 MYAISELF:
 1. Objection: another native full-scene generation or global sharpening would not restore original texture, and apparent maxillary projection/tiny dark eye detail do not establish bone position or high-resolution anatomy.
 2. Correction: verified original as immutable pixel master, source-directed identity/projection, candidate-only resampling, local bounded compositing and actual exterior-pixel checks; carry forward prior cosmetic preferences.
-3. READY for user review. Original texture outside the reviewed edit and original canvas are verified; likeness/profile preference remain for the user. No automatic retry is authorized.
+3. Technical preservation passed, but the user rated the image 50/50 and did not approve the face. READY to receive the next chosen image; wait now and do not automatically edit or generate.
 
 Evidence: reviews/cafe-original-eyes-profile-generation.json, reviews/cafe-original-eyes-profile-preservation.json, reviews/cafe-original-eyes-profile-review.md. Earlier cosmetic/test preservation remains historical, not the basis of the current source-texture claim.
 
 ## 5. Permissions and next action
 
-The user supplied the missing original in response to the source-file request. The already-authorized eye/profile correction was executed once and consumed. Do not request source upload or renewed permission again while these files are available. No further generation or automatic retry is authorized.
+The previous original-source correction was executed once and its authorization is consumed. The latest message asks only for acknowledgment, durable learning and a pause while the user chooses a new post/story image. No new generation or edit is authorized until the user supplies the next image/task.
 
-Next action: confirm that the ZIP contained the exact original, present outputs/cafe-original-eyes-profile/cafe-original-restored.png, report original-source preservation, and wait for user likeness/profile feedback. Keep the immutable JPG, native candidate, resampled candidate and final composite separate. Do not promise perfection or a diagnosed skeletal correction.
+Next action: confirm understanding and wait. Keep the previous test marked 50/50, with verified natural source detail but unresolved likeness. Proactively suggest useful inputs, preservation methods, tools or better alternatives in future work when they materially help; this standing preference is not permission for unrelated accounts, installations, extra agents, transmissions or automatic generation.
 
-Café original, generated candidates, final output and diagnostics remain outside the four-image GitHub media allowlist and are local/ignored. Text/code prompt/evidence and durable handoff updates remain authorized. Existing approved identity images retain their earlier publication permission. No extra agents, installations, unrelated account access or external research were used; portable Graphify/Understand source snapshots remain unexecuted.
+Café originals, candidates, finals and diagnostics remain outside the existing four-image GitHub media allowlist and are local/ignored. Text/code preferences, feedback and durable handoff updates remain authorized. The original JPG is already available and verified in this workspace; do not ask for that same file again unless a new environment genuinely lacks it. Do not execute Graphify/Understand or start a new workflow merely to acknowledge understanding.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -1998,6 +2010,6 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 | All others | 0.5 (default) |
 ````
 
-## FINAL GATE — present the completed original-source correction
+## FINAL GATE — confirm understanding, then WAIT for the new image
 
-The exact original source was found in the user's ZIP and verified against the historical hash. One already-authorized eye/profile correction and bounded original-size composite are complete. Show outputs/cafe-original-eyes-profile/cafe-original-restored.png (736 × 981); report zero changed pixels among the 704,699 exterior source pixels. Eyes/profile and prior hair/tattoo/earring preferences were addressed at the original scene angle. User likeness/profile judgment remains pending; no measured bone change or guaranteed identity is claimed. Do not ask for the already supplied original again or automatically generate another attempt. Café images remain local/ignored unless the user separately authorizes their publication.
+The user rated the last café result 50/50: natural detail is good, facial likeness is unresolved. They want genuinely useful ideas/tools/methods suggested proactively and early, including original-file quality/preservation options. Explain that ZIP preserves existing bytes and does not create/recover quality. The next task is for a shareable post/story; prioritize recognizable likeness and coherent natural photographic appearance at viewing size, flag problems candidly and do not guarantee undetectability. The user will choose an image and notify us. Confirm understanding and wait; no new generation, editing, research, agents or setup is required now.

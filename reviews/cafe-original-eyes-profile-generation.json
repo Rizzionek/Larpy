@@ -100,5 +100,12 @@
     "The user's maxillary-position explanation remains unverified; no bone measurement or exact likeness guarantee."
   ],
   "publication": "Original and all cafe images/diagnostics remain local/ignored; prompt, hashes and text/code evidence only in Git.",
-  "next_action": "Present the original-based composite for user review; no automatic further generation."
+  "next_action": "Last test rated 50/50. Confirm standing proactive-help/sharing-quality instructions and wait for the user-selected new image; no automatic further editing.",
+  "user_assessment": {
+    "rating": "50/50",
+    "source_detail": "User finds the detail natural.",
+    "facial_likeness": "Unresolved; user feels the face is wrong but cannot precisely describe it. Do not treat the image as an approved likeness or a sole identity reference.",
+    "next_task": "User will choose a new image for a shareable post/story; confirm understanding and wait.",
+    "quality_goal": "Convincingly natural photographic appearance, recognizable likeness and coherent pose/lighting/texture at actual sharing size. Do not promise an undetectable or perfect result."
+  }
 }

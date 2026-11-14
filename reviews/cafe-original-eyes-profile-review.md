@@ -16,3 +16,9 @@ Full frame, native head/hand and nearest-neighbor diagnostic enlargements were i
 
 Final image: outputs/cafe-original-eyes-profile/cafe-original-restored.png.
 Source/input/preservation/generation evidence: reviews/cafe-original-eyes-profile-*.json.
+
+## User assessment after presentation
+
+The user rated this test **50/50**: original-source detail looks natural, but the face is not right and the mismatch is hard for them to describe. This supersedes the pending user-review status: preservation passed, while facial likeness is not approved. Do not use the result as an accepted sole identity authority.
+
+The next task will be a new image for a post/story. Proactively identify useful source-file/quality/preservation options and tools early; the user should not have to request ideas or supply anatomical terminology. ZIP preserves existing file bytes, not lost photographic detail. Confirm the shared quality standard and wait for the user to choose the next image; do not continue generating the café test.
