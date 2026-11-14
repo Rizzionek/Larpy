@@ -1,0 +1,36 @@
+{
+  "status": "BLOCKED_MISSING_TIMBERLAND_REFERENCE",
+  "user_feedback": "Current shoes look pasted-on/PNG-like and their directions do not convincingly fit the feet. Replace with the user's Timberland boots, shafts under pants; retain face/clothes and generate fresh from original geometry. Only legs/boot integration may change.",
+  "observed": "Original and previous final visually inspected. Raised crossed foot is upper image-left; lower foot is beside the table at lower image-left. Their projections differ. No new boot attachment or link is present.",
+  "unknown": "Exact boot model/color/material/construction/wear; no actual Timberland reference supplied in this turn.",
+  "proposed": "Bounded fresh boot generation from original geometry; retain existing face/clothing pixels in local assembly. No full regeneration and no failed trainer output used as a generation base.",
+  "blueprint": "prompts/CAFE_TIMBERLAND_BLUEPRINT.md",
+  "inputs_and_overlay": {
+    "original": {
+      "path": "outputs/lounge-outfit-1/original.jpg",
+      "sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143"
+    },
+    "retained_current_appearance": {
+      "path": "outputs/lounge-outfit-1/cafe-outfit-final.png",
+      "sha256": "0883319584efafc20987078e59a209e2d49f2caef673111df921921c5cfbd7bc"
+    },
+    "original_staircase_unchanged": {
+      "path": "outputs/lounge-outfit-1/stairs-reference.jpg",
+      "sha256": "b8b6a8d16c849f87c32cad27155d823f330f5941a4969f5f691245ebb6261fa8"
+    },
+    "planning_overlay": {
+      "path": "outputs/lounge-timberland-plan/blueprint.png",
+      "sha256": "7e6172afc0db633280d506431f8870814651a7f6d8e1bf54c6253043b7d48dcd"
+    }
+  },
+  "generation_calls_this_replacement": 0,
+  "photograph_changed_this_turn": false,
+  "new_image_media_published": false,
+  "second_image_changed": false,
+  "preservation_verdict": "NOT_RUN_NO_REPLACEMENT_YET",
+  "myaiself": [
+    "Objection: a single rotated boot view cannot serve both feet; broad regeneration risks retained face and cloth texture; exact boot reference is missing.",
+    "Correction: distinct original-pose boot projections, shafts occluded by black hems, bounded assembly with retained face/clothes pixels.",
+    "BLOCKED on missing reference, not permission; no first-pass success guarantee."
+  ]
+}

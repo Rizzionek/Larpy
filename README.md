@@ -1,10 +1,14 @@
 # Larpy — Precise Personal Photo Editing
 
-Current result: **the first new café outfit/face image is ready for user review**. It uses 2.jpg from elements.zip as the immutable warm wood/leather lounge master, with the provided brown hoodie (up/slightly back, front curls visible, no beanie), black wide-leg jeans and brown trainers. The source cross necklace is removed. The final 736 × 981 PNG is local/ignored at `outputs/lounge-outfit-1/cafe-outfit-final.png`.
+Current task: **replace the first café image's rejected trainers with the user's Timberland boots**. The two feet need different perspective/ankle alignment, with boot shafts hidden under the black denim hems. Retain the current face/hoodie/jeans and original room/pose. The actual Timberland reference was not attached, so no replacement has been generated yet. This is a missing-input blocker, not a permission gate.
+
+[Timberland pre-edit plan](prompts/CAFE_TIMBERLAND_BLUEPRINT.md) · [Readiness and input hashes](reviews/cafe-timberland-readiness.json). The inspected planning overlay remains local/ignored at `outputs/lounge-timberland-plan/blueprint.png`.
+
+Previous result: the first new café outfit/face image was delivered for review; its footwear is now rejected. It uses 2.jpg from elements.zip as the immutable warm wood/leather lounge master, with the provided brown hoodie (up/slightly back, front curls visible, no beanie), black wide-leg jeans and brown trainers. The source cross necklace is removed. The final 736 × 981 PNG is local/ignored at `outputs/lounge-outfit-1/cafe-outfit-final.png`.
 
 [Pre-edit café blueprint](prompts/LOUNGE_FIRST_IMAGE_BLUEPRINT.md) · [Actual prompt](prompts/lounge-outfit-first-used.txt) · [Execution/assembly record](reviews/lounge-first-generation.json) · [Preservation](reviews/lounge-first-preservation.json) · [Review](reviews/lounge-first-review.md)
 
-Preservation PASS: 571,239 unchanged source pixels outside the local edit; the original foreground table and tested hand regions are exact. The clothing drape/face are generated interpretations, so user likeness/outfit review is still required. One model generation; all local assemblies rebuilt from the original. No failed image used as a new generation base.
+Preservation PASS: 571,239 unchanged source pixels outside the local edit; the original foreground table and tested hand regions are exact. The clothing drape/face are generated interpretations, so user likeness/outfit review is still required; the footwear has since been rejected. One model generation; all local assemblies rebuilt from the original. No failed image used as a new generation base.
 
 The supplied Pose (32).jpg staircase/phone image is unchanged and awaits the user's ideas after the first-image review. Pinterest-only research was attempted but yielded no usable Pins; browser startup and public page access failed. [Pinterest access/attempt log](reviews/pinterest-second-image-research.md). No non-Pinterest substitute or fake reference shortlist is claimed.
 
