@@ -1,5 +1,8 @@
 # Wardrobe reference blueprint — before any image alteration
 
+Progress update: elements.zip later supplied both new poses but no original outfit-board file. The user prioritized the café image and said Continue. Its worn-pose edit used the inline board as visual wardrobe reference, a separate pre-edit mask blueprint, one fresh-source model call and original-based compositing. First output: outputs/lounge-outfit-1/cafe-outfit-final.png. Second image remains unchanged for discussion. Detailed current package: LOUNGE_FIRST_IMAGE_BLUEPRINT.md; the earlier source-intake plan below is historical. Literal garment-pixel identity is not claimed for newly synthesized seated drape.
+
+
 Status: source outfit clarified; original outfit-board file bytes needed. No clothing image has been altered or generated.
 
 The user confirmed that the attached image supplies both the outfit and the desired clothing-only presentation. It is a brown hoodie, black wide-leg jeans and brown trainers. Two new poses will be supplied later; do not reuse the café wardrobe or generate either person image yet.

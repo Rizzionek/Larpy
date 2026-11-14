@@ -1,0 +1,101 @@
+{
+  "date_utc": "2026-11-14",
+  "source_upload_file_id": "file_00000000ce4481f4a6f64920740e8442",
+  "archive_members": [
+    "Pose (32).jpg",
+    "2.jpg"
+  ],
+  "instruction_documents": false,
+  "current_priority": "Complete caf\u00e9 face/outfit first; staircase edit waits for user ideas/discussion.",
+  "user_continue": "Continue",
+  "actual_prompt": "prompts/lounge-outfit-first-used.txt",
+  "blueprint": "prompts/LOUNGE_FIRST_IMAGE_BLUEPRINT.md",
+  "files": [
+    {
+      "path": "outputs/lounge-outfit-1/original.jpg",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "RGB",
+      "sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143"
+    },
+    {
+      "path": "outputs/lounge-outfit-1/stairs-reference.jpg",
+      "dimensions": [
+        736,
+        1308
+      ],
+      "mode": "RGB",
+      "sha256": "b8b6a8d16c849f87c32cad27155d823f330f5941a4969f5f691245ebb6261fa8"
+    },
+    {
+      "path": "images/sheet-fixed.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05"
+    },
+    {
+      "path": "outputs/lounge-outfit-1/reference-and-blueprint.png",
+      "dimensions": [
+        2272,
+        1068
+      ],
+      "mode": "RGBA",
+      "sha256": "9e77392d86aa968def79a6f1e69ea4dfc5d40ae274c8fb1f2f4f2d90b49da89b"
+    },
+    {
+      "path": "outputs/lounge-outfit-1/boundary-final.png",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "L",
+      "sha256": "a186b816f16cced80768e4f2abb37fdc433ad72b465d3c486460139e3ceeb085"
+    },
+    {
+      "path": "outputs/lounge-outfit-1/blend.png",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "L",
+      "sha256": "4a729eb5d9ea9c34e9c6330389a6660ca3ecbb338f343fef5849ca700ee39cec"
+    }
+  ],
+  "inline_only_references": [
+    "Brown hoodie/black wide-leg jeans/brown trainers board",
+    "Hood-position close-up with beanie; beanie/face/jewelry/camouflage must not transfer"
+  ],
+  "imagegen_context_mechanism": {
+    "num_last_images_to_include": 5,
+    "content_roles": [
+      "Wardrobe board",
+      "Hood position only",
+      "Staircase original, explicitly ignored for output",
+      "Clean caf\u00e9 master",
+      "Combined identity/blueprint diagnostic guide"
+    ]
+  },
+  "identity_guide_pixels_unchanged": true,
+  "permitted_pixels": 142411,
+  "protected_pixels": 579605,
+  "dry_run": "outputs/lounge-outfit-1/no-change-dry-run.json",
+  "generation_calls": 1,
+  "preflight": "EXECUTED_ONCE; FINAL_SOURCE_BASED_ASSEMBLY_READY_FOR_USER_REVIEW",
+  "publication": "New scene/reference/output media remain local/ignored; text/code records only.",
+  "final_mask": {
+    "path": "outputs/lounge-outfit-1/boundary-delivery.png",
+    "sha256": "36b3ed38ca2d382612b85afdae08f9ef02cc362314dcc47ac29c8758d342ec5e",
+    "permitted_pixels": 150777,
+    "protected_pixels": 571239
+  },
+  "final_blend": {
+    "path": "outputs/lounge-outfit-1/blend-delivery.png",
+    "sha256": "6a2d0b17dc16887d9b4077c19bbebfcdc6095b67399351efdba3600d2135b7b8"
+  },
+  "execution": "reviews/lounge-first-generation.json"
+}

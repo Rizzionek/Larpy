@@ -1,0 +1,149 @@
+{
+  "date_utc": "2026-11-14",
+  "request": "Finish the first caf\u00e9 image with the same outfit/face; hood up slightly back, no beanie, some short hair visible. Research Pinterest only for the second stair/phone setting, but do not edit it before discussion.",
+  "latest_user_instruction": "Continue",
+  "source_upload": {
+    "file_id": "file_00000000ce4481f4a6f64920740e8442",
+    "name": "elements.zip",
+    "members": [
+      "Pose (32).jpg",
+      "2.jpg"
+    ],
+    "instruction_documents": false
+  },
+  "source": {
+    "path": "outputs/lounge-outfit-1/original.jpg",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143",
+    "bytes": 171107
+  },
+  "second_pose": {
+    "path": "outputs/lounge-outfit-1/stairs-reference.jpg",
+    "dimensions": [
+      736,
+      1308
+    ],
+    "mode": "RGB",
+    "sha256": "b8b6a8d16c849f87c32cad27155d823f330f5941a4969f5f691245ebb6261fa8",
+    "bytes": 72217
+  },
+  "reference_route": "num_last_images_to_include=5: inline wardrobe board, inline hood-only example, stair original ignored for output, clean caf\u00e9 original, combined identity/blueprint guide. No previous rejected caf\u00e9 render was used as a base.",
+  "actual_prompt": "prompts/lounge-outfit-first-used.txt",
+  "inputs_record": "reviews/lounge-first-inputs.json",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "native_candidate": {
+    "path": "outputs/lounge-outfit-1/candidate-native.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "aeca879eff86d5562cde536a4dbc9264d6043847df68232f5bfa2b4b9c87f368",
+    "bytes": 2673031
+  },
+  "prepared_candidate": {
+    "path": "outputs/lounge-outfit-1/candidate-source-size.png",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "9bcd90b7d90fddda67504df80f6851374f8214e329291d2d36bc5a8da35de4ff",
+    "bytes": 1246873
+  },
+  "preparation": "Candidate only uniformly resampled to source 736x981; original untouched.",
+  "assembly_history": [
+    {
+      "file": "outputs/lounge-outfit-1/cafe-first-composite.png",
+      "verdict": "REJECTED_ASSEMBLY: old-clothing remnants and overly broad background transfer; numerical exterior preservation alone was insufficient."
+    },
+    {
+      "file": "outputs/lounge-outfit-1/cafe-outfit-first.png",
+      "verdict": "REJECTED_ASSEMBLY: clothing remnants fixed; unnecessary background tint around hood still needed mask refinement."
+    },
+    {
+      "file": "outputs/lounge-outfit-1/cafe-outfit-final.png",
+      "verdict": "READY_FOR_USER_REVIEW after source-based boundary refinements."
+    }
+  ],
+  "assembly_method": "Every composite rebuilt from immutable original plus the same unchanged one-pass candidate. No failed composite was used as an image-generation base and no extra model generation occurred.",
+  "mask_refinements": [
+    "Clothing boundaries expanded only to cover missed source waist/denim and new hood outline.",
+    "Source foreground table protected using source-wood segmentation, closing/fill/largest component and 2px margin.",
+    "Unnecessary window/sill transfer around hood removed by source/candidate dark foreground union with largest component and small protective dilation, constrained to head ROI."
+  ],
+  "final": {
+    "path": "outputs/lounge-outfit-1/cafe-outfit-final.png",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "0883319584efafc20987078e59a209e2d49f2caef673111df921921c5cfbd7bc",
+    "bytes": 1198692
+  },
+  "preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 571239,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 150642,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "774c68ed4895e8863b458a3e754d3a9d82d7b5e416ba1367217e0f843474a143",
+    "edited_sha256": "0883319584efafc20987078e59a209e2d49f2caef673111df921921c5cfbd7bc",
+    "boundary_sha256": "36b3ed38ca2d382612b85afdae08f9ef02cc362314dcc47ac29c8758d342ec5e",
+    "inputs_unchanged": true,
+    "candidate_sha256": "9bcd90b7d90fddda67504df80f6851374f8214e329291d2d36bc5a8da35de4ff",
+    "blend_sha256": "6a2d0b17dc16887d9b4077c19bbebfcdc6095b67399351efdba3600d2135b7b8",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "protected_foreground_table_pixels": 53325,
+  "foreground_table_changed_pixels": 0,
+  "source_hand_core_boxes_xyxy_exclusive": [
+    [
+      350,
+      453,
+      376,
+      476
+    ],
+    [
+      612,
+      514,
+      633,
+      539
+    ]
+  ],
+  "source_hand_core_changed_pixels": 0,
+  "original_second_image_changed": false,
+  "inspection": {
+    "face_pose": "Lowered three-quarter face/eyes follows the seated caf\u00e9 pose; no pasted frontal panel or camera-facing stare. Likeness still requires user assessment.",
+    "hood": "Raised dark-brown hood, set slightly back with front short curls visible; no beanie or cap.",
+    "wardrobe": "Brown pullover hoodie, black wide-leg denim and brown trainers follow the provided board; drape and garment texture are generated interpretations for the seated pose, not literal source-clothing pixels.",
+    "accessories": "Source cross/neck chains absent; no added tattoos/earrings. Source hand-ring/watch pixels remain because hands were protected and those accessories were not prohibited.",
+    "scene": "Final source canvas 736x981, 571,239 exterior pixels unchanged; source hands and foreground wooden table protected. Newly exposed immediate clothing-background edges remain generated integration areas.",
+    "visual_review": "Full frame and head/hand/leg crops inspected; old gray-clothing remnants removed, hood background tint reduced, no obvious critical seam or anatomy defect observed in delivered assembly.",
+    "readiness": "READY_FOR_USER_LIKENESS_AND_OUTFIT_REVIEW; not a guarantee of identity, exact product detail or undetectability."
+  },
+  "pinterest_research": "BLOCKED: no usable pins from Pinterest-only search; cloud browser startup failed; direct public Pinterest search returned HTTP 403. No outside-domain references used, no public pins claimed as found.",
+  "publication": "All new source/guide/diagnostic/candidate/final media remain local/ignored; only text/code/hash evidence versioned.",
+  "next_action": "Present first caf\u00e9 image for user review. Await user ideas for second background/phone pose; do not edit staircase yet. Pinterest-only discovery remains pending access."
+}

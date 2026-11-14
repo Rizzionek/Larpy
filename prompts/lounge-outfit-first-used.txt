@@ -1,0 +1,26 @@
+Create ONLY THE FIRST requested edit: the seated café lounge photograph. Use the CLEAN original café photo showing a man reclined on a dark leather sofa, legs crossed, looking down, with plants, a red lamp, warm wood slats, large windows, a patterned rug and round wooden foreground table. That café photo is the sole composition and pose master, regardless of its position among the recent images.
+
+RECENT IMAGE ROLES — distinguish by content:
+• Clothing-only board: brown pullover hoodie, black wide-leg denim jeans and brown low-top trainers on a light gray background. This is the EXACT WARDROBE DESIGN reference.
+• Small close-up of someone wearing a raised camouflage hood and a black beanie: HOOD POSITION ONLY. Set the target brown hood up and slightly back in the same relaxed manner, with a little of the user's short curly haircut visible. DO NOT copy the beanie, camouflage, jacket, that person's face, earrings, chains, rings or tattoos.
+• CLEAN seated café lounge image: immutable scene/camera/body/pose master. Change only wardrobe, face/hairstyle, and the source cross necklace/jewelry that must disappear with the new outfit.
+• Side-by-side reference guide: the LARGE LEFT PANEL is the user's six-view facial appearance reference on gray studio backgrounds. Use that person's recognizable brows, eye shape/spacing, nose, lips, jaw, chin, natural dark irises and sparse moustache/chin hair, adapted to the café head's actual downward three-quarter projection. The RIGHT PANEL is a green-boundary planning overlay ONLY. Do not render green marks, studio labels, text or a grid.
+• Standing man with a phone on wooden stairs: NOT THE OUTPUT and NOT a pose/background reference for this first edit. Leave that second image for later.
+
+KEEP THE ORIGINAL CAFE SHOT
+Keep the same reclined body, torso lean, crossed legs, original hand/finger positions, elbows, feet and apparent camera distance. The face must follow the café source's exact lowered head position and gaze; do not force a frontal portrait, smile, sideways café pose from an older task or eye contact with the camera. Integrate one coherent face/head/neck at the source perspective; do not paste or rotate a flat portrait panel.
+Keep the complete original 736 × 981 portrait composition: all window frames/reflections, outdoor view, plants, red lamp, stone side table, wood paneling and warm light strips, leather sofa/cushions, rug/floor and foreground round wooden table. No new background, furniture, food, phone, crop, zoom, camera change, subject relocation, stretched body or changed limb proportions. The stated height is 5 ft 10 in; this seated uncalibrated photo does not justify changing body scale.
+
+DRESS THE EXISTING POSE IN THE SAME REFERENCE OUTFIT
+1. Chocolate/dark-brown PULLOVER HOODIE, with the reference's plain matte cotton/fleece character, front kangaroo pocket, ribbed cuffs/hem, loose natural fit and hood. No zip cardigan, gray knit sweater, camouflage, decorative pattern or invented large logo. The hood is RAISED and slightly set back, framing the lowered head while revealing the short dark curly front hair/hairline. No beanie or cap. Let the fabric fold and hang naturally around the shoulders/neck and reclined arms; keep the hands where they are.
+2. Black/washed-charcoal WIDE-LEG JEANS matching the board's denim character, construction, seams, waistband/pockets and loose leg shape. Adapt folds, compression and drape to the exact crossed-leg pose; do not substitute light-gray jeans, smooth trousers or leggings.
+3. Brown LOW-TOP TRAINERS matching the reference pair's shape, paneling, laces and soles. Adapt each shoe to its original foot's angle and foreshortening. No boots, new oversized branding, floating shoes or changed feet.
+Keep the wardrobe consistent as one outfit, with realistic small fabric detail rather than painted/synthetic texture. Do not copy the flat-lay's garment positions, gray background or studio light.
+
+FACE, HOOD AND ACCESSORIES
+Replace the source dreadlocks with short close-curled dark hair visible at the front of the set-back hood. Keep facial proportions recognizable from the six-view identity guide without manufacturing asymmetry, exaggerated midface/upper-lip protrusion, hollow cheeks, forehead creases or bright irises. The eyes look downward naturally and may be partly shaded/occluded; do not enlarge them or add glowing detail.
+No earrings, tattoos, cross pendant or cross jewelry. Remove the source cross necklace and dangling chains. Do not transfer any accessories from the hood example or invent additional rings, watches or jewelry. Preserve the source hand anatomy and gestures.
+Match the café's actual warm side/back light, soft facial detail and contact shadows. No beauty filter, invented pores, added grain, global sharpening or plastic smoothing.
+
+OUTPUT / METHOD
+Return ONE clean, aligned full café photograph at the original framing, ideally 736 × 981. A local bounded composite will retain original decoded pixels outside the reviewed person/wardrobe/face integration regions, preserving the source hands and foreground table. The prompt alone does not enforce that boundary. This is one fresh-source attempt: do not modify any previously rejected generated café image, and do not include a comparison, collage, annotation or the staircase scene.

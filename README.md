@@ -1,10 +1,14 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: **prepare the new clothing-only wardrobe master before two new pose images**. The user confirmed the attached brown hoodie, black wide-leg jeans and brown trainers as both wardrobe and layout reference. The actual outfit-board file is not yet accessible locally; request its original PNG/JPG in a ZIP early so existing fabric pixels can be retained. No clothing image has been altered/generated.
+Current result: **the first new café outfit/face image is ready for user review**. It uses 2.jpg from elements.zip as the immutable warm wood/leather lounge master, with the provided brown hoodie (up/slightly back, front curls visible, no beanie), black wide-leg jeans and brown trainers. The source cross necklace is removed. The final 736 × 981 PNG is local/ignored at `outputs/lounge-outfit-1/cafe-outfit-final.png`.
 
-[Pre-edit wardrobe blueprint](prompts/WARDROBE_BLUEPRINT.md) · [Source readiness and constraints](reviews/wardrobe-reference-readiness.json)
+[Pre-edit café blueprint](prompts/LOUNGE_FIRST_IMAGE_BLUEPRINT.md) · [Actual prompt](prompts/lounge-outfit-first-used.txt) · [Execution/assembly record](reviews/lounge-first-generation.json) · [Preservation](reviews/lounge-first-preservation.json) · [Review](reviews/lounge-first-review.md)
 
-Standing rules: make a blueprint before every alteration; start each replacement attempt from original files, never a failed generated candidate; proactively suggest useful tools/source inputs; no earrings, tattoos or crosses. User-declared height is 5 ft 10 in (177.8 cm), not a measurement from an uncalibrated photo. The wardrobe board is already isolated, so preserve it as a master rather than unnecessarily redraw fabric. Both new poses are pending.
+Preservation PASS: 571,239 unchanged source pixels outside the local edit; the original foreground table and tested hand regions are exact. The clothing drape/face are generated interpretations, so user likeness/outfit review is still required. One model generation; all local assemblies rebuilt from the original. No failed image used as a new generation base.
+
+The supplied Pose (32).jpg staircase/phone image is unchanged and awaits the user's ideas after the first-image review. Pinterest-only research was attempted but yielded no usable Pins; browser startup and public page access failed. [Pinterest access/attempt log](reviews/pinterest-second-image-research.md). No non-Pinterest substitute or fake reference shortlist is claimed.
+
+Both scene files arrived in elements.zip; the wardrobe board and hood-position example were inline references. No new media is authorized for GitHub publication. Current standing constraints remain blueprint first, originals as attempt bases, no earrings/tattoos/crosses, and user-declared height 5 ft 10 in (177.8 cm) without uncalibrated height measurement/body stretching.
 
 The earlier café test remains 50/50: natural source detail is good, face/likeness unresolved. It is not an approved sole identity reference or the new wardrobe source. The historical records below retain that earlier work.
 
