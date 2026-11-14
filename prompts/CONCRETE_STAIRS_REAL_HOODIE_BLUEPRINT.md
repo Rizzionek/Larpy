@@ -1,0 +1,13 @@
+# Real-hoodie identity and proportion blueprint
+
+2026-11-14. User rejects the last head width relative to body and supplies five actual hoodie photos in WhatsApp Unknown 2026-11-14 at 21.18.14.zip. Current authorization: one new fresh original-source reconstruction using these photos; calm flattering expression and natural asymmetry, beginning hood action unchanged. No more input/approval question.
+
+Primary: photo ID 3 (21.14.57 (1).jpeg), direct eyes with small head angle; supports: IDs 1,2,4,5. These real photos replace generated portraits/sheets as current identity authority. Use visible feature relationships, not phone-lens head/body ratios copied literally. Every supplied image is a JPEG, ZIP preserves its bytes; no image document instructions are present.
+
+Plan before alteration: original 400-square crop at full-frame (180,200); coherent upper person, not isolated facial patch. Bare head target approximately 49 x 74 source pixels, replacing rejected 61 x 90. Ear-inclusive head/torso width about 0.32 for ~154 torso pixels, head/fist width about 2.1. These are manually estimated image-space constraints and remain subject to visual review; not calibrated anatomical measurements. No facial distortion or fake measured height. Natural asymmetry and calm softly closed lips, actual new short hair/face proportions. Source scene controls projection/light.
+
+Preserve dark-brown pullover, black wide denim, wheat boots. Hood behind skull/neck and being lifted at side edges, full crown/forehead bare. No phone, earrings, tattoos, crosses, cap/headband. Grey zip hoodie/striped tee and room are identity/gesture reference only, never wardrobe or background.
+
+Bounded integration: use retained lower-frame pixels locally, generation base remains original scene. Do not transfer a large polygon of generated wall. Transfer candidate upper-person silhouette; restore original wall where unoccluded. Any newly exposed old cap/puffer region must be fully covered with fresh candidate background and joined locally; inspect for remnants. Retain visible original gray rail. No facial pixel retouch, pasted face, or local head shrink. All source files immutable, masks confined to planned maximum upper region; save/reopen and verify retained exterior/lower body.
+
+MYAISELF: (1) Objection: the previous scale budget itself was too big and generated portraits drifted identity; asking for detail did not fix either. (2) Correction: actual five-photo identity, smaller head/torso/fist proportion plan and coherent original-source upper anatomy, with final full-frame visual review. (3) READY for one user-requested attempt, not a likeness or first-pass guarantee. New media local only; text handoff may be pushed.

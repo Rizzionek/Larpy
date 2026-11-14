@@ -1,0 +1,50 @@
+{
+  "status": "USER_REJECTED_SIDE_UP_LIKENESS",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "native_output": "/workspace/generated_images/exec-547c2774-8b04-4968-be60-863b959b6bd4.png",
+  "native_dimensions": [
+    1086,
+    1448
+  ],
+  "native_sha256": "b2b55ac50100894218669c8d4617552cab42e052161c215c1e6f1c495eb4743c",
+  "scene_base": "outputs/concrete-stairs-upward-1/original.png",
+  "source_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+  "reference_route": "num_last_images_to_include=5",
+  "prompt": "prompts/concrete-stairs-upward-used.txt",
+  "prompt_sha256": "9d28cb6bc16e982ce15643423c8020b95fd32becb4e8040e792167d5eb3dc611",
+  "guide_sha256": "39d21eef640408032ac318e29aec68d14b61692f956dae0f503652881a4a54c8",
+  "old_generated_image_used_as_model_base": false,
+  "wrong_ornate_stair_input_excluded_by_explicit_prompt": true,
+  "candidate_preparation": "Uniform candidate-only Lanczos resize to 736x981; source original unchanged.",
+  "initial_preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 576156,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 145819,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "edited_sha256": "647fa1816b375a6a6cfbad10ebcaa9eb5cc8f68c5321167ca5fa2761c188d18b",
+    "boundary_sha256": "ffe1e514220ceb25305b2ec61860e9b6c5493966c2876be1d8836bc80f65be24",
+    "inputs_unchanged": true,
+    "candidate_sha256": "5953246763005fa9d87c767bcfaed18823044a2cd4db502123f1706f74cd09b0",
+    "blend_sha256": "45774ffa97466a92152dffc9af7b895404cf30c0373f3fec519c9add5c62742d",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "superseded_by": "Current requested hood-start gesture and focused likeness/expression attempt"
+}

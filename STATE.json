@@ -1,32 +1,25 @@
 {
-  "current_task": "UPWARD_HOOD_POSE_PREPARED_WAIT_CORRECT_ORIGINAL; user confirmed here.zip is wrong and will reattach correct concrete-stair photo. No generation.",
+  "current_task": "REAL_HOODIE_CORRECTION_GENERATED_ONCE; final full-frame ready for user likeness/proportion review, preservation checks pass, exact planned head envelope not met.",
   "selected_inputs": {
     "photographic_master": {
-      "type": "USER_INLINE_ATTACHMENT",
-      "path": null,
-      "description": "New concrete staircase, man in patterned cap/headband/puffer looking down at camera equipment; source for current second image.",
-      "dimensions": null,
-      "displayed_approx_dimensions": [
+      "path": "outputs/concrete-stairs-upward-1/original.png",
+      "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+      "dimensions": [
         736,
         981
-      ],
-      "sha256": null,
-      "raw_file_available": false,
-      "role": "Current scene/camera/pose/lighting source; raw source required for any later exact exterior compositing."
+      ]
     },
     "identity": {
-      "source": "C:/Users/redio/Pictures/5.zip",
-      "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
-      "manifest": "reviews/identity-video-5-inputs.json",
-      "selected_reference_ids": [
-        4,
+      "source": "Latest WhatsApp hoodie ZIP file_0000000042508246a648e78c92ac4c03",
+      "record": "reviews/concrete-stairs-real-hoodie-inputs.json",
+      "primary_id": 3,
+      "supporting_ids": [
         1,
-        15,
-        17,
-        22,
-        18
+        2,
+        4,
+        5
       ],
-      "role": "Real user video frames: current identity authority; no approved new portrait yet"
+      "role": "Five new actual user photographs; current identity authority, generated sheets/portraits superseded for this task."
     },
     "angle_reference": null,
     "variant_1_boundary": {
@@ -355,17 +348,12 @@
         "bytes": 171107
       },
       "second_staircase": {
-        "type": "USER_INLINE_ATTACHMENT",
-        "path": null,
-        "description": "New concrete staircase, man in patterned cap/headband/puffer looking down at camera equipment; source for current second image.",
-        "dimensions": null,
-        "displayed_approx_dimensions": [
+        "path": "outputs/concrete-stairs-upward-1/original.png",
+        "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+        "dimensions": [
           736,
           981
-        ],
-        "sha256": null,
-        "raw_file_available": false,
-        "role": "Current scene/camera/pose/lighting source; raw source required for any later exact exterior compositing."
+        ]
       },
       "second_image_changed": true,
       "historical_second_staircase_pose32": {
@@ -587,7 +575,7 @@
       "seated_image_unchanged": true
     },
     "concrete_stairs_upward": {
-      "status": "POSE_PLAN_COMPLETE_BLOCKED_ORIGINAL_STAIRCASE_REFERENCE_UNAVAILABLE_TO_MODEL",
+      "status": "HISTORICAL_SOURCE_BLOCKER_RESOLVED_AND_USER_REJECTED_UPWARD_FACE",
       "user_feedback": "Rejected phone/downward-gaze pose. Wants both hands holding hood edges, chin/gaze slightly upward toward sky, restrained tilt; new attached hood-holding portrait is gesture guide only.",
       "latest_pose_reference": "Current user inline close-up, black hoodie held by both hands near head, forward gaze, different person and earring. Use only hand/hood relationship, adapting upward gaze; do not copy identity, earring or black garment color.",
       "scene_required": "Original concrete-staircase photo from prior user message, not old wood stairs or generated phone output.",
@@ -643,6 +631,131 @@
       "documents": false,
       "photo_sha256": "3a5595aa9f11eb1028c710be12b9d119afa512a22d7242eda0493a66b2f06142",
       "generation_calls": 0
+    },
+    "hood_start_current": {
+      "status": "UPPER_CROP_IDENTITY_AND_BEGIN_DONNING_HOOD_PREFLIGHT_READY",
+      "latest_feedback": "User accepts improved head/body proportions but rejects likeness/expression. Wants beginning to put hood on, as attached gesture; focus face using chosen portrait.",
+      "source": {
+        "path": "outputs/concrete-stairs-upward-1/original.png",
+        "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+        "dimensions": [
+          736,
+          981
+        ]
+      },
+      "generation_base_crop": {
+        "path": "outputs/concrete-stairs-hood-start-1/original-upper-square.png",
+        "origin": [
+          180,
+          200
+        ],
+        "dimensions": [
+          400,
+          400
+        ],
+        "role": "Fresh original scene crop only; original puffer wearer is not user identity."
+      },
+      "retained_full_frame_master": {
+        "path": "outputs/concrete-stairs-adapted-1/staircase-adapted-review.png",
+        "sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+        "role": "Local preservation of accepted lower body/scale only; failed face/closed hood omitted from model guides and never model edit base."
+      },
+      "identity_refs": [
+        "images/front-neutral.png",
+        "images/sheet-original.png"
+      ],
+      "identity_role": "Neutral portrait PRIMARY likeness/expression; sheet supporting anatomy/hair. User explicitly selected these two.",
+      "facial_observations": [
+        "Relaxed full brows/gentle arch, no contracted brow.",
+        "Natural dark brown eyes and eyelid opening, no narrow fashion squint.",
+        "Natural nose width/rounded tip, no sharpened generic nose.",
+        "Relaxed fuller lips/soft cheeks, no tight pout or chiselled angular jaw.",
+        "Sparse moustache/chin hair, short natural curls."
+      ],
+      "hood_state": "Mid-action beginning to put on: held behind back/sides of head, crown/forehead fully uncovered; hands lift side edges from behind ears/neck. Supersedes already-UP hood for this image only.",
+      "scale_constraint": "Retain user-accepted adapted head/body proportions, approx bare head 61x86 pixels in 400-square source crop. Larger native gen crop resolves ~200px head then maps back uniformly; no pasted or artificially enlarged final face.",
+      "new_gesture_reference": "Latest inline black-hood close-up, gesture only; not model face, earring, expression or black garment color.",
+      "blueprint": "outputs/concrete-stairs-hood-start-1/source-blueprint.png",
+      "combined_guide": "outputs/concrete-stairs-hood-start-1/identity-scale-and-blueprint.jpg",
+      "guide_sha256": "0ed89b86f810c50f2afc7a58861ea269aad40a53e72384f2442a3e77fe7986a0",
+      "reference_route": "num_last_images_to_include=3 after emitting combined guide, then clean original upper square; latest user gesture G + guide B + square original C. No other photos emitted before call.",
+      "preflight_no_change": {
+        "preservation_pass": true,
+        "dimensions": [
+          736,
+          981
+        ],
+        "protected_pixels": 638415,
+        "outside_changed_pixels": 0,
+        "inside_changed_pixels": 0,
+        "visual_acceptance": "NOT_EVALUATED",
+        "mode": "RGB",
+        "master_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+        "edited_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+        "boundary_sha256": "9ab22e9801b009ace60754ebde673a235ab95b4e095d641bddfdb0f966856281",
+        "inputs_unchanged": true,
+        "candidate_sha256": "4b8e646eacc9341a2de1bb58a6cc505110a4e0e7dde311ec727630cc8b992713",
+        "blend_sha256": "216ec3ffce6a5c8913075790e7e036c1831d4f1b3efa0abae04b7a742c12c4ea",
+        "candidate_origin": [
+          180,
+          200
+        ],
+        "candidate_size": [
+          400,
+          400
+        ],
+        "coordinate_convention": "decoded pixels; no EXIF transpose",
+        "color_matching": "NOT_EVALUATED; no implicit conversion",
+        "method": "integer masked channel blend; lossless PNG save and reopen"
+      },
+      "generation_calls": 0,
+      "automatic_retries": 0,
+      "failed_unmasked_head_used_as_identity_or_base": false,
+      "seated_image_changed": false
+    },
+    "selected_identity_current": {
+      "primary": "images/front-neutral.png",
+      "supporting": "images/sheet-original.png",
+      "selection": "User explicitly supplied these 2 after source clarification",
+      "provenance": "Generated appearance references, user-selected; historical original video frames unavailable, not claimed used."
+    },
+    "current_real_hoodie_photos": {
+      "record": "reviews/concrete-stairs-real-hoodie-inputs.json",
+      "primary_id": 3,
+      "all_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "role": "Current actual identity authority; generated portraits are historical and not new identity input."
+    },
+    "historical_windows_real_frames": {
+      "source": "C:/Users/redio/Pictures/5.zip",
+      "archive_sha256": "73c4b4750e06d3e472fe23efc0289ba02019eeb79c210555b3a903cc160d36d7",
+      "manifest": "reviews/identity-video-5-inputs.json",
+      "selected_reference_ids": [
+        4,
+        1,
+        15,
+        17,
+        22,
+        18
+      ],
+      "role": "Real user video frames: current identity authority; no approved new portrait yet"
+    },
+    "real_hoodie_correction_output": {
+      "path": "outputs/concrete-stairs-real-hoodie-1/staircase-real-hoodie-final.png",
+      "sha256": "b2d1d1101b8ff64c7fe0daa8dc1932dcbc18e9f2cf69c009aed4f41aa6802488",
+      "dimensions": [
+        736,
+        981
+      ],
+      "record": "reviews/concrete-stairs-real-hoodie-generation.json",
+      "preservation": "reviews/concrete-stairs-real-hoodie-preservation.json",
+      "user_acceptance": "PENDING",
+      "exact_planned_head_budget_met": false
     }
   },
   "approved_changes": {
@@ -660,15 +773,7 @@
     },
     "image_publication": "Explicit user authorization on 2026-11-14 for images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png only."
   },
-  "latest_verdict": {
-    "local_setup": "READY",
-    "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "NO_CURRENT_EDIT; original concrete photo needs reattachment for model reference and stronger source checks.",
-    "image_package": "UPWARD_POSE_BLUEPRINT_AND_PROMPT_PREPARED_NOT_EXECUTED",
-    "visual_result": "Phone/downward pose explicitly rejected by user. New gesture is coherent, schematic inspected; no replacement image exists.",
-    "continuation": "UPDATED_FOR_REJECTED_PHONE_POSE_AND_ORIGINAL_INPUT_BLOCKER",
-    "research": "READY_FOR_USER_LOCATION_SELECTION_THEN_PLAN; Pinterest no usable Pins, general-web sources succeeded."
-  },
+  "latest_verdict": "READY_FOR_USER_LIKENESS_AND_PROPORTION_REVIEW; no claimed exact identity/size or undetectability.",
   "permissions": {
     "local_project_setup": true,
     "private_text_code_publication_to": "https://github.com/Rizzionek/Larpy",
@@ -686,8 +791,8 @@
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Fresh original concrete-stair hood-holding/modest upward gaze, no phone; user requested generation.",
-      "generation_authorized_now": true,
+      "current_request": "User-requested face/head scale/likeness correction using newly supplied five actual hoodie photographs; natural flattering expression/asymmetry.",
+      "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
       "new_generation_base_is_original_only": true,
@@ -703,14 +808,19 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": "Required original concrete scene outside recent-five tool window and no local file. Need reattachment; not permission.",
+      "execution_blocker": null,
       "timberland_replacement_generation_calls": 1,
       "retained_face_clothing_reused_as_local_pixels": true,
       "second_stage_generation_calls": 1,
       "second_image_generated": true,
       "old_pose32_unchanged": true,
       "concrete_stairs_generation_calls": 1,
-      "upward_pose_generation_calls": 0
+      "upward_pose_generation_calls": 1,
+      "hood_start_generation_calls": 1,
+      "real_hoodie_generation_calls": 1,
+      "camera_facing_generation_calls": 1,
+      "adapted_generation_calls": 1,
+      "current_request_status": "COMPLETED_ONE_GENERATION_PENDING_USER_REVIEW"
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -731,7 +841,7 @@
     "external_research_scope": "User-requested public location research/Pinterest references parked; official Apple phone reference consulted for current requested device. No personal-image uploads to research sites/private saved-Pin access.",
     "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations."
   },
-  "next_action": "Wait for user's promised correct original concrete-stair photo; here.zip explicitly wrong and excluded. Continue prepared fresh original-source hands-on-hood/modest upward-gaze edit once correct input arrives, without re-approval.",
+  "next_action": "Present full staircase-real-hoodie-final.png; use user feedback next, no automatic generation. Actual five photos available, no missing-input/permission question. Seated issue remains unspecified.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -817,7 +927,16 @@
     {
       "request": "here.zip upload followed by mb that wrong one let me reaatach the correct one",
       "result": "Inspected single ornate-stair JPEG, marked wrong source and excluded. Wait for correct original; no generation or photo edit."
-    }
+    },
+    {
+      "request_summary": "User rejected oversized frontal head, asked for adaptable face/body integration and MYAISELF review; phone version preferred for scale/light.",
+      "resolution": "One fresh adapted person generation; user now accepts proportions but rejects likeness/expression."
+    },
+    {
+      "request_summary": "It does fix issue but face/expression inaccurate; show beginning to put hood on, matching current gesture reference; focus portrait details.",
+      "resolution": "Fresh original 400-square upper-body crop and detailed primary-portrait analysis prepared; generation not yet called."
+    },
+    "2026-11-14: last face width rejected; five actual hoodie photos supplied in WhatsApp ZIP; use coherent smaller head/body scale, handsome relaxed expression and natural asymmetry."
   ],
   "durable_scene_edit_rule": {
     "projection_authority": "Original scene photo",

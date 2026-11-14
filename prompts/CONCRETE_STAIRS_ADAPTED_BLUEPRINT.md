@@ -1,0 +1,14 @@
+# Scene-adapted likeness after oversized frontal-head rejection
+
+User says the frontal replacement is too wide/egg-like relative to the body and looks unreal. Portraits should supply identity evidence, not an exact replica. Phone version is preferred for integration. User explicitly requests MYAISELF review and regeneration. Keep previously selected hands-at-hood gesture, outfit and scene; camera gaze remains requested. No phone is reintroduced. This is a NEW user-requested attempt, not an automatic retry.
+
+Method correction: abandon the tight face-only placeholder fill and fixed hood/hand aperture. Rebuild coherent head/neck/hood/shoulders/sleeves together from the original concrete scene and selected neutral portrait + original six-view sheet. The phone version is scale/light/body context only, with face and device hidden. The hood gesture guide also has rejected identity hidden; hands are visible. Neither unmasked failed face is a model base or identity source.
+
+Comparison inspected at identical native canvas/crop scale: outputs/concrete-stairs-adapted-plan/upper-comparison.jpg. Approximate manual image-space bare-head estimates are recorded, not asserted as physical measurements: phone ~95 wide × 122 crown-to-chin high; rejected front ~106 × 139; target near phone's scale, adjusted for natural camera gaze/projection. A guide box is a composition constraint, not a shape to fill. New output must be assessed full-frame before close-up approval. Do not resize a generated face patch to manufacture the result.
+
+Source-based blueprint: outputs/concrete-stairs-adapted-1/source-blueprint.png. Combined two-panel context: proportion-and-gesture-guide.jpg. Original: outputs/concrete-stairs-upward-1/original.png. Source no-change boundary/blend dry run passes after explicit binary-mask normalization. Final person boundary will follow actual original/new silhouette with room for changed hood/arms and necessary shadow/rail integration. Original source/environment outside that boundary retained via local lossless assembly; candidate-only uniform resize if needed. Each assembly starts immutable original + same unchanged fresh candidate, no cumulative resynthesis.
+
+Preflight MYAISELF:
+1. Objection: fixed face-slot filling/pixel-locking an incompatible hood opening made the head read like a separate portrait; merely shrinking it would preserve wrong neck/hood/light relationships. Projection changes also mean a head ratio alone cannot certify realism.
+2. Correction: original scene controls camera/body; phone baseline controls integration/scale; selected two portraits guide features; rebuild upper anatomy/hood/shoulders coherently with natural lens gaze and the hood-holding gesture. Judge full frame first, then likeness/edges.
+3. READY for one user-requested fresh attempt. No exact likeness, first-pass acceptance or undetectability promise. No more input/permission question needed.

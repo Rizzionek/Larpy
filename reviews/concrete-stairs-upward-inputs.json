@@ -1,0 +1,57 @@
+{
+  "status": "SOURCE_VERIFIED_AND_PREFLIGHT_READY",
+  "source": {
+    "path": "outputs/concrete-stairs-upward-1/original.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "dimensions": [
+      736,
+      981
+    ],
+    "bytes": 783667,
+    "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "archive_file_id": "file_00000000e21c81f4a883c38818d3aa5b",
+    "member": "here",
+    "extensionless_png": true
+  },
+  "wrong_zip_excluded": "file_000000007ce08210a2de04cb99f28d98",
+  "source_blueprint": "outputs/concrete-stairs-upward-1/source-blueprint.png",
+  "guide": "outputs/concrete-stairs-upward-1/reference-and-blueprint.jpg",
+  "guide_sha256": "39d21eef640408032ac318e29aec68d14b61692f956dae0f503652881a4a54c8",
+  "proposed_allowed_pixels": 145860,
+  "proposed_protected_pixels": 576156,
+  "source_no_change_dry_run": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 576156,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "edited_sha256": "d66fbbc50467088f5eb12ddbef9252e83b974b873b349193c65b75e50430a3a3",
+    "boundary_sha256": "ffe1e514220ceb25305b2ec61860e9b6c5493966c2876be1d8836bc80f65be24",
+    "inputs_unchanged": true,
+    "candidate_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "blend_sha256": "45774ffa97466a92152dffc9af7b895404cf30c0373f3fec519c9add5c62742d",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "generation_calls": 0,
+  "reference_route": "num_last_images_to_include=5: user gesture G, observation schematic S, explicitly wrong ornate stair W ignore, correct clean concrete O, combined guide B. Must emit no further images before model call.",
+  "gesture_role": "Hands/hood relationship only; not model identity/earring/black garment.",
+  "failed_generated_photo_as_model_base": false,
+  "seated_image_unchanged": true
+}

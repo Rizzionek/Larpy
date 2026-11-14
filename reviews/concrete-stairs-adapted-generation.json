@@ -1,0 +1,49 @@
+{
+  "status": "PROPORTIONS_ACCEPTED_LIKENESS_EXPRESSION_REJECTED",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "native_output": "/workspace/generated_images/exec-4167e504-fbed-411b-9b4f-4d2151a8c3d7.png",
+  "native_dimensions": [
+    1086,
+    1448
+  ],
+  "native_sha256": "aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3",
+  "candidate_source_size_sha256": "f8fd41ddd4f14eefa18ea28bb047507694eebdb359f15ef0428086f044575c02",
+  "source_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+  "prompt": "prompts/concrete-stairs-adapted-used.txt",
+  "prompt_sha256": "00214180229f8b15eccba891ff8d88d9759f1d2915161cc753ab172ceb98a60e",
+  "inputs": "reviews/concrete-stairs-adapted-inputs.json",
+  "old_faces_hidden_in_context_guides": true,
+  "manual_face_scaling_or_pasting": false,
+  "method": "Fresh original-scene whole person synthesis with coherent head/neck/hood/shoulders; candidate-only uniform resize; bounded original source pixel assembly.",
+  "review_preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 595297,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 126687,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "edited_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+    "boundary_sha256": "01336a57d3d90365ec9d80b455b799e404cc85de9d727d81df7cd00d3ff984d4",
+    "inputs_unchanged": true,
+    "candidate_sha256": "f8fd41ddd4f14eefa18ea28bb047507694eebdb359f15ef0428086f044575c02",
+    "blend_sha256": "115c403d040716b4a2b4cead03427d2f64fab7999da95d927be84d1edb3711d9",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "superseded_by": "Current requested hood-start gesture and focused likeness/expression attempt"
+}

@@ -1,0 +1,137 @@
+{
+  "status": "ONE_USER_REQUESTED_GENERATION_COMPLETED",
+  "new_archive": {
+    "file_id": "file_0000000042508246a648e78c92ac4c03",
+    "sha256": "2be9b69bd143dc7eec3264a8e3ec0f1b3b61d7eca2cb4a6a195c61c4b4b5e83c",
+    "members": [
+      {
+        "id": 1,
+        "path": "/workspace/attachments/8bdfe417-5dbf-4a40-a40f-1798c538de30/extracted/WhatsApp Image 2026-11-14 at 21.14.56 (1).jpeg",
+        "size": [
+          1200,
+          1600
+        ],
+        "mode": "RGB",
+        "orientation": 1,
+        "sha256": "8850b46355f6768c07d145b60c3b321a0ae4cfba452c02a5129ff0c6e92eefa6"
+      },
+      {
+        "id": 2,
+        "path": "/workspace/attachments/8bdfe417-5dbf-4a40-a40f-1798c538de30/extracted/WhatsApp Image 2026-11-14 at 21.14.56.jpeg",
+        "size": [
+          1200,
+          1600
+        ],
+        "mode": "RGB",
+        "orientation": 1,
+        "sha256": "22d6fe91064e35c1af4608a88fa91695ca45597f26d7e1ca452a03bfad944537"
+      },
+      {
+        "id": 3,
+        "path": "/workspace/attachments/8bdfe417-5dbf-4a40-a40f-1798c538de30/extracted/WhatsApp Image 2026-11-14 at 21.14.57 (1).jpeg",
+        "size": [
+          1200,
+          1600
+        ],
+        "mode": "RGB",
+        "orientation": 1,
+        "sha256": "12b2d81f2192521324c03ab28a55e66cd4beab2058232752e98f3c261f7a4e8c"
+      },
+      {
+        "id": 4,
+        "path": "/workspace/attachments/8bdfe417-5dbf-4a40-a40f-1798c538de30/extracted/WhatsApp Image 2026-11-14 at 21.14.57 (2).jpeg",
+        "size": [
+          1200,
+          1600
+        ],
+        "mode": "RGB",
+        "orientation": 1,
+        "sha256": "0f619c8e869967ff921130440a6aba49b7cdd7b12ffa1fc6fc37020be1de1579"
+      },
+      {
+        "id": 5,
+        "path": "/workspace/attachments/8bdfe417-5dbf-4a40-a40f-1798c538de30/extracted/WhatsApp Image 2026-11-14 at 21.14.57.jpeg",
+        "size": [
+          1200,
+          1600
+        ],
+        "mode": "RGB",
+        "orientation": 1,
+        "sha256": "7b23f27a0f35a1761020fbef05fc9f998de86294f1ae607d876e461baf58cc64"
+      }
+    ],
+    "documents": 0
+  },
+  "primary_id": 3,
+  "supporting_ids": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "generated_portraits_used_for_identity": false,
+  "source": "outputs/concrete-stairs-upward-1/original.png",
+  "source_crop": "outputs/concrete-stairs-hood-start-1/original-upper-square.png",
+  "crop_origin": [
+    180,
+    200
+  ],
+  "crop_size": [
+    400,
+    400
+  ],
+  "retained_lower_frame": "outputs/concrete-stairs-adapted-1/staircase-adapted-review.png",
+  "scale_plan": {
+    "previous_bare_head_approx": [
+      61,
+      90
+    ],
+    "new_bare_head_target_approx": [
+      49,
+      74
+    ],
+    "face_vs_torso_width_target": 0.32,
+    "torso_width_approx": 154,
+    "head_to_fist_width_target_approx": 2.1,
+    "limitations": "Manual image-space estimates, not calibrated anthropometry; selfie proportions are perspective-dependent. Do not distort actual facial structure."
+  },
+  "hood_state": "Beginning to put hood on; crown and forehead bare, hands lifting sides from behind neck",
+  "asymmetry": "Retain natural observed left/right differences; no mirroring/symmetrization or invented deformity",
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "new_media_publication_authorized": false,
+  "model_references": [
+    {
+      "path": "outputs/concrete-stairs-hood-start-1/original-upper-square.png",
+      "sha256": "f1dc4aa8d9086d85b8edf6439cdb8fb7cf05daf2843bf7830e3ca091f1f5717a",
+      "size": [
+        400,
+        400
+      ]
+    },
+    {
+      "path": "outputs/concrete-stairs-real-hoodie-1/primary-real-hoodie.jpeg",
+      "sha256": "12b2d81f2192521324c03ab28a55e66cd4beab2058232752e98f3c261f7a4e8c",
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "path": "outputs/concrete-stairs-real-hoodie-1/supporting-four-real-photos.jpg",
+      "sha256": "9c22594550aa7c9d011e10f69e0fdf9a1e040e021d3eafcb4ddccead6689fdbd",
+      "size": [
+        1200,
+        1660
+      ]
+    },
+    {
+      "path": "outputs/concrete-stairs-real-hoodie-1/real-hoodie-scale-blueprint.jpg",
+      "sha256": "2885190fbf4befd573edab8186cdc787b9d69f6364f5e41e6854697e4b1ea156",
+      "size": [
+        1600,
+        1150
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "HEAD_CAMERA_PLAN_PREPARED_PORTRAIT_SOURCE_CLARIFICATION_PENDING",
+  "user_feedback": "Upward/side face likeness rejected. Keep same hands/hood gesture, head and gaze toward camera, use all user portraits for likeness.",
+  "required_change": "Coherent camera-facing head/face/gaze/neck; no pupil-only shift, face paste, beautification or hybrid averaging.",
+  "fixed": "Current hands/hood grip, sleeves/body/outfit/legs/boots and original-preserved scene outside reviewed head boundary.",
+  "preservation_master": {
+    "path": "outputs/concrete-stairs-upward-1/staircase-hood-upward-delivery.png",
+    "sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "role": "Local retained-pixel master only, rejected head not an identity/generation-base authority."
+  },
+  "blueprint": "outputs/concrete-stairs-camera-facing-plan/camera-facing-blueprint.png",
+  "head_placement_guide": "outputs/concrete-stairs-camera-facing-plan/head-placement-guide.png",
+  "available_portraits": [
+    {
+      "path": "images/front-neutral.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+      "provenance": "Generated portrait/sheet; not an original camera photograph.",
+      "role_if_user_selects_existing": "Neutral frontal primary; smile/profile consistency support; original sheet centers superseded by fixed sheet."
+    },
+    {
+      "path": "images/front-smile.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "f1523ffe155e28885e269d129dd08e0fa9c17efb553968fc1073701900eb915f",
+      "provenance": "Generated portrait/sheet; not an original camera photograph.",
+      "role_if_user_selects_existing": "Neutral frontal primary; smile/profile consistency support; original sheet centers superseded by fixed sheet."
+    },
+    {
+      "path": "images/sheet-fixed.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05",
+      "provenance": "Generated portrait/sheet; not an original camera photograph.",
+      "role_if_user_selects_existing": "Neutral frontal primary; smile/profile consistency support; original sheet centers superseded by fixed sheet."
+    },
+    {
+      "path": "images/sheet-original.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "9b1fc9d0465e587ebe2f25595038d27a5430a732fa25bc52459f45384f86a255",
+      "provenance": "Generated portrait/sheet; not an original camera photograph.",
+      "role_if_user_selects_existing": "Neutral frontal primary; smile/profile consistency support; original sheet centers superseded by fixed sheet."
+    }
+  ],
+  "real_identity_frames_manifest": "reviews/identity-video-5-inputs.json",
+  "real_identity_frames_local_present": false,
+  "historical_real_archive": "C:/Users/redio/Pictures/5.zip",
+  "portrait_source_question": "Original camera photos/video frames vs existing generated GitHub portraits/sheet; asked asynchronously, answer pending.",
+  "generation_calls_this_correction": 0,
+  "no_rejected_generated_face_as_identity_reference": true,
+  "hands_unchanged_until_authorized_head_patch": true,
+  "myaiself": [
+    "Objection: blending every portrait equally can mix inconsistent generated identities; frontal eye contact requires head/neck reorientation, not pupil movement alone. Original real-photo frames are absent locally.",
+    "Correction: inspect all supplied originals, prioritize a clear relaxed frontal photo, use other views to cross-check identity; generate head from chosen identity source and original scene/lighting/head-slot guide, retain hands/body/scene pixels outside head boundary.",
+    "WAITING on portrait-source clarification; no new head generation yet. Existing GitHub portraits are available if that is what the user means."
+  ]
+}

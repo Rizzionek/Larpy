@@ -1,0 +1,12 @@
+{
+  "status": "USER_REJECTED_HEAD_BODY_SCALE_AND_LIKENESS",
+  "generation_calls": 1,
+  "native": "outputs/concrete-stairs-hood-start-1/candidate-native.png",
+  "native_sha256": "cdc159274201466089683d1dc3bc3a68269ca365f121565d91663f101966f837",
+  "temporary_composites_not_deliverables": [
+    "outputs/concrete-stairs-hood-start-1/assembly-review.png",
+    "outputs/concrete-stairs-hood-start-1/staircase-hood-start-review.png"
+  ],
+  "visual_issues": "Coarse wall transfer in first local assembly; cap/puffer remnants in second local assembly; neither accepted or final. User then supplied five real photos and rejected head scale. Do not continue this candidate.",
+  "automatic_retries": 0
+}

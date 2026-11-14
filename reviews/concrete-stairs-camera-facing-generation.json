@@ -1,0 +1,52 @@
+{
+  "status": "USER_REJECTED_OVERSIZED_PORTRAIT_LIKE_HEAD",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "native_output": "/workspace/generated_images/exec-6bfa39f5-1435-46e8-8195-d795fe6841ae.png",
+  "native_dimensions": [
+    1086,
+    1448
+  ],
+  "native_sha256": "920b7eb167900513c68ea5d45bfb027f9fd513209a5a0fc0e3ebabec5d1da836",
+  "candidate_sha256": "d57254806409c37f5cece60d66fdbcb4cc493f060a74dd802989361b91f2a00f",
+  "candidate_preparation": "Uniform candidate-only Lanczos resampling to original 736x981 working canvas. Retained master untouched.",
+  "prompt": "prompts/concrete-stairs-camera-facing-used.txt",
+  "prompt_sha256": "9359671348b71f38193993d480534bd7d2872fe1d2331b40ac835f184b24dba7",
+  "inputs": "reviews/concrete-stairs-camera-facing-inputs.json",
+  "chosen_identity_references": [
+    "images/front-neutral.png",
+    "images/sheet-original.png"
+  ],
+  "rejected_head_masked_before_model": true,
+  "other_generated_identities_used": false,
+  "initial_preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 713168,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 8846,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "edited_sha256": "3dcd5baeda1993cd9f63b00bfbb20498a0191a5ff8dd3683e0720344e9ea87c3",
+    "boundary_sha256": "3d44fe9f07db5b327d9d214e884c3d1822cf7ac2f0a1267464e2888361a07f6f",
+    "inputs_unchanged": true,
+    "candidate_sha256": "d57254806409c37f5cece60d66fdbcb4cc493f060a74dd802989361b91f2a00f",
+    "blend_sha256": "6212e7c02b4c5e23381ad7dc4942f2894c861b6cea1538cf85c5fee35858c88d",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "superseded_by": "Current requested hood-start gesture and focused likeness/expression attempt"
+}

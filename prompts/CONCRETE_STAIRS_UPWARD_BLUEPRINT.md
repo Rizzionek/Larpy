@@ -1,5 +1,7 @@
 # Concrete staircase — both hands at hood, modest upward gaze
 
+Execution update: replacement here.zip file_00000000e21c81f4a883c38818d3aa5b supplied the CORRECT 736 × 981 RGB PNG as an extensionless member named here. Original saved at outputs/concrete-stairs-upward-1/original.png, SHA-256 12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e. Wrong earlier ornate-stair ZIP remains excluded. Source-based boundary/guide and no-change dry run now prepared; blocker resolved. The missing-input text below is historical. Current records: reviews/concrete-stairs-correct-zip.json and reviews/concrete-stairs-upward-inputs.json; actual prompt concrete-stairs-upward-used.txt.
+
 Latest user feedback rejects the generated phone pose: constant downward gaze/phone use is the problem. The user requests a new approach with both hands on the hoodie cap/hood, looking slightly upward toward the sky, using their attached forward-looking hood-holding portrait as a GESTURE reference. Interpret cap as the brown hood, not a baseball cap. No new phone; previous white iPhone requirement is superseded.
 
 ## Proposed scene and pose

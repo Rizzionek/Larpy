@@ -1,0 +1,96 @@
+{
+  "status": "BLUEPRINT_GUIDES_AND_SOURCE_DRY_RUN_INSPECTED_READY",
+  "latest_user_feedback": "Frontal face too large/egg-like, portrait replica and poor body integration. Phone version looks better. Rebuild adaptable user appearance, same hood-holding gesture, camera gaze retained unless naturally small yaw.",
+  "method_change": "Abandon tight face-only fill and fixed hood/head aperture; synthesize a coherent head/neck/hood/shoulder upper body from original scene, selected identity refs, and body-scale gesture/proportion guides. No manual shrink/paste of rejected face.",
+  "source": {
+    "path": "outputs/concrete-stairs-upward-1/original.png",
+    "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB"
+  },
+  "identity_references": [
+    "images/front-neutral.png",
+    "images/sheet-original.png"
+  ],
+  "identity_roles": "Appearance evidence only; adapt to scene projection/scale/light, do not replicate studio portrait composition. User selected these 2 explicitly.",
+  "phone_baseline_role": "User-preferred integration/scale only; face and device hidden before model, no phone in output.",
+  "gesture_guide_role": "Hands-at-hood layout only; previous upward face hidden before model. Hand position/gesture retained semantically; upper-body/hood may adjust coherently rather than pixel-locking an incompatible opening.",
+  "estimated_native_pixel_landmarks": {
+    "phone_bare_head_xyxy": [
+      500,
+      433,
+      595,
+      555
+    ],
+    "rejected_front_bare_head_approx_xyxy": [
+      516,
+      377,
+      622,
+      516
+    ],
+    "proposed_camera_bare_head_target_xyxy": [
+      522,
+      392,
+      617,
+      514
+    ],
+    "target_bare_head_width_height": [
+      95,
+      122
+    ],
+    "note": "Manual approximate image-space estimates, not physical anthropometry. Front/downward projections differ; use body fit/neck/hood and full-frame review, not ratios alone."
+  },
+  "guide": "outputs/concrete-stairs-adapted-1/proportion-and-gesture-guide.jpg",
+  "guide_sha256": "15126f87345c46044fc390a0b10dc1a8b7f5f9346771ae0515be564ef5faad9b",
+  "blueprint": "outputs/concrete-stairs-adapted-1/source-blueprint.png",
+  "generation_calls": 0,
+  "automatic_retries": 0,
+  "unmasked_failed_face_used": false,
+  "seated_image_changed": false,
+  "myaiself": [
+    "Objection: the last method filled a fixed portrait-shaped opening and pixel-locked incompatible hood/hand transitions. Shrinking only the face would leave the wrong neck/hood relationship; equal portrait copying is not scene adaptation.",
+    "Correction: use original scene/body camera, phone-version scale/light baseline, two selected identity references as feature evidence; rebuild head/neck/hood/shoulders together with the same hand gesture and natural camera gaze, then preserve source environment locally.",
+    "READY for one explicitly requested fresh attempt. Judge full-frame head/body/neck balance before close-up likeness, then inspect references and actual pixels."
+  ],
+  "proposed_protected_pixels": 571874,
+  "preflight": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 571874,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "edited_sha256": "d66fbbc50467088f5eb12ddbef9252e83b974b873b349193c65b75e50430a3a3",
+    "boundary_sha256": "58bda8b1b39ec6dcf5daa72f9e26d5888cbed468172911da94373b65ab08cff9",
+    "inputs_unchanged": true,
+    "candidate_sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "blend_sha256": "6bda56eaddde6773e9a5166ce6e165522f98e46b8d2319a0ef6521dfa0b4d494",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "actual_prompt": "prompts/concrete-stairs-adapted-used.txt",
+  "prompt_sha256": "00214180229f8b15eccba891ff8d88d9759f1d2915161cc753ab172ceb98a60e",
+  "model_reference_paths": [
+    "outputs/concrete-stairs-upward-1/original.png",
+    "outputs/concrete-stairs-adapted-1/proportion-and-gesture-guide.jpg",
+    "images/front-neutral.png",
+    "images/sheet-original.png"
+  ]
+}

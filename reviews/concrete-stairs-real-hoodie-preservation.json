@@ -1,0 +1,26 @@
+{
+  "preservation_pass": true,
+  "dimensions": [
+    736,
+    981
+  ],
+  "protected_pixels": 638415,
+  "outside_changed_pixels": 0,
+  "inside_changed_pixels": 59148,
+  "visual_acceptance": "NOT_EVALUATED",
+  "mode": "RGB",
+  "master_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+  "edited_sha256": "b2d1d1101b8ff64c7fe0daa8dc1932dcbc18e9f2cf69c009aed4f41aa6802488",
+  "boundary_sha256": "9ab22e9801b009ace60754ebde673a235ab95b4e095d641bddfdb0f966856281",
+  "final_output": "outputs/concrete-stairs-real-hoodie-1/staircase-real-hoodie-final.png",
+  "lower_body_from_y600_unchanged": true,
+  "lower_body_from_y600_pixels": 280416,
+  "protected_original_scene_union_pixels": 573075,
+  "outside_union_changed_from_original": 0,
+  "visible_original_right_rail_pixels": 7203,
+  "visible_original_right_rail_changed": 0,
+  "head_region_candidate_pixels_unchanged_after_uniform_crop_resize": true,
+  "no_separate_face_resize_retouch": true,
+  "real_source_files_unchanged": true,
+  "source_original_unchanged": true
+}

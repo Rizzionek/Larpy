@@ -1,0 +1,81 @@
+{
+  "status": "UPPER_CROP_IDENTITY_AND_BEGIN_DONNING_HOOD_PREFLIGHT_READY",
+  "latest_feedback": "User accepts improved head/body proportions but rejects likeness/expression. Wants beginning to put hood on, as attached gesture; focus face using chosen portrait.",
+  "source": {
+    "path": "outputs/concrete-stairs-upward-1/original.png",
+    "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "dimensions": [
+      736,
+      981
+    ]
+  },
+  "generation_base_crop": {
+    "path": "outputs/concrete-stairs-hood-start-1/original-upper-square.png",
+    "origin": [
+      180,
+      200
+    ],
+    "dimensions": [
+      400,
+      400
+    ],
+    "role": "Fresh original scene crop only; original puffer wearer is not user identity."
+  },
+  "retained_full_frame_master": {
+    "path": "outputs/concrete-stairs-adapted-1/staircase-adapted-review.png",
+    "sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+    "role": "Local preservation of accepted lower body/scale only; failed face/closed hood omitted from model guides and never model edit base."
+  },
+  "identity_refs": [
+    "images/front-neutral.png",
+    "images/sheet-original.png"
+  ],
+  "identity_role": "Neutral portrait PRIMARY likeness/expression; sheet supporting anatomy/hair. User explicitly selected these two.",
+  "facial_observations": [
+    "Relaxed full brows/gentle arch, no contracted brow.",
+    "Natural dark brown eyes and eyelid opening, no narrow fashion squint.",
+    "Natural nose width/rounded tip, no sharpened generic nose.",
+    "Relaxed fuller lips/soft cheeks, no tight pout or chiselled angular jaw.",
+    "Sparse moustache/chin hair, short natural curls."
+  ],
+  "hood_state": "Mid-action beginning to put on: held behind back/sides of head, crown/forehead fully uncovered; hands lift side edges from behind ears/neck. Supersedes already-UP hood for this image only.",
+  "scale_constraint": "Retain user-accepted adapted head/body proportions, approx bare head 61x86 pixels in 400-square source crop. Larger native gen crop resolves ~200px head then maps back uniformly; no pasted or artificially enlarged final face.",
+  "new_gesture_reference": "Latest inline black-hood close-up, gesture only; not model face, earring, expression or black garment color.",
+  "blueprint": "outputs/concrete-stairs-hood-start-1/source-blueprint.png",
+  "combined_guide": "outputs/concrete-stairs-hood-start-1/identity-scale-and-blueprint.jpg",
+  "guide_sha256": "0ed89b86f810c50f2afc7a58861ea269aad40a53e72384f2442a3e77fe7986a0",
+  "reference_route": "num_last_images_to_include=3 after emitting combined guide, then clean original upper square; latest user gesture G + guide B + square original C. No other photos emitted before call.",
+  "preflight_no_change": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 638415,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+    "edited_sha256": "77f12e364e3fa222fda73826a75fc4971c2f7595e66e1eba5ba724f8f3ecf0e5",
+    "boundary_sha256": "9ab22e9801b009ace60754ebde673a235ab95b4e095d641bddfdb0f966856281",
+    "inputs_unchanged": true,
+    "candidate_sha256": "4b8e646eacc9341a2de1bb58a6cc505110a4e0e7dde311ec727630cc8b992713",
+    "blend_sha256": "216ec3ffce6a5c8913075790e7e036c1831d4f1b3efa0abae04b7a742c12c4ea",
+    "candidate_origin": [
+      180,
+      200
+    ],
+    "candidate_size": [
+      400,
+      400
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "generation_calls": 0,
+  "automatic_retries": 0,
+  "failed_unmasked_head_used_as_identity_or_base": false,
+  "seated_image_changed": false
+}

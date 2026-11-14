@@ -1,0 +1,22 @@
+{
+  "archive": "/workspace/attachments/28b82e14-e368-4b61-98f2-cf72613e01f2/here.zip",
+  "upload_file_id": "file_00000000e21c81f4a883c38818d3aa5b",
+  "sha256": "282fa8f74d72460e236262d65e2bf62c7974a7dd900e7ec5dd20f5c7d1577659",
+  "entries": [
+    {
+      "name": "here",
+      "bytes": 783667,
+      "path": "/workspace/attachments/28b82e14-e368-4b61-98f2-cf72613e01f2/here/source.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "dimensions": [
+        736,
+        981
+      ],
+      "exif_orientation": 1,
+      "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e"
+    }
+  ],
+  "instruction_documents": false,
+  "extensionless_member_detected_by_content": true
+}

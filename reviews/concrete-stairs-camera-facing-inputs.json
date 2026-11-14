@@ -1,0 +1,90 @@
+{
+  "status": "USER_SELECTED_TWO_REFERENCES_READY_FOR_FRESH_HEAD_GENERATION",
+  "user_selected_references": [
+    {
+      "path": "images/front-neutral.png",
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+      "role": "PRIMARY likeness, relaxed frontal face/expression, dark brown eyes, short curly hair, facial hair. Explicitly selected by user current message these 2."
+    },
+    {
+      "path": "images/sheet-original.png",
+      "sha256": "9b1fc9d0465e587ebe2f25595038d27a5430a732fa25bc52459f45384f86a255",
+      "role": "SECONDARY multi-view anatomy/hair/facial-hair support. User selected this ORIGINAL sheet, not fixed sheet or standalone smile."
+    }
+  ],
+  "provenance_note": "Both selected assets are generated representations, not original camera photos. User explicitly chose them after source clarification; proceed without asking for other images. Historical real 5.zip frames remain unavailable and are not claimed used.",
+  "current_target": "Same hands holding hood, same body/outfit/feet and scene; head and gaze directly toward lens, neutral calm expression.",
+  "preservation_master": {
+    "path": "outputs/concrete-stairs-upward-1/staircase-hood-upward-delivery.png",
+    "sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "role": "Immutable retained pixels outside head only; not supplied as an unmasked failed identity/model base."
+  },
+  "original_scene_support": {
+    "path": "outputs/concrete-stairs-upward-1/original.png",
+    "sha256": "12bdca9bb497448a250cd7ffbc693c8f9af3d83332ceb073a168c814f986012e",
+    "role": "Photographic lighting/scene original; original person not identity/pose authority for new head."
+  },
+  "placement_guide": "outputs/concrete-stairs-camera-facing-1/head-placement-guide.png",
+  "guide_sha256": "99f45cc87d3cb42e7686a5ec19b8d728d268bd38a2da5af68a5a71eac53c1227",
+  "old_head_masked_before_model": true,
+  "proposed_head_boundary": "outputs/concrete-stairs-camera-facing-1/head-boundary-proposed.png",
+  "proposed_allowed_pixels": 8848,
+  "proposed_protected_pixels": 713168,
+  "protected_hand_rectangles_xyxy_exclusive": [
+    [
+      314,
+      266,
+      355,
+      312
+    ],
+    [
+      424,
+      270,
+      463,
+      320
+    ]
+  ],
+  "preflight_no_change": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 713168,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "edited_sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "boundary_sha256": "3d44fe9f07db5b327d9d214e884c3d1822cf7ac2f0a1267464e2888361a07f6f",
+    "inputs_unchanged": true,
+    "candidate_sha256": "54cc0f04c74d5a610db0e24821e02abb98e317ac5e72924130dc2d7cd687dbc4",
+    "blend_sha256": "6212e7c02b4c5e23381ad7dc4942f2894c861b6cea1538cf85c5fee35858c88d",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "generation_calls": 0,
+  "other_generated_portraits_used_as_identity": false,
+  "model_input_plan": [
+    "outputs/concrete-stairs-camera-facing-1/head-placement-guide.png",
+    "images/front-neutral.png",
+    "images/sheet-original.png",
+    "outputs/concrete-stairs-upward-1/original.png",
+    "outputs/concrete-stairs-camera-facing-1/head-context.png"
+  ],
+  "myaiself": [
+    "Objection: averaging references or keeping upward head geometry while moving pupils would repeat the likeness/gaze error. Changing the head must preserve the selected hand grips.",
+    "Correction: primary neutral close-up, secondary selected sheet, rejected head hidden in context guide; generate coherent camera-facing head/neck and assemble only within head/inner-hood boundary with exact hand/body exterior preservation.",
+    "READY for the user-requested head correction with explicitly selected two references; no extra photo request needed."
+  ]
+}
