@@ -1,0 +1,70 @@
+{
+  "status": "FAILED_UNDONE_USER_STOPPED",
+  "master": "outputs/concrete-stairs-real-hoodie-1/staircase-real-hoodie-final.png",
+  "master_sha256": "b2d1d1101b8ff64c7fe0daa8dc1932dcbc18e9f2cf69c009aed4f41aa6802488",
+  "master_dimensions": [
+    736,
+    981
+  ],
+  "user_acceptance": "User said We will use this; keep face as is. This accepted result is explicitly authorized as local edit base.",
+  "scope": [
+    "Hood fully down, bulk gathered low behind neck/upper back, tiny held side edges",
+    "Natural dark brown iris / black pupil without glow, same eye outline/gaze",
+    "Short realistic recent WhatsApp haircut within current hair outline"
+  ],
+  "face_shape_expression_scale_change_authorized": false,
+  "hands_pose_change_authorized": false,
+  "crop_origin": [
+    240,
+    220
+  ],
+  "crop_size": [
+    280,
+    280
+  ],
+  "reference_roles": {
+    "accepted_crop": "Only photographic base and pose/face/camera authority",
+    "primary_real_photo": "Latest actual hair/iris appearance only, no new face/expression",
+    "other_four_real_photos": "Supporting current hair/eye appearance only",
+    "blueprint": "Disjoint permitted areas, not visual content"
+  },
+  "boundary_pixels": {
+    "hair": 645,
+    "iris_pupil": 78,
+    "hood": 4398,
+    "total": 5121
+  },
+  "preflight": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 716895,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "b2d1d1101b8ff64c7fe0daa8dc1932dcbc18e9f2cf69c009aed4f41aa6802488",
+    "edited_sha256": "b2d1d1101b8ff64c7fe0daa8dc1932dcbc18e9f2cf69c009aed4f41aa6802488",
+    "boundary_sha256": "6979acd26a888dc300ba5d61e4f4b4b1f2f3f1877e5ca64ef1bfc8fe35e31f74",
+    "inputs_unchanged": true,
+    "candidate_sha256": "852381686d1c56bb66d499e2cc0ae04662973c33df4865f90a564903f3dca2a4",
+    "blend_sha256": "fc0c2b8fdcb563ee2a6947321676b72763b20b24431d2326d18ef6aa0f979540",
+    "candidate_origin": [
+      240,
+      220
+    ],
+    "candidate_size": [
+      280,
+      280
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "new_media_in_git": false,
+  "execution_authorized_now": false
+}

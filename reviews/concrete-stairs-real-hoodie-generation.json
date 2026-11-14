@@ -1,5 +1,5 @@
 {
-  "status": "READY_FOR_USER_LIKENESS_AND_PROPORTION_REVIEW",
+  "status": "USER_SELECTED_BASE_FOR_LOCAL_FINISHING",
   "generation_calls": 1,
   "automatic_retries": 0,
   "native": "outputs/concrete-stairs-real-hoodie-1/candidate-native.png",
@@ -41,5 +41,6 @@
     "note": "Image model does not enforce numerical boxes. Observed face/head is reduced from prior ~61x90 bare-head output but does not meet the planned envelope exactly. Proportion acceptance remains with user; no claim of calibrated height or exact anatomical ratio."
   },
   "source_photos_or_output_in_git": false,
-  "seated_image_changed": false
+  "seated_image_changed": false,
+  "user_assessment": "We will use this. Keep face as is; only hood down, iris/pupil and current haircut finishing requested."
 }

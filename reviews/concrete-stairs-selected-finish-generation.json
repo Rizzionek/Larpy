@@ -1,0 +1,16 @@
+{
+  "status": "FAILED_UNDONE_USER_STOPPED_NO_FINAL_DELIVERABLE",
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "native_local_only": "outputs/concrete-stairs-selected-finish-1/candidate-native.png",
+  "native_sha256": "8d3fed8125f365f1b7a84a9921682f05a23bbbd3e262b177bee9550894cd0b9c",
+  "generated_image_publication_authorized": false,
+  "bounded_final_created": false,
+  "bounded_final_verified": false,
+  "approved_result": false,
+  "user_verdict": "User explicitly declared the last task undone/failed and stopped image work. No further assembly or generation after stop.",
+  "selected_pre_edit_base": "outputs/concrete-stairs-adapted-1/candidate-native.png",
+  "prompt_historical_only": "prompts/concrete-stairs-selected-finish-used.txt",
+  "input_record": "reviews/concrete-stairs-selected-finish-inputs.json",
+  "next_action": "Read-only fork handoff; summarize unfinished task, wait for fresh user direction. Do not execute this historical prompt."
+}

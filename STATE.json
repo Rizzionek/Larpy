@@ -1,5 +1,5 @@
 {
-  "current_task": "REAL_HOODIE_CORRECTION_GENERATED_ONCE; final full-frame ready for user likeness/proportion review, preservation checks pass, exact planned head envelope not met.",
+  "current_task": "FAILED_AND_UNDONE_USER_STOPPED — text-only save; next fork must read handoff and wait, no automatic image/workflow execution.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/concrete-stairs-upward-1/original.png",
@@ -19,7 +19,7 @@
         4,
         5
       ],
-      "role": "Five new actual user photographs; current identity authority, generated sheets/portraits superseded for this task."
+      "role": "Historical real-photo identity authority for prior real-hoodie generation. For final selected-face finishing: hair/eye appearance ONLY; selected attached face must stay unchanged."
     },
     "angle_reference": null,
     "variant_1_boundary": {
@@ -756,6 +756,17 @@
       "preservation": "reviews/concrete-stairs-real-hoodie-preservation.json",
       "user_acceptance": "PENDING",
       "exact_planned_head_budget_met": false
+    },
+    "accepted_local_finishing_master": {
+      "path": "outputs/concrete-stairs-adapted-1/candidate-native.png",
+      "match": "Visually matches latest inline attachment",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "record": "reviews/concrete-stairs-selected-finish-inputs.json",
+      "role": "Latest selected face/pose/scale master; replaces previous current real-hoodie finishing base.",
+      "status": "LATEST_USER_SELECTED_PRE_EDIT_BASE_ONLY; LAST_FINISHING_TASK_FAILED_UNDONE"
     }
   },
   "approved_changes": {
@@ -773,7 +784,7 @@
     },
     "image_publication": "Explicit user authorization on 2026-11-14 for images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png only."
   },
-  "latest_verdict": "READY_FOR_USER_LIKENESS_AND_PROPORTION_REVIEW; no claimed exact identity/size or undetectability.",
+  "latest_verdict": "USER_DECLARED_LAST_TASK_FAILED_AND_UNDONE; NO_APPROVED_FINISHING_OUTPUT",
   "permissions": {
     "local_project_setup": true,
     "private_text_code_publication_to": "https://github.com/Rizzionek/Larpy",
@@ -782,7 +793,7 @@
       "C:/Users/redio/Downloads"
     ],
     "selected_skills_with_documented_adaptations": true,
-    "image_generation": true,
+    "image_generation": false,
     "reference_transmission": true,
     "personal_image_binaries_in_git": true,
     "additional_agents": false,
@@ -791,13 +802,13 @@
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "User-requested face/head scale/likeness correction using newly supplied five actual hoodie photographs; natural flattering expression/asymmetry.",
+      "current_request": "Latest reattached native front-facing version, keep face, hood fully down, realistic short hair and non-glowing iris/pupil.",
       "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
       "new_generation_base_is_original_only": true,
       "failed_image_used_as_generation_base": false,
-      "second_image_generation_authorized_now": true,
+      "second_image_generation_authorized_now": false,
       "second_image_unchanged": false,
       "blueprint_before_alteration": true,
       "published_image_allowlist": [
@@ -808,7 +819,7 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": null,
+      "execution_blocker": "USER_STOP_AND_READ_ONLY_FORK_INSTRUCTION; requires fresh user direction, not missing-input permission.",
       "timberland_replacement_generation_calls": 1,
       "retained_face_clothing_reused_as_local_pixels": true,
       "second_stage_generation_calls": 1,
@@ -820,7 +831,10 @@
       "real_hoodie_generation_calls": 1,
       "camera_facing_generation_calls": 1,
       "adapted_generation_calls": 1,
-      "current_request_status": "COMPLETED_ONE_GENERATION_PENDING_USER_REVIEW"
+      "current_request_status": "FAILED_UNDONE_USER_STOPPED",
+      "hood_eye_hair_generation_calls": 1,
+      "selected_finish_generation_calls": 1,
+      "final_approved_finishing_output": null
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -839,9 +853,12 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload.",
     "external_research_scope": "User-requested public location research/Pinterest references parked; official Apple phone reference consulted for current requested device. No personal-image uploads to research sites/private saved-Pin access.",
-    "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations."
+    "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations.",
+    "image_generation_historically_authorized": true,
+    "image_editing_authorized_now": false,
+    "new_task_generated_media_publication": false
   },
-  "next_action": "Present full staircase-real-hoodie-final.png; use user feedback next, no automatic generation. Actual five photos available, no missing-input/permission question. Seated issue remains unspecified.",
+  "next_action": "Read CONTINUE.md live sections and STATE.json, summarize goal/last unfinished task/exact selected base, then wait for fresh user direction. NO imagegen, agents, Graphify/Understand, research/install or broad analysis automatically.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -936,7 +953,8 @@
       "request_summary": "It does fix issue but face/expression inaccurate; show beginning to put hood on, matching current gesture reference; focus portrait details.",
       "resolution": "Fresh original 400-square upper-body crop and detailed primary-portrait analysis prepared; generation not yet called."
     },
-    "2026-11-14: last face width rejected; five actual hoodie photos supplied in WhatsApp ZIP; use coherent smaller head/body scale, handsome relaxed expression and natural asymmetry."
+    "2026-11-14: last face width rejected; five actual hoodie photos supplied in WhatsApp ZIP; use coherent smaller head/body scale, handsome relaxed expression and natural asymmetry.",
+    "2026-11-14 FINAL: Last task failed/undone; stop image work, save text to GitHub without last-task generated images; fork must read continuous file and wait, no costly automatic execution. User will use Astral GPT-6."
   ],
   "durable_scene_edit_rule": {
     "projection_authority": "Original scene photo",
@@ -981,5 +999,46 @@
     "image": "outputs/lounge-timberland-1/cafe-timberland-final.png",
     "unchanged_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
     "no_repair_executed": true
+  },
+  "fork_startup_guard": {
+    "mode": "READ_ONLY_THEN_WAIT",
+    "source": "Explicit latest user instruction; user plans Astral GPT-6 in new chat",
+    "read_first": [
+      "CONTINUE.md live sections 1-5 and FINAL GATE",
+      "STATE.json current_task/latest_verdict/next_action/fork_startup_guard"
+    ],
+    "response": "State last task is failed/undone, identify selected attached face/master and limited unfinished changes; wait for user.",
+    "prohibited_until_fresh_user_direction": [
+      "image generation/editing/compositing",
+      "running historical prompts/blueprints",
+      "agents or model spawning",
+      "Graphify/Understand or archived skill workflows",
+      "broad repo/file analysis, research or installs",
+      "new generated-image publication"
+    ],
+    "historical_authorization_not_auto_resume": true,
+    "do_not_read_long_skill_archive_on_startup": true
+  },
+  "unfinished_task": {
+    "status": "FAILED_UNDONE",
+    "base": "outputs/concrete-stairs-adapted-1/candidate-native.png",
+    "base_sha256": "aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3",
+    "base_size": [
+      1086,
+      1448
+    ],
+    "changes": [
+      "hood fully down behind neck/upper back, crown uncovered",
+      "natural dark iris/pupil, no glow",
+      "realistic short hair using latest WhatsApp references"
+    ],
+    "preserve": [
+      "selected face/geometry/expression/gaze/head-body scale",
+      "hands/pose",
+      "brown hoodie/black wide denim/wheat boots",
+      "scene/lighting/textures outside allowed edits"
+    ],
+    "last_task_approved_output": null,
+    "summary_record": "reviews/FAILED_LAST_TASK_FORK_HANDOFF.md"
   }
 }

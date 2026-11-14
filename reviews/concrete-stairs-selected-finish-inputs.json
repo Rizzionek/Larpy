@@ -1,0 +1,60 @@
+{
+  "status": "FAILED_UNDONE_USER_STOPPED",
+  "master": "outputs/concrete-stairs-adapted-1/candidate-native.png",
+  "sha256": "aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3",
+  "size": [
+    1086,
+    1448
+  ],
+  "match": "Visually identical local native file to latest inline user attachment. No byte hash of inline attachment available; no byte-identity claim.",
+  "user_direction": "Use THIS attached front-facing closed-hood version, keep its face; hood down, realistic non-glowing iris/pupil, latest WhatsApp short haircut.",
+  "supersedes_base": "outputs/concrete-stairs-real-hoodie-1/staircase-real-hoodie-final.png",
+  "crop_origin": [
+    350,
+    340
+  ],
+  "crop_size": [
+    420,
+    420
+  ],
+  "protected": "Accepted face geometry/expression/head scale, brows/nose/mouth/lids/ears/neck/hands and scene; only iris/pupil eye interiors excepted.",
+  "masks": {
+    "hair": 1910,
+    "iris_pupil": 102,
+    "hood": 10630,
+    "union": 12642
+  },
+  "preflight": {
+    "preservation_pass": true,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "protected_pixels": 1559886,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 0,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3",
+    "edited_sha256": "61000fe2f7d9001e1ca216a6b9d7c5c13dd93095965266cf10c2bc51d4aae3cc",
+    "boundary_sha256": "a178c6b8c9526c8d36ffea14745ca4fddf7aa60c8c45711a96f7a1332296f277",
+    "inputs_unchanged": true,
+    "candidate_sha256": "59ecf1814f1c185d03723f6b99b56ab91fc917c85f06043a685ca4082dbd8a95",
+    "blend_sha256": "3a9be07fa9c51805e8fbeba4aeb5a1cea6012e64b5c91cdd466e2ea5d22bbd18",
+    "candidate_origin": [
+      350,
+      340
+    ],
+    "candidate_size": [
+      420,
+      420
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "final_deliverable": null,
+  "user_verdict": "Consider this last task undone and yours failed. Save text to GitHub, exclude last-task generated images, fork new chat in read-only mode."
+}

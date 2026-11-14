@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_FINISHING_BRANCH_SUPERSEDED_THEN_USER_STOPPED",
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "native": "outputs/concrete-stairs-hood-eye-hair-1/candidate-native.png",
+  "intermediate": "outputs/concrete-stairs-hood-eye-hair-1/finishing-refined-review.png",
+  "deliverable": false,
+  "reason": "User reattached the older adapted native version and explicitly selected its different frontal face. Do not present the real-hoodie finishing intermediate as final or keep altering it.",
+  "approved_result": false,
+  "next_action": "Do not use any intermediate as new base/output; read-only fork hold."
+}
