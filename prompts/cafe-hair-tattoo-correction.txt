@@ -1,0 +1,20 @@
+Edit Reference 1, the CLEAN full café photograph from the user's preferred generated version. Make ONLY the following three corrections: match the user's shorter reference hairstyle, remove the visible tattoos, and remove the earring. Keep the existing face and its rightward projection unchanged.
+
+REFERENCE ROLES
+1. Clean café photo, 1086 × 1448: exact edit/composition master. The user prefers this face, pose, outfit, framing and scene. It contains no red markup. Preserve all of those.
+2. Fixed six-view identity sheet: HAIR REFERENCE ONLY. Use the short, close-curled dark hair and restrained side taper shown across its views, adapted naturally to the café subject's existing head turn and tilt.
+3. Neutral standalone portrait: supporting HAIR/Hairline reference only. Do not transfer its frontal pose, face, gray studio background, lighting or shirt.
+
+HAIR CORRECTION
+Replace the current taller, bulky hairstyle with the user's shorter close-curled style from References 2–3: a lower, compact crown, short natural dark curls and neatly tapered sides, retaining believable scalp volume and a natural hairline. Do not shave the head, invent a new design or create an exaggerated sharp lineup.
+Fit the haircut to Reference 1's exact right-facing head, perspective and scale. Preserve the existing facial features, forehead proportions, eyebrows, eyes, nose, lips, jaw/chin, moustache and chin hair, expression and gaze.
+Where the smaller haircut reveals previously hidden background, restore only that immediate sliver of cream tiled wall, with the original straight grout lines and source lighting. No ghost outline of the old hair, duplicate grout, hard edge or halo.
+
+REMOVE TATTOOS AND EARRING
+Remove the short diagonal-line tattoo on the visible side of the neck below/behind the ear (approximately x=553,y=471), and all visible tattoo ink on the image-left wrist/back of the hand near the waist (approximately x=475,y=717). Replace the ink with natural unmarked skin matching the surrounding complexion, light, shadow and texture. Preserve real skin creases, veins and natural shadows. Keep wrist/hand shape, all fingers, gestures and sleeve/cuff pixels aligned with the master.
+Remove the small stud earring (approximately x=591,y=454) and restore a natural unpierced-looking earlobe. Keep the ear's shape, position and surrounding skin unchanged. Add no other jewelry.
+
+PRESERVE THE CHOSEN IMAGE
+Keep the already preferred face and the entire original head/body pose: image-right gaze, both hands at the waist, burgundy quarter-zip and white undershirt, black trousers, tan boots, booth, marble table/pedestal, floor, tiled wall, framing and camera distance. Do not change facial identity or expression, move the hands, recolor clothing, change the lighting, zoom/crop, enlarge the subject or rebuild the scene.
+Return ONE aligned complete café photo at the existing 1086 × 1448 composition, not a crop, portrait sheet, comparison or marked-up image. No circles or labels.
+A local bounded composite will copy only the hair/background integration, neck-tattoo, earring and wrist-tattoo regions onto the immutable clean master and preserve all other master pixels. This prompt alone does not enforce that boundary. Do not deliberately modify content outside these requested corrections.

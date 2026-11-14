@@ -1,0 +1,89 @@
+{
+  "date_utc": "2026-11-14",
+  "request": "your version is more likely the one i am going for just must edit the hair remove any tattoes and earring and the image will be perfect",
+  "reference_files_in_order": [
+    {
+      "path": "outputs/cafe-face-only-test-1/candidate.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce"
+    },
+    {
+      "path": "images/sheet-fixed.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05"
+    },
+    {
+      "path": "images/front-neutral.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831"
+    }
+  ],
+  "mask_and_blend": [
+    {
+      "path": "outputs/cafe-hair-tattoo-correction/boundary.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "L",
+      "sha256": "ad4c4cd19a3096f237c1e77d5c65abf4a5b31bb34159105330eedac7eaf143ba"
+    },
+    {
+      "path": "outputs/cafe-hair-tattoo-correction/blend.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "L",
+      "sha256": "f0feaefc7ee65a47be6cae99f9c77e7aa476196e36c1712b89e1dd4bbc0a46c6"
+    }
+  ],
+  "permitted_pixels": 22312,
+  "protected_pixels": 1550216,
+  "protected_face_feature_box_xyxy_exclusive": [
+    645,
+    397,
+    701,
+    492
+  ],
+  "preflight": "READY_FOR_ONE_USER_REQUESTED_CALL",
+  "dry_run": "outputs/cafe-hair-tattoo-correction/no-change-dry-run.json",
+  "actual_prompt": "prompts/cafe-hair-tattoo-correction.txt",
+  "publication": "Text/code evidence only; cafe source/candidate/output/diagnostics remain local and ignored.",
+  "execution_status": "ONE_REQUESTED_CALL_COMPLETED; final bounded composite ready for user review",
+  "mask_and_blend_final": [
+    {
+      "path": "outputs/cafe-hair-tattoo-correction/boundary-refined.png",
+      "sha256": "85a9df1ed950d11e65ad1ca534b8e5f823d5bbc65748a29eedd5e264d67abd31",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "L"
+    },
+    {
+      "path": "outputs/cafe-hair-tattoo-correction/blend-refined.png",
+      "sha256": "f38ed37bd5ac28cdc9d2927e79d957ae3c148ebb6d5cdb8a77d7efbe19ccf421",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "L"
+    }
+  ],
+  "final_permitted_pixels": 23829,
+  "final_protected_pixels": 1548699,
+  "refinement_record": "reviews/cafe-hair-tattoo-correction-generation.json"
+}

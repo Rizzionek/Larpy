@@ -1,0 +1,89 @@
+{
+  "date_utc": "2026-11-14",
+  "user_request": "your version is more likely the one i am going for just must edit the hair remove any tattoes and earring and the image will be perfect",
+  "user_feedback": "User prefers the generated caf\u00e9 face, pose and rendering; requests hair matching their portrait references plus tattoo and earring removal. This is a preference, not an independent likeness measurement.",
+  "master": "outputs/cafe-face-only-test-1/candidate.png",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "references_manifest": "reviews/cafe-hair-tattoo-correction-inputs.json",
+  "actual_prompt": "prompts/cafe-hair-tattoo-correction.txt",
+  "native_candidate": {
+    "path": "outputs/cafe-hair-tattoo-correction/candidate.png",
+    "sha256": "dddf5919ef48b154d43f7fcc66564c6bbf6b9d255ea410bfe0cb8f9533bf5186",
+    "dimensions": [
+      1086,
+      1448
+    ]
+  },
+  "initial_composite": {
+    "path": "outputs/cafe-hair-tattoo-correction/cafe-corrected.png",
+    "visual_verdict": "REJECTED: initial mask/blend left a sliver of old hair behind the head, despite numerical preservation passing.",
+    "preservation_record": "outputs/cafe-hair-tattoo-correction/preservation.json"
+  },
+  "deterministic_refinement": {
+    "reason": "Enclose all old hair with sufficient blending margin within the user-marked hair/background integration area. No further generation or changes to neck/earring/hand masks.",
+    "initial_permitted_pixels": 22312,
+    "final_permitted_pixels": 23829,
+    "additional_allowed_pixels": 1517,
+    "boundary": "outputs/cafe-hair-tattoo-correction/boundary-refined.png",
+    "blend": "outputs/cafe-hair-tattoo-correction/blend-refined.png",
+    "exact_source_dry_run": "outputs/cafe-hair-tattoo-correction/no-change-refined.json"
+  },
+  "output": {
+    "path": "outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png",
+    "sha256": "e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "method": "One requested image-tool candidate plus bounded local composite onto the user-preferred clean generated version; not an untouched native generation."
+  },
+  "preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "protected_pixels": 1548699,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 23624,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce",
+    "edited_sha256": "e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10",
+    "boundary_sha256": "85a9df1ed950d11e65ad1ca534b8e5f823d5bbc65748a29eedd5e264d67abd31",
+    "inputs_unchanged": true,
+    "candidate_sha256": "dddf5919ef48b154d43f7fcc66564c6bbf6b9d255ea410bfe0cb8f9533bf5186",
+    "blend_sha256": "f38ed37bd5ac28cdc9d2927e79d957ae3c148ebb6d5cdb8a77d7efbe19ccf421",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      1086,
+      1448
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "face_feature_box_xyxy_exclusive": [
+    645,
+    397,
+    701,
+    492
+  ],
+  "face_feature_box_changed_pixels": 0,
+  "inspection": {
+    "full_frame": true,
+    "native_head_and_hand": true,
+    "hair": "Shorter close-curled/tapered hairstyle follows the reference and existing head direction; initial old-hair remnant absent after refinement.",
+    "tattoos": "No visible neck or image-left wrist/hand ink remains in the inspected regions; ordinary skin shadows and anatomy retained.",
+    "earring": "Visible stud removed; earlobe remains naturally shaped.",
+    "visual_verdict": "No obvious critical seam, ghost hair, broken anatomy or displaced facial feature observed after final refinement; user aesthetic approval pending."
+  },
+  "comparison_limit": "Preservation is relative to the user-preferred 1086x1448 generated version, not retroactively to the unavailable original 736x981 JPG.",
+  "publication": "Cafe images and diagnostics remain local/ignored; only prompt, review and text/code state are versioned.",
+  "next_action": "Present the final composite and wait for user feedback. No automatic further generation."
+}

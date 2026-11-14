@@ -1,0 +1,29 @@
+{
+  "preservation_pass": true,
+  "dimensions": [
+    1086,
+    1448
+  ],
+  "protected_pixels": 1548699,
+  "outside_changed_pixels": 0,
+  "inside_changed_pixels": 23624,
+  "visual_acceptance": "NOT_EVALUATED",
+  "mode": "RGB",
+  "master_sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce",
+  "edited_sha256": "e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10",
+  "boundary_sha256": "85a9df1ed950d11e65ad1ca534b8e5f823d5bbc65748a29eedd5e264d67abd31",
+  "inputs_unchanged": true,
+  "candidate_sha256": "dddf5919ef48b154d43f7fcc66564c6bbf6b9d255ea410bfe0cb8f9533bf5186",
+  "blend_sha256": "f38ed37bd5ac28cdc9d2927e79d957ae3c148ebb6d5cdb8a77d7efbe19ccf421",
+  "candidate_origin": [
+    0,
+    0
+  ],
+  "candidate_size": [
+    1086,
+    1448
+  ],
+  "coordinate_convention": "decoded pixels; no EXIF transpose",
+  "color_matching": "NOT_EVALUATED; no implicit conversion",
+  "method": "integer masked channel blend; lossless PNG save and reopen"
+}

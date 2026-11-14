@@ -1,8 +1,10 @@
 # Larpy — Precise Personal Photo Editing
 
-Current result: **one café face-only visual test was generated** after the user's “now generate your own” instruction. The face follows the source's rightward view and the original outfit/pose remain visibly represented. The native output is 1086 × 1448; unchanged exterior pixels and original-size preservation were not verified because the source JPG bytes are unavailable locally. The candidate is not an accepted photographic master and stays ignored under outputs/cafe-face-only-test-1/.
+Current result: **the user-preferred café version has shorter reference hair, no visible neck/wrist tattoos, and no stud earring**. A bounded local composite retains the selected face/features and all 1,548,699 pixels outside the correction regions. The 1086 × 1448 PNG is ready for aesthetic review at ignored `outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png`. Preservation is relative to the chosen generated version; it does not retroactively verify the unavailable original café JPG.
 
-[Execution and output record](reviews/cafe-face-only-test-1.json) · [Designer/MYAISELF review](reviews/cafe-face-only-test-1-review.md) · [Actual used prompt](prompts/cafe-face-only-test-1-used.txt)
+[Correction prompt](prompts/cafe-hair-tattoo-correction.txt) · [Execution/refinement record](reviews/cafe-hair-tattoo-correction-generation.json) · [Preservation](reviews/cafe-hair-tattoo-correction-preservation.json) · [Designer/MYAISELF review](reviews/cafe-hair-tattoo-correction-review.md)
+
+Earlier face-only test preparation and sheet references:
 
 [Saved prompt](prompts/cafe-face-only-pose-test.txt) · [Attachment roles and limits](prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md) · [Reference manifest](reviews/cafe-face-only-prompt-test.json)
 
@@ -23,6 +25,6 @@ The original uploads retain their exact file bytes. The completed 1536 × 1024 s
 
 [CONTINUE.md](CONTINUE.md) carries the current task, latest requests, permissions, MYAISELF review and historical source requirements. [STATE.json](STATE.json) is its machine-readable companion. [Image notes](images/README.md) map the uploads; [verification](reviews/sheet-center-swap.json) records hashes, transforms and preservation checks; [review](reviews/sheet-center-swap-review.md) distinguishes source fidelity from real-world likeness.
 
-One café visual test has been executed; no bounded final composite or automatic retry has been performed. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
+One native café test and one later user-requested cosmetic correction have been executed. The correction uses bounded compositing; no automatic image-generation retry occurred. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
 
 Historical photographic requirements and earlier failed attempts remain in PROJECT_BRIEF.md, MYAISELF.md, prompts/ and reviews/. They do not override the live state in CONTINUE.md and STATE.json. The offline bounded compositor and its existing tests remain under src/.

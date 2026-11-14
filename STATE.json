@@ -1,5 +1,5 @@
 {
-  "current_task": "One user-requested café test generated; source-directed face at 1086x1448. Likeness review pending; no verified exterior pixels or bounded composite, so not accepted as final face-only master.",
+  "current_task": "User-preferred café version corrected: shorter reference hair, neck/wrist tattoos and earring removed; chosen face/features and all exterior pixels preserved. Ready for user review.",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -225,17 +225,43 @@
         "verdict": "GENERATED_VISUAL_TEST_ONLY; BLOCKED_FOR_VERIFIED_FACE_ONLY_FINAL_ACCEPTANCE",
         "promoted_to_photographic_master": false
       }
+    },
+    "active_cosmetic_edit_master": {
+      "path": "outputs/cafe-face-only-test-1/candidate.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce",
+      "role": "User-preferred generated café face/composition and immutable pixel master for the requested cosmetic correction."
+    },
+    "corrected_cafe_output": {
+      "path": "outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png",
+      "sha256": "e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "method": "One requested image-tool candidate plus bounded local composite onto the user-preferred clean generated version; not an untouched native generation."
+    },
+    "cafe_hair_tattoo_correction": {
+      "inputs": "reviews/cafe-hair-tattoo-correction-inputs.json",
+      "generation": "reviews/cafe-hair-tattoo-correction-generation.json",
+      "preservation": "reviews/cafe-hair-tattoo-correction-preservation.json",
+      "review": "reviews/cafe-hair-tattoo-correction-review.md",
+      "prompt": "prompts/cafe-hair-tattoo-correction.txt"
     }
   },
   "approved_changes": {
-    "master_selection": "Original Pose (33).jpg sets café pose, projection, outfit, framing and lighting.",
-    "current_requested_pose": "Keep existing head/body position and image-right gaze; adapt identity to this projection.",
-    "allowed_identity_edit": "Proposed face-only region and tight blending; no mask fabricated and no image edited this turn.",
-    "protected": "Source hair/head silhouette, ears/earring, neck/tattoo, shoulders, body, hands, clothes and entire scene outside face. Preservation not tested for this unexecuted edit.",
+    "master_selection": "User chose clean native café test outputs/cafe-face-only-test-1/candidate.png as pixel/face master for this correction. Original JPG remains historical pose authority.",
+    "current_requested_pose": "Keep selected right-facing head/face and body pose unchanged.",
+    "allowed_identity_edit": "Hair/hairline only from identity references; preferred face features retain source pixels.",
+    "protected": "1,548,699 pixels outside final hair/neck-ink/earring/wrist-ink boundary; protected facial features unchanged.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Prepare prompt and identity-reference attachments for a face-only café test.",
-    "cafe_task": "One visual test generated; original photo remains master. Wait for likeness feedback and source bytes for bounded final compositing.",
-    "active_scope": "Single native café generation consumed; no additional generation or automatic retries.",
+    "active_portrait_request": "Completed shorter hair plus neck/wrist tattoo and earring removal.",
+    "cafe_task": "Completed local corrected image; no further generation or café-image GitHub publication approved.",
+    "active_scope": "Single corrective call consumed; bounded local composite complete; user aesthetic review pending.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -245,10 +271,10 @@
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "NOT_VERIFIED; output 1086x1448 vs historical source 736x981; no local source bytes/mask/composite",
-    "image_package": "ONE_EXPLICITLY_REQUESTED_CAFE_CALL_EXECUTED; no retry",
-    "visual_result": "Rightward facial perspective appears coherent; likeness pending user review; not accepted as face-only final",
-    "continuation": "UPDATED_FOR_CAFE_TEST_1_AND_UNVERIFIED_EXTERIOR_PIXELS"
+    "preservation": "PASS relative to user-selected 1086x1448 generated master: 1,548,699 protected pixels; zero exterior changes; face features and inputs unchanged. Original-JPG preservation not retroactively verified.",
+    "image_package": "ONE_CORRECTIVE_CALL_PLUS_BOUNDED_LOCAL_COMPOSITE_COMPLETE",
+    "visual_result": "Shorter close-curled hair; visible neck/wrist tattoos and earring removed; initial hair remnant corrected with same candidate; ready for user aesthetic review.",
+    "continuation": "UPDATED_FOR_COMPLETED_REQUESTED_COSMETIC_CORRECTION"
   },
   "permissions": {
     "local_project_setup": true,
@@ -267,10 +293,11 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "One explicitly requested café test completed.",
+      "current_request": "Requested hair/tattoo/earring correction completed.",
       "generation_authorized_now": false,
-      "current_test_generation_calls": 1,
-      "automatic_retries": false,
+      "current_correction_generation_calls": 1,
+      "automatic_generation_retries": false,
+      "deterministic_local_hair_margin_refinements": 1,
       "personal_image_binaries_in_git": true,
       "published_image_allowlist": [
         "images/front-neutral.png",
@@ -279,7 +306,8 @@
         "images/sheet-fixed.png"
       ],
       "cafe_master_in_git": false,
-      "cafe_candidate_in_git": false
+      "cafe_candidate_in_git": false,
+      "cafe_corrected_output_in_git": false
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -298,7 +326,7 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Present generated test for user likeness/angle feedback, disclose size/preservation limits. Verified face-only composite needs original JPG bytes and a facial mask; do not auto-regenerate.",
+  "next_action": "Present outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png and wait for user aesthetic feedback. No automatic further generation.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -315,12 +343,16 @@
     {
       "request": "now generate your own",
       "scope": "Execute one native café face-only test using the saved prompt and supplied conversation references."
+    },
+    {
+      "request": "your version is more likely the one i am going for just must edit the hair remove any tattoes and earring and the image will be perfect",
+      "scope": "One hair/tattoo/earring correction; preserve the preferred café face, pose and outfit."
     }
   ],
   "durable_scene_edit_rule": {
     "projection_authority": "Original scene photo",
     "identity_authority": "Supplied appearance references, adapted to the scene projection; generated sources do not prove unseen anatomy.",
     "prohibited_method": "Do not copy a sheet pose or rotate/paste a flat portrait onto the scene.",
-    "current_scope": "Face only; preserve source hair/head outline, ears/earring, neck/tattoo, body, outfit, hands and environment."
+    "current_scope": "Hair, neck/wrist tattoo removal and earring removal on the user-preferred generated café version. Face/features, gaze, pose and all other pixels remain fixed. Latest explicit request supersedes prior preservation rules in these regions only."
   }
 }
