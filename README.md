@@ -1,12 +1,10 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: **refine the visible eye and apparent midface projection using the original café photo as the immutable texture/pixel master**. Keep the shorter hair and tattoo/earring removal. The prompt and bounded-edit method are prepared, but the original JPG is visible only as a conversation image/Windows path, not as accessible source bytes. Upload the original JPG inside a ZIP to continue the already-authorized correction. No new image was generated for this request.
+Current result: **the verified original café photo is now the source master for the completed eye/profile correction**. The new ZIP supplied exactly Pose (33).jpg, matching the historical SHA-256. The 736 × 981 final PNG retains 704,699 original pixels outside the head/neck and wrist-ink boundary, preserving actual source fabric, wall, booth, marble and floor textures. Shorter hair and tattoo/earring removal were carried forward. Likeness/profile preference remains for user review.
 
-[Prepared prompt](prompts/cafe-original-eyes-profile-correction.txt) · [Method and missing-file explanation](prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md) · [Readiness evidence](reviews/cafe-original-eyes-profile-readiness.json)
+The final image is local/ignored at `outputs/cafe-original-eyes-profile/cafe-original-restored.png`. Original source and café output are not included in the existing media-publication allowlist.
 
-The prior completed hair/tattoo/earring correction remains untouched under ignored `outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png`. Its face-feature pixels are identical to the first café test; that last bounded correction introduced no new blur there. Its 1,548,699 unchanged exterior pixels were verified relative to the selected generated version, not the unavailable original JPG.
-
-[Previous cosmetic correction review](reviews/cafe-hair-tattoo-correction-review.md) · [Preservation evidence](reviews/cafe-hair-tattoo-correction-preservation.json)
+[Actual prompt](prompts/cafe-original-eyes-profile-used.txt) · [Verified inputs](reviews/cafe-original-eyes-profile-inputs.json) · [Execution](reviews/cafe-original-eyes-profile-generation.json) · [Original-source preservation](reviews/cafe-original-eyes-profile-preservation.json) · [Designer/MYAISELF review](reviews/cafe-original-eyes-profile-review.md)
 
 Earlier face-only test preparation and sheet references:
 
@@ -29,6 +27,6 @@ The original uploads retain their exact file bytes. The completed 1536 × 1024 s
 
 [CONTINUE.md](CONTINUE.md) carries the current task, latest requests, permissions, MYAISELF review and historical source requirements. [STATE.json](STATE.json) is its machine-readable companion. [Image notes](images/README.md) map the uploads; [verification](reviews/sheet-center-swap.json) records hashes, transforms and preservation checks; [review](reviews/sheet-center-swap-review.md) distinguishes source fidelity from real-world likeness.
 
-One native café test and one later user-requested cosmetic correction have been executed. The correction uses bounded compositing; no automatic image-generation retry occurred. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
+This continuation executed an initial native café test, a requested cosmetic correction and an original-source eye/profile correction. The latter two use bounded compositing; no automatic image-generation retry occurred. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
 
 Historical photographic requirements and earlier failed attempts remain in PROJECT_BRIEF.md, MYAISELF.md, prompts/ and reviews/. They do not override the live state in CONTINUE.md and STATE.json. The offline bounded compositor and its existing tests remain under src/.

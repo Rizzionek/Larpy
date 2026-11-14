@@ -1,0 +1,104 @@
+{
+  "date_utc": "2026-11-14",
+  "authorization": "Previous eye/profile and original-texture correction request; user supplied missing source ZIP and said check.",
+  "source_upload": {
+    "file_id": "file_000000000bac81f4818dcd0531f9d7c4",
+    "file_name": "New Compressed (zipped) Folder.zip",
+    "members": [
+      "Pose (33).jpg"
+    ],
+    "instruction_documents": false,
+    "historical_hash_match": true
+  },
+  "source": {
+    "path": "outputs/cafe-original-eyes-profile/original.jpg",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+    "bytes": 88702
+  },
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "inputs_manifest": "reviews/cafe-original-eyes-profile-inputs.json",
+  "actual_prompt": "prompts/cafe-original-eyes-profile-used.txt",
+  "native_candidate": {
+    "path": "outputs/cafe-original-eyes-profile/candidate-native.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "7755a2247214151ab1a5ef560e13d54f817279028ca5fcaaa4b041a9b6be6f3a",
+    "bytes": 2025058
+  },
+  "prepared_candidate": {
+    "path": "outputs/cafe-original-eyes-profile/candidate-source-size.png",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "92ef003279337362a25cdbe5d3d992da6eaba3c61253093a11e1322e2ed5bac8",
+    "bytes": 909552
+  },
+  "candidate_resampling": "Native 1086x1448 RGB output had relative aspect error 0.00033967391304345895 against the 736x981 original. Candidate only was uniformly resampled with Lanczos and integer rounding to the source canvas. Original master never resized.",
+  "final": {
+    "path": "outputs/cafe-original-eyes-profile/cafe-original-restored.png",
+    "dimensions": [
+      736,
+      981
+    ],
+    "mode": "RGB",
+    "sha256": "22a0c0e81cdd0e040c90bf61e4b01355f4201f93476e68794fc1c4af56e79ee2",
+    "bytes": 642898
+  },
+  "method": "One requested image-tool candidate plus bounded local composite onto the verified original JPG; final saved/reopened losslessly as PNG.",
+  "preservation": {
+    "preservation_pass": true,
+    "dimensions": [
+      736,
+      981
+    ],
+    "protected_pixels": 704699,
+    "outside_changed_pixels": 0,
+    "inside_changed_pixels": 17215,
+    "visual_acceptance": "NOT_EVALUATED",
+    "mode": "RGB",
+    "master_sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+    "edited_sha256": "22a0c0e81cdd0e040c90bf61e4b01355f4201f93476e68794fc1c4af56e79ee2",
+    "boundary_sha256": "6b99e1aeb4055d3b16e11616251e16db5686c8e49149f464e5d7184f586d8e51",
+    "inputs_unchanged": true,
+    "candidate_sha256": "92ef003279337362a25cdbe5d3d992da6eaba3c61253093a11e1322e2ed5bac8",
+    "blend_sha256": "1c73c678d51eab78c447a183a4ed849a85f661bf53566033a82edbc6f629df72",
+    "candidate_origin": [
+      0,
+      0
+    ],
+    "candidate_size": [
+      736,
+      981
+    ],
+    "coordinate_convention": "decoded pixels; no EXIF transpose",
+    "color_matching": "NOT_EVALUATED; no implicit conversion",
+    "method": "integer masked channel blend; lossless PNG save and reopen"
+  },
+  "inspection": {
+    "full_frame": true,
+    "native_head_and_hand": true,
+    "magnified_inspection": "Nearest-neighbor display enlargement only; delivery file unsharpened at original dimensions.",
+    "eye": "Visible near eye has a dark iris/pupil region and source-directed gaze; detail remains small/partly occluded at full-body scale. No iris brightening or whole-image sharpening performed.",
+    "profile": "Brow/nose/upper-lip/chin projection was reviewed in the rightward pose; no obvious broken contour or detached neck observed. This is visual interpretation, not verified skeletal accuracy or identity.",
+    "cosmetics": "Short close-curled hair, no visible neck/wrist tattoo ink or stud earring in inspected regions; ordinary skin shadows retained.",
+    "textures": "704,699 pixels outside the 17,317-pixel head/neck and wrist boundary exactly match decoded original JPG pixels. Source outfit, booth/table/wall/floor detail outside the boundary is retained.",
+    "visual_verdict": "READY_FOR_USER_LIKENESS_AND_PROFILE_REVIEW; no obvious critical integration/anatomy defect observed."
+  },
+  "limitations": [
+    "Iris/pupil occupy few pixels in the original full-body frame; portrait-resolution eye texture is not claimed.",
+    "The user's maxillary-position explanation remains unverified; no bone measurement or exact likeness guarantee."
+  ],
+  "publication": "Original and all cafe images/diagnostics remain local/ignored; prompt, hashes and text/code evidence only in Git.",
+  "next_action": "Present the original-based composite for user review; no automatic further generation."
+}

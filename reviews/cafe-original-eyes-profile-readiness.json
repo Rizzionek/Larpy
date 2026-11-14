@@ -2,12 +2,14 @@
   "date_utc": "2026-11-14",
   "user_request": "My eyes are kind of blurry; my irises and pupil don\u2019t appear. I think my maxilla is positioned too far forward and needs to be accurate in adapable way with the orginal photo . Reuse the image because some elements lose their natural texture after the many attempts we fixed (hopefully you understand this).",
   "current_request_authorized": true,
-  "authorization_consumed": false,
-  "current_request_generation_calls": 0,
+  "authorization_consumed": true,
+  "current_request_generation_calls": 1,
   "required_original": "Pose (33).jpg from the user, as accessible JPG/ZIP file bytes",
   "original_visible_in_conversation": true,
-  "original_file_bytes_available": false,
-  "original_jpg_files_found_in_workspace": [],
+  "original_file_bytes_available": true,
+  "original_jpg_files_found_in_workspace": [
+    "outputs/cafe-original-eyes-profile/original.jpg"
+  ],
   "available_original_upload_zip": "photos.zip contains only the three previously inspected generated PNGs",
   "latest_face_feature_box_xyxy_exclusive": [
     645,
@@ -21,7 +23,20 @@
   "prepared_prompt": "prompts/cafe-original-eyes-profile-correction.txt",
   "prepared_package": "prompts/CAFE_ORIGINAL_EYES_PROFILE_PACKAGE.md",
   "prompt_sha256": "9dcda03a7c841441587d69376e37071cf19803ec2cb41646366b7512748a17a0",
-  "readiness": "BLOCKED_MISSING_ORIGINAL_JPG_BYTES; NOT_AN_APPROVAL_REQUEST",
-  "next_action": "Ask user for original JPG inside a ZIP; verify and continue the already-authorized correction when it arrives.",
-  "publication": "No new cafe binary publication authorized."
+  "readiness": "COMPLETED_ORIGINAL_SOURCE_COMPOSITE; READY_FOR_USER_REVIEW",
+  "next_action": "Present the original-based composite for user review; no automatic further generation.",
+  "publication": "No new cafe binary publication authorized.",
+  "original_file_verified_sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+  "original_exact_historical_hash_match": true,
+  "original_verified_dimensions": [
+    736,
+    981
+  ],
+  "source_archive_contents": [
+    "Pose (33).jpg"
+  ],
+  "input_manifest": "reviews/cafe-original-eyes-profile-inputs.json",
+  "source_upload_file_id": "file_000000000bac81f4818dcd0531f9d7c4",
+  "source_upload_file_name": "New Compressed (zipped) Folder.zip",
+  "execution_record": "reviews/cafe-original-eyes-profile-generation.json"
 }

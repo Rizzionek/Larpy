@@ -1,4 +1,7 @@
-# Fresh-source eye/profile correction — prepared, awaiting original JPG bytes
+# Fresh-source eye/profile correction — completed from verified original
+
+Completion update: the user supplied New Compressed (zipped) Folder.zip containing the exact original JPG (736 × 981; historical hash matched). One already-authorized corrective call and bounded original-size composite are complete. Final: outputs/cafe-original-eyes-profile/cafe-original-restored.png. 704,699 original exterior pixels are unchanged. Actual used prompt: cafe-original-eyes-profile-used.txt; evidence: ../reviews/cafe-original-eyes-profile-generation.json and ../reviews/cafe-original-eyes-profile-preservation.json. Source/café binaries remain ignored. The preparation record below describes the earlier missing-file stage.
+
 
 The user requested clearer visible iris/pupil definition, review of apparent forward upper-lip/midface projection, and reuse of the original café photograph because scene textures look degraded. This authorizes one corrective edit. No new generation has been made for this request; the authorization remains unconsumed.
 

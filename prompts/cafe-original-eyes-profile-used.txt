@@ -1,0 +1,27 @@
+EXECUTE THE PREVIOUSLY REQUESTED ORIGINAL-SOURCE CORRECTION, ONE CANDIDATE.
+All four references are now actual full local files. Image 1 is the ORIGINAL café photograph, 736 × 981, and the immutable pose/composition/texture master. The original subject's face in Image 1 is NOT the desired identity: replace that facial identity with the recognizable person from Images 2–4, projected into Image 1's exact rightward head angle. Do not retain the original café subject's facial identity.
+Image 2 is the user's preferred previous corrected café appearance, including shorter hair and no tattoos/earring. Its overly soft near eye and possibly exaggerated upper-lip/midface contour are the specific defects to improve using the identity references. It is not a source for clothing, floor or wall texture.
+Images 3–4 show the desired identity in the fixed multi-view sheet and neutral portrait. Keep this identity, source-directed perspective and a relaxed expression. Make the visible near eye naturally legible with a dark iris/pupil at this scale. Check apparent midface projection; do not diagnose or mechanically move facial bones.
+Generate one geometrically aligned complete 736 × 981 café candidate. Do not enlarge the person or face or tighten the composition. Local bounded compositing will restore all original decoded pixels outside the agreed head/neck and wrist-ink edit regions.
+
+Edit the FULL ORIGINAL Pose (33).jpg as Image 1. Use it as the immutable photographic master for this correction, retaining its original camera perspective, image-right head turn/tilt/gaze, body/hand positions, subject scale, outfit, framing, lighting and natural scene textures.
+
+REFERENCE ROLES
+1. Original Pose (33).jpg: scene, pose, facial projection, clothing, lighting, camera scale and source pixels. Preserve its exact original dimensions.
+2. Previous corrected café version (cafe-corrected-final.png): preferred facial appearance, shorter hairstyle, and tattoo/earring-removal intent only. It is not a scene/texture master; its eye softness and apparent upper-lip/midface projection are under review.
+3. Fixed multi-view identity sheet: facial proportions across angles and short close-curled hair. Adapt these features to Image 1's actual projection; do not copy a panel's angle or paste/rotate a flat portrait.
+4. Neutral standalone portrait: supporting eye, brow, nose, lip and chin detail. Do not transfer its frontal presentation, studio lighting, gray background or black shirt.
+
+EYES
+Improve the visible near eye's legibility using a natural dark-brown iris and darker pupil, correctly placed within the existing eyelids and looking toward the same off-frame point as in Image 1. Retain realistic sclera, eyelid shadows and restrained catchlight only where the café lighting supports one. Do not enlarge the eye, brighten the iris, whiten the sclera, create a glowing ring, add a second front-facing eye, or expose a far eye that should be occluded. At this full-body scale, detail must remain plausible; do not simulate large portrait-resolution iris texture or use global sharpening.
+
+MIDFACE / UPPER-LIP PROJECTION
+Review the brow-to-nose-to-upper-lip-to-chin relationship using the identity views and Image 1's perspective. Correct any exaggerated forward-looking upper-lip/midface contour with a restrained, reference-supported adjustment that fits the existing head angle and neck/body connection. The user's suggestion about the maxilla is a visual hypothesis, not an established skeletal measurement. Do not blindly retract the jaw/nose, flatten the face, copy the source person's facial anatomy, change the head turn, or alter the expression. Preserve recognizable identity and a coherent profile.
+
+CARRY FORWARD THE APPROVED COSMETIC CHANGES
+Keep the shorter close-curled reference hairstyle, with natural tapered sides adapted to the source pose. Remove the source neck tattoo, exposed image-left wrist/hand tattoo ink and stud earring, retaining normal skin creases, light/shadow, anatomy and hand gestures. Restore only the small wall region newly revealed by the haircut, with source-aligned tile/grout geometry.
+
+NATURAL SOURCE TEXTURE AND STRICT PRESERVATION
+Keep the original burgundy quarter-zip and white undershirt, all source fabric folds/material texture, loose black trousers, tan boots, both hands at the waist, booth, marble table/pedestal, wall/grout and floor as original pixels outside the reviewed head/face/skin-removal boundaries. Do not regenerate, recolor, sharpen, smooth or denoise the whole image. Do not crop, zoom, enlarge the head/person or expand the canvas; retain the full source frame and both boots.
+Generate one aligned corrective candidate. A local bounded composite will place only the permitted head/face/ink-removal regions onto the untouched original. The prompt itself cannot enforce exterior pixel preservation. Keep source lighting, softness and detail appropriate to the small face; no beauty filter, invented pores, added grain or artificial texture. Inspect eye placement, profile anatomy, likeness and local integration separately from pixel-preservation checks. No automatic retry or promotion of a failed candidate to master.
+

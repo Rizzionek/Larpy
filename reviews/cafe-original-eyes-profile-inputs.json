@@ -1,0 +1,78 @@
+{
+  "date_utc": "2026-11-14",
+  "upload": "New Compressed (zipped) Folder.zip",
+  "archive_contents": [
+    "Pose (33).jpg"
+  ],
+  "archive_has_instruction_documents": false,
+  "original_exact_historical_hash_match": true,
+  "original_dimensions": [
+    736,
+    981
+  ],
+  "references_in_order": [
+    {
+      "path": "outputs/cafe-original-eyes-profile/original.jpg",
+      "sha256": "78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "outputs/cafe-hair-tattoo-correction/cafe-corrected-final.png",
+      "sha256": "e6e69cfbb0d5955397c53cccf5449f41ae0a6e463f92cf080e36ac0cddd84b10",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "images/sheet-fixed.png",
+      "sha256": "edd1bd8b90902a62d7707b43e881c55362a814b01b26c42fd7cde1fd3fd72f05",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "images/front-neutral.png",
+      "sha256": "965fa8d7c41f975bebc30708b5dbfe8ce57f338cdffc4e783db030b93ce08831",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "boundary_and_blend": [
+    {
+      "path": "outputs/cafe-original-eyes-profile/boundary.png",
+      "sha256": "6b99e1aeb4055d3b16e11616251e16db5686c8e49149f464e5d7184f586d8e51",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "L"
+    },
+    {
+      "path": "outputs/cafe-original-eyes-profile/blend.png",
+      "sha256": "1c73c678d51eab78c447a183a4ed849a85f661bf53566033a82edbc6f629df72",
+      "dimensions": [
+        736,
+        981
+      ],
+      "mode": "L"
+    }
+  ],
+  "permitted_pixels": 17317,
+  "protected_pixels": 704699,
+  "blend": "Mean of binary boundary and three inward square erosions; zero outside boundary",
+  "dry_run": "outputs/cafe-original-eyes-profile/no-change-dry-run.json",
+  "actual_prompt": "prompts/cafe-original-eyes-profile-used.txt",
+  "preflight": "READY_FOR_ONE_ALREADY_AUTHORIZED_CORRECTION",
+  "publication": "Original and cafe output remain local/ignored; text evidence only in Git."
+}
