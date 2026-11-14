@@ -12,19 +12,17 @@ Respond with concrete requirements, method and evidence; distinguish observed ev
 
 ## 2. Latest request and live task
 
-The user supplied a visible attachment of Pose (33).jpg, identified it as the pose AND outfit to preserve, and asked for a saved test prompt plus the images to attach. This is PROMPT/REFERENCE PREPARATION ONLY. No new face edit, generation or image-service transmission was requested or performed in this turn.
-
-Latest request, verbatim:
+Latest user instruction, verbatim:
 
 ```text
-Alright, this is the pose and, at the same time, the drip. The only element that must be changed is the face, and the face doesn’t have to be a replica of portrait sheet .\
-\
-MY images and my portrait sheet must match the direction the actual person is looking in adapable way basically editing it to fit in that postiion. That way we don’t create something that doesn’t fit the face, body, and viewing direction. Got it?\
-\
-Because on the portrait sheet I’m turning my face 180°, you have to place my whole face at 180° and expect it to look good. No, it must be accurate. Remember, this is something you must learn. lets test first with the prompt then you when you preserved the prompt give along side it the image that  should attatch it to it
+now generate your own
 ```
 
-Prepared: prompts/cafe-face-only-pose-test.txt; prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md; local outputs/cafe-face-only-prompt-test.zip. The ZIP includes the exact prompt, byte-exact copies of the fixed sheet and neutral portrait, attachment instructions and manifest. The original café photo is visible in the conversation, but its original file bytes are not available in this cloud workspace and it is NOT inside the ZIP. Tell the user to attach the original they just supplied as Image 1. No failed edit or generated candidate exists for this prompt test.
+This explicitly authorized one execution of the saved face-only café test. One image-tool call generated outputs/cafe-face-only-test-1/candidate.png, 1086 × 1448 RGB. The source café photo was included through recent conversation images, together with the fixed sheet and neutral portrait; a reference-role header was added to the saved prompt. Actual used prompt: prompts/cafe-face-only-test-1-used.txt.
+
+Result: GENERATED VISUAL TEST ONLY; user likeness/angle review pending. The face follows the image-right viewing direction and the source outfit/pose/scene remain broadly represented. Exact exterior pixels were not verified, no bounded final composite was performed, and the output differs from the historical original dimensions. Do not call this an accepted face-only master or claim source-pixel preservation. Details: reviews/cafe-face-only-test-1.json and reviews/cafe-face-only-test-1-review.md. No retry was made.
+
+The previous prompt and attachment pack remain available as historical preparation artifacts: prompts/cafe-face-only-pose-test.txt, prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md and ignored outputs/cafe-face-only-prompt-test.zip. Original café file bytes remain unavailable locally; only its conversation attachment was usable for this native test.
 
 ## 3. Current files and input roles
 
@@ -37,24 +35,26 @@ Existing versioned images remain images/front-neutral.png, images/front-smile.pn
 
 ## 4. Method, verification and MYAISELF
 
-Saved the exact standalone prompt and complete reference roles. It derives the facial perspective from Pose (33).jpg, preserves that person's current image-right look and body/head connection, edits facial identity only, and keeps the full frame and source outfit. It explicitly excludes the old bowed-head/hand-to-temple plan and wider head/hair/neck edits. It does not force the sheet's smile or numeric face rotation.
+Actual method: one built-in image edit using num_last_images_to_include=4. The intended context contains the original café photograph, fixed sheet (with its recent duplicate) and neutral portrait. Prompt roles explicitly identify the café photo as the sole canvas and pose/projection authority. No local original source bytes or facial mask were available. The native generated output was copied byte-exact to ignored outputs/cafe-face-only-test-1/candidate.png; no delivery resizing or local face composite was performed.
 
-Prompt/reference preparation verification: the ZIP opens successfully; its prompt matches the saved prompt byte-for-byte; its two PNGs match the versioned originals byte-for-byte. No image edits, masks, exterior-pixel tests or generation were performed for this new scene test. A written prompt cannot enforce pixel preservation; an actual verified edit needs the original file, an agreed facial mask, bounded compositing and post-edit comparisons. Do not present historical preservation results as checks of this unexecuted test.
+Observed: image-right facial projection appears coherent with the head/neck and source direction; relaxed expression; no obvious duplicated feature or facial contour break at full-frame/native-face inspection. Outfit, hands near the waist, boots and café elements are visibly represented. Likeness remains for the user to recognize.
+
+Not verified: unchanged pixels outside the face, exact source geometry/details, or real-world likeness. Output is 1086 × 1448, while historical source metadata says 736 × 981. No fresh original-file hash/dimension check was possible. Treat the candidate as an unaccepted native visual test, not a new master. Preservation tests from the earlier sheet task do not apply to it.
 
 MYAISELF:
-1. Objection: copying a portrait-sheet pose can mismatch the original head/body/gaze, and text instructions alone cannot prove pixel preservation.
-2. Correction: source-photo projection controls the edit; use sheet/neutral references for identity, keep hair/ears/neck/outfit fixed, and verify a bounded face edit separately from likeness during execution.
-3. READY for this saved prompt and attachment package. Generation and final-image verification have not occurred and are not authorized by a prompt-only request.
+1. Objection: face plausibility and a similar scene do not establish that only the face changed; original dimensions are also not retained.
+2. Correction: obtain the original JPG bytes, define a visible-face-only boundary, verify candidate alignment, and composite only that facial region onto the immutable original with exterior-pixel checks.
+3. BLOCKED for verified final face-only acceptance; candidate ready for user likeness/angle review. Do not automatically regenerate or promote it to master.
 
-Previous completed sheet assembly: images/sheet-fixed.png uses uniformly resized supplied frontal faces, with zero changed pixels outside its two center panels; that is historical sheet evidence, not a method for pasting a flat face into this scene. Details: reviews/sheet-center-swap.json.
+Evidence: reviews/cafe-face-only-test-1.json; reviews/cafe-face-only-test-1-review.md; actual prompt prompts/cafe-face-only-test-1-used.txt. Candidate SHA-256: fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce.
 
 ## 5. Permissions and next action
 
-Current authorization covers prompt/reference preparation and durable text/code project updates. No new image generation, reference transmission to an image service, café edit or automatic retry is authorized for this stage. The locally created ZIP stays under ignored outputs/.
+The user explicitly authorized the single café test generation. It has now been consumed; no further generation or automatic retry is approved. The conversation photo and existing identity references were used by the built-in image service for this requested edit. No new browser, accounts, agents, installations or external research were used.
 
-The prior user request approved GitHub publication of exactly images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png. The newly supplied café photograph is not part of that allowlist and has not been uploaded to GitHub. Other personal media and intermediates stay ignored. Existing GitHub access is confined to the project repository; additional agents, installations, unrelated account access and external research remain excluded. Accepted Graphify/Understand snapshots remain unexecuted reference material.
+The café source and newly generated candidate are NOT approved for GitHub publication. They are outside the earlier four-image allowlist, so the candidate and inspection crop stay ignored under outputs/. Prompt, review and durable text/code state updates remain allowed. Existing four versioned identity/sheet images retain their earlier publication approval.
 
-Next action: give the user the saved prompt and reference images in order; Image 1 is their full original café photo from the latest message, which must be added separately because its bytes are not included in the local ZIP. Wait for their external test result or next concrete editing request. Preserve this projection/identity distinction in future responses and tests.
+Next action: present the one generated test with its limits and wait for user likeness/angle feedback. Strict face-only verification needs original JPG bytes (supplied as an accessible file/ZIP), a facial edit boundary and bounded compositing. Missing source bytes are an input limitation, not a request for renewed generation permission. No automatic rerun.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -68,7 +68,7 @@ The original generated sheet is C:/Users/redio/Downloads/ChatGPT Image Nov 12, 2
 
 ## 7. Café source and earlier test history
 
-Immutable photographic master: C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve original full framing/apparent distance/scale, upright image-right head/gaze, both original arms/hands at shirt hem/waist, body, burgundy quarter-zip/white undershirt/black trousers/tan boots and café. The old boutique/beanie and bowed-head/hand-to-temple choices are superseded. The latest request prepares a face-only prompt: retain original hair, ears/earring and neck/tattoo as well as the outfit and pose. Do not perform café edits during prompt preparation.
+Immutable photographic master: C:/Users/redio/Pictures/POSES/Pose (33).jpg, 736 × 981 RGB JPEG, SHA-256 78561c3174209ee02768befbb1f394210d5e2bf5dbf8f4337acdf4e4ad9e7538. Preserve original full framing/apparent distance/scale, upright image-right head/gaze, both original arms/hands at shirt hem/waist, body, burgundy quarter-zip/white undershirt/black trousers/tan boots and café. The old boutique/beanie and bowed-head/hand-to-temple choices are superseded. The latest request executed one native face-only test after prompt preparation. Preserve original hair, ears/earring and neck/tattoo as well as outfit/pose in any accepted result. The current generated test lacks verified exterior preservation and is not a new master.
 
 One earlier local café generation preserved 705,301 protected pixels but failed wall/hair integration; two deterministic repairs also failed. All were rejected, no master promotion. A wider bowed-head/hand version was proposed/dry-run-tested but never generated here and is superseded. Evidence remains in reviews/variant-1-*.json and variant-1-review.md. Numeric preservation is not photographic success. Pensive Café Booth Portrait.png was an external Downloads result the user liked for rendering but rejected for pose; it is not the pose/identity authority.
 
@@ -112,7 +112,7 @@ READY means the plan is coherent and feasible within known limits. It does not g
 Do not claim to simulate my mind, access private thoughts, or possess hidden model controls. Provide conclusions and reasons, not hidden chain-of-thought.
 ````
 
-The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md. The prior sheet review remains in reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
+The prior standalone correction review is historical. Current three-part MYAISELF review is in section 4 and reviews/cafe-face-only-test-1-review.md. The earlier prompt-stage review is in prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md. The prior sheet review remains in reviews/sheet-center-swap-review.md. READY for presentation does not guarantee real-world likeness or renew generation permission.
 
 ## 9. Accepted skills and actual limits
 
@@ -1999,6 +1999,6 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 | All others | 0.5 (default) |
 ````
 
-## FINAL GATE — present the saved prompt and attachment references
+## FINAL GATE — present the one generated test and its limits
 
-Current stage is prompt/reference preparation only. Present prompts/cafe-face-only-pose-test.txt and the local ZIP plus exact attachment order: original café photo from the user's message, fixed sheet, neutral frontal portrait. State that the ZIP contains only the two identity images; the café original bytes are unavailable in the cloud workspace. The source photograph controls projection/pose/outfit; identity references must adapt to it. Only the face may change in a subsequent test. Do not generate or claim a verified edited image merely to acknowledge this handoff. Use the MYAISELF review to assess the next method and preserve its distinction between READY and authorization.
+One café test was explicitly requested and generated. It is a native 1086 × 1448 visual candidate, with source-directed facial projection and user likeness review pending. It has no verified exterior-pixel preservation or bounded final composite and is not an accepted face-only photographic master. Original JPG bytes remain unavailable locally. State those limits clearly, use the MYAISELF review, and wait for feedback. Do not automatically regenerate or upload café imagery to GitHub.

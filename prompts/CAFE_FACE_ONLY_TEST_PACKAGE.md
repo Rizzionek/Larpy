@@ -1,5 +1,8 @@
 # Café face-only prompt test — 2026-11-14
 
+Execution update: the user later said “now generate your own”. One native test was generated. Its output, inspection and unverified preservation limits are recorded in [cafe-face-only-test-1.json](../reviews/cafe-face-only-test-1.json). The preparation record below describes the earlier prompt-only stage.
+
+
 The user supplied a view of Pose (33).jpg and requested a saved prompt plus the images to attach. This turn prepares a prompt/reference package only. No image edit, generation or image-service transmission has been requested for this stage.
 
 ## Reference order

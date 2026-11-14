@@ -1,6 +1,8 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: prepare a **face-only café prompt test**. The original café photo controls head turn/tilt, gaze, scale, body, outfit and framing. The identity sheet and neutral portrait supply facial appearance adapted to that projection. Preserve source hair, ears/earring, neck/tattoo and every scene element outside the facial edit. No image was generated for this prompt-only stage.
+Current result: **one café face-only visual test was generated** after the user's “now generate your own” instruction. The face follows the source's rightward view and the original outfit/pose remain visibly represented. The native output is 1086 × 1448; unchanged exterior pixels and original-size preservation were not verified because the source JPG bytes are unavailable locally. The candidate is not an accepted photographic master and stays ignored under outputs/cafe-face-only-test-1/.
+
+[Execution and output record](reviews/cafe-face-only-test-1.json) · [Designer/MYAISELF review](reviews/cafe-face-only-test-1-review.md) · [Actual used prompt](prompts/cafe-face-only-test-1-used.txt)
 
 [Saved prompt](prompts/cafe-face-only-pose-test.txt) · [Attachment roles and limits](prompts/CAFE_FACE_ONLY_TEST_PACKAGE.md) · [Reference manifest](reviews/cafe-face-only-prompt-test.json)
 
@@ -21,6 +23,6 @@ The original uploads retain their exact file bytes. The completed 1536 × 1024 s
 
 [CONTINUE.md](CONTINUE.md) carries the current task, latest requests, permissions, MYAISELF review and historical source requirements. [STATE.json](STATE.json) is its machine-readable companion. [Image notes](images/README.md) map the uploads; [verification](reviews/sheet-center-swap.json) records hashes, transforms and preservation checks; [review](reviews/sheet-center-swap-review.md) distinguishes source fidelity from real-world likeness.
 
-Café prompt preparation is current; no café image edit has been executed. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
+One café visual test has been executed; no bounded final composite or automatic retry has been performed. Other personal media and intermediate images remain ignored. The four named images are the explicit exception to the prior image-publication restriction. Accepted Graphify/Understand instructions remain reference material; no native pipeline or automatic cross-chat synchronization is claimed.
 
 Historical photographic requirements and earlier failed attempts remain in PROJECT_BRIEF.md, MYAISELF.md, prompts/ and reviews/. They do not override the live state in CONTINUE.md and STATE.json. The offline bounded compositor and its existing tests remain under src/.

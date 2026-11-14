@@ -1,5 +1,5 @@
 {
-  "current_task": "Saved café FACE-ONLY prompt and reference pack; scene controls projection/pose/outfit, identity references adapt to it. Prompt-only stage: no edit or generation performed.",
+  "current_task": "One user-requested café test generated; source-directed face at 1086x1448. Likeness review pending; no verified exterior pixels or bounded composite, so not accepted as final face-only master.",
   "selected_inputs": {
     "photographic_master": {
       "path": "C:/Users/redio/Pictures/POSES/Pose (33).jpg",
@@ -197,6 +197,34 @@
       ],
       "image_generation_performed": false,
       "cafe_original_publication_authorized": false
+    },
+    "cafe_face_only_test_1": {
+      "record": "reviews/cafe-face-only-test-1.json",
+      "review": "reviews/cafe-face-only-test-1-review.md",
+      "actual_prompt": "prompts/cafe-face-only-test-1-used.txt",
+      "output": {
+        "path": "outputs/cafe-face-only-test-1/candidate.png",
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce",
+        "bytes": 2058405,
+        "type": "Native generated full-frame test; no bounded final composite performed."
+      },
+      "acceptance": {
+        "source_original_dimensions_historical": [
+          736,
+          981
+        ],
+        "source_original_dimensions_reverified": false,
+        "same_original_dimensions": false,
+        "outside_pixel_preservation": "NOT_VERIFIED",
+        "likeness": "USER_REVIEW_PENDING",
+        "verdict": "GENERATED_VISUAL_TEST_ONLY; BLOCKED_FOR_VERIFIED_FACE_ONLY_FINAL_ACCEPTANCE",
+        "promoted_to_photographic_master": false
+      }
     }
   },
   "approved_changes": {
@@ -206,8 +234,8 @@
     "protected": "Source hair/head silhouette, ears/earring, neck/tattoo, shoulders, body, hands, clothes and entire scene outside face. Preservation not tested for this unexecuted edit.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
     "active_portrait_request": "Prepare prompt and identity-reference attachments for a face-only café test.",
-    "cafe_task": "Prompt/reference preparation active; image editing awaits a later explicit request.",
-    "active_scope": "PROMPT_ONLY; no generation, no scene edit.",
+    "cafe_task": "One visual test generated; original photo remains master. Wait for likeness feedback and source bytes for bounded final compositing.",
+    "active_scope": "Single native café generation consumed; no additional generation or automatic retries.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -217,10 +245,10 @@
   "latest_verdict": {
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
-    "preservation": "NOT_RUN_FOR_CURRENT_TEST; original bytes and face mask are not present. Prior sheet checks remain historical.",
-    "image_package": "PROMPT_REFERENCE_PACK_READY; no generation or image-service transmission this turn.",
-    "visual_result": "Source scene visibly faces image-right; no new edited output exists.",
-    "continuation": "UPDATED_FOR_FACE_ONLY_PROMPT_TEST_AND_SOURCE_POSE_AUTHORITY"
+    "preservation": "NOT_VERIFIED; output 1086x1448 vs historical source 736x981; no local source bytes/mask/composite",
+    "image_package": "ONE_EXPLICITLY_REQUESTED_CAFE_CALL_EXECUTED; no retry",
+    "visual_result": "Rightward facial perspective appears coherent; likeness pending user review; not accepted as face-only final",
+    "continuation": "UPDATED_FOR_CAFE_TEST_1_AND_UNVERIFIED_EXTERIOR_PIXELS"
   },
   "permissions": {
     "local_project_setup": true,
@@ -239,9 +267,9 @@
     "external_research": false,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Prepare/save café face-only prompt and give exact reference attachments.",
+      "current_request": "One explicitly requested café test completed.",
       "generation_authorized_now": false,
-      "current_test_generation_calls": 0,
+      "current_test_generation_calls": 1,
       "automatic_retries": false,
       "personal_image_binaries_in_git": true,
       "published_image_allowlist": [
@@ -250,7 +278,8 @@
         "images/sheet-original.png",
         "images/sheet-fixed.png"
       ],
-      "cafe_master_in_git": false
+      "cafe_master_in_git": false,
+      "cafe_candidate_in_git": false
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -269,7 +298,7 @@
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload."
   },
-  "next_action": "Present saved prompt and ZIP with sheet/neutral references; user adds the original café photograph as Image 1. Await external test result or next explicit editing instruction.",
+  "next_action": "Present generated test for user likeness/angle feedback, disclose size/preservation limits. Verified face-only composite needs original JPG bytes and a facial mask; do not auto-regenerate.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -282,6 +311,10 @@
     {
       "request": "Alright, this is the pose and, at the same time, the drip. The only element that must be changed is the face, and the face doesn’t have to be a replica of portrait sheet .\\\n\\\nMY images and my portrait sheet must match the direction the actual person is looking in adapable way basically editing it to fit in that postiion. That way we don’t create something that doesn’t fit the face, body, and viewing direction. Got it?\\\n\\\nBecause on the portrait sheet I’m turning my face 180°, you have to place my whole face at 180° and expect it to look good. No, it must be accurate. Remember, this is something you must learn. lets test first with the prompt then you when you preserved the prompt give along side it the image that  should attatch it to it",
       "scope": "Prepare/save the prompt and provide attachment images; preserve original pose/outfit and change face only."
+    },
+    {
+      "request": "now generate your own",
+      "scope": "Execute one native café face-only test using the saved prompt and supplied conversation references."
     }
   ],
   "durable_scene_edit_rule": {

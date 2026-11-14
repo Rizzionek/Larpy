@@ -1,0 +1,30 @@
+CURRENT EDIT INPUTS: The recent images include the ORIGINAL café photograph: a seated person looking toward image-right, wearing a burgundy quarter-zip over a white undershirt, loose black trousers and tan boots, with both hands near the hem/waist, on a brown leather booth, beside a round marble table and white tiled wall. Use that full café photograph as Image 1 and as the ONLY output canvas. The recent six-view gray-background portrait sheet is Image 2 (duplicate copies of the same sheet are a single identity reference). The close-up neutral gray-background portrait is Image 3. Their order in the recent-image stream does not override these roles. Do not edit or return a portrait sheet.
+
+Generate ONE café face-only test using the following saved prompt. The scene's actual head direction and photographic scale govern the facial projection. Preserve the source hairstyle, ears/earring, neck/tattoo, pose, hands, outfit and surroundings. Do not paste the sheet's frontal/profile panel unchanged.
+
+Edit Image 1, the original café photograph. Replace ONLY the visible facial identity with my appearance from Images 2 and 3, adapting my features to the exact pose already present in Image 1.
+
+REFERENCE ROLES
+Image 1 — Pose (33).jpg: the photographic master. It alone determines the camera perspective, framing, body and head position, head turn and tilt, gaze, expression, clothing, environment and lighting.
+Image 2 — sheet-fixed.png: multi-view facial identity reference. Use the views together to understand my recognizable proportions, especially the right-facing views for this scene. The sheet does not prescribe the output pose.
+Image 3 — front-neutral.png: supporting facial identity detail. Its frontal orientation and studio lighting must not be transferred to the café photograph.
+
+ADAPT MY FACE TO THE EXISTING VIEW
+Keep the person looking toward the same off-frame point at image-right as in Image 1. Preserve the existing head position, apparent size, turn, tilt and connection to the neck. Derive the facial projection from that photograph's camera and viewing direction.
+Translate my brow, eye shape, nose, lips, cheek, jaw, chin and reference-supported facial hair into this view, with coherent perspective, foreshortening and natural occlusion of the far-side features. Keep a relaxed expression consistent with the source photograph.
+Do not paste, rotate, mirror or stretch a flat portrait panel onto the subject. Do not force a frontal face, a sheet panel's exact profile or a numerical rotation angle onto the scene. Use the scene's actual pose. Do not turn the head toward the camera, bow it, alter the gaze or import the reference smile.
+The references guide recognizable appearance; they do not prove anatomy that none of them shows.
+
+FACE-ONLY EDIT BOUNDARY
+Edit the visible facial features and skin, including reference-supported moustache/chin hair, with only the tight facial-edge blending needed to fit the existing head.
+Keep the original hairstyle, outer head/hair silhouette, ears and earring, visible neck and tattoo, collar and shoulders. Do not replace the whole head, remove the tattoo/earring, or recolor the hands or neck.
+Preserve the original seated body pose and both hands at the hem/waist. Preserve the burgundy quarter-zip, white undershirt, loose black trousers, tan boots, leather booth, tiled wall and grout, marble table/pedestal, floor and all other scene details.
+
+MATCH THE PHOTOGRAPH
+Match the original café light, exposure, skin shading, color response, focus and softness at the face's small size in the full frame. Keep natural dark irises and subtle skin detail. Avoid exaggerated forehead lines, hollow cheeks, invented pores, beauty filters, artificial sharpening, added grain and an illustrated appearance. Do not use blur or darkness to conceal a poor fit.
+
+OUTPUT AND VERIFICATION
+Return one complete portrait photograph at the original framing, subject scale and camera distance. Keep both boots and the full surroundings visible. Do not crop, zoom, enlarge the head/person, recenter or expand the canvas.
+Keep the immutable source dimensions (736 × 981) when the editing/compositing method can enforce them; disclose any output-size limitation.
+Use a bounded facial edit and local compositing when available, with blending contained inside the agreed facial boundary and source pixels everywhere else. A written prompt alone cannot guarantee unchanged pixels. Verify exterior pixel preservation when the original file and edit mask are available, and report that separately from likeness and visual integration.
+Inspect facial perspective, recognizable likeness, head/body fit, eyes/gaze, facial edges and full-frame coherence. Reject a critical failure; do not automatically retry or promote an unsuccessful result to the master.

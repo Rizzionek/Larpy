@@ -1,0 +1,54 @@
+{
+  "date_utc": "2026-11-14",
+  "user_authorization": "now generate your own",
+  "generation_calls": 1,
+  "automatic_retries": 0,
+  "tool": "built-in OpenAI image generation/editing",
+  "reference_mechanism": {
+    "num_last_images_to_include": 4,
+    "intended_content": "Original cafe photo from the conversation, fixed identity sheet (including its recent duplicate), and neutral standalone portrait. Roles are stated explicitly in the actual prompt.",
+    "local_original_photo_bytes_available": false
+  },
+  "saved_base_prompt": "prompts/cafe-face-only-pose-test.txt",
+  "actual_prompt": "prompts/cafe-face-only-test-1-used.txt",
+  "actual_prompt_sha256": "41ef84033f4ade0b29e4833f40adb1a42d2d423df1b37453f45796a4d5e66c6e",
+  "output": {
+    "path": "outputs/cafe-face-only-test-1/candidate.png",
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "fdf0a795757fa7f718752fe7c30ce1ad59b85966c4f76f27b0647f877b47bbce",
+    "bytes": 2058405,
+    "type": "Native generated full-frame test; no bounded final composite performed."
+  },
+  "observed": {
+    "pose": "Face is turned toward image-right and appears coherently projected onto the source head/neck position. No forced frontal orientation or smile observed.",
+    "anatomy": "Full frame and native face crop inspected; no obvious duplicated facial feature, eye-placement break or jaw discontinuity observed.",
+    "scene": "Both boots, both hands near the waist, burgundy top/white undershirt/black trousers/tan boots, booth/table/wall/floor remain visibly represented. This is a visual observation, not a source-pixel comparison.",
+    "retained_features": "Curly hairstyle, visible ear/earring and neck tattoo remain visibly represented."
+  },
+  "unknowns": [
+    "Exact personal likeness requires user recognition.",
+    "Original cafe file bytes and an enforceable face mask are unavailable locally, so no exact exterior-pixel comparison or bounded face-only composite was performed."
+  ],
+  "acceptance": {
+    "source_original_dimensions_historical": [
+      736,
+      981
+    ],
+    "source_original_dimensions_reverified": false,
+    "same_original_dimensions": false,
+    "outside_pixel_preservation": "NOT_VERIFIED",
+    "likeness": "USER_REVIEW_PENDING",
+    "verdict": "GENERATED_VISUAL_TEST_ONLY; BLOCKED_FOR_VERIFIED_FACE_ONLY_FINAL_ACCEPTANCE",
+    "promoted_to_photographic_master": false
+  },
+  "corrective_alternative": "Obtain original JPG file bytes, define the visible-face-only mask, verify candidate alignment and composite only the face onto the immutable original, keeping original dimensions and all exterior pixels. Do not automatically regenerate.",
+  "publication": {
+    "candidate_in_git": false,
+    "cafe_image_publication_authorized": false,
+    "text_prompt_review_and_handoff_updates_only": true
+  }
+}
