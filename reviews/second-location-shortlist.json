@@ -1,0 +1,70 @@
+{
+  "status": "THREE_REAL_PHOTO_OPTIONS_READY_FOR_USER_CHOICE_AND_PLAN",
+  "latest_request": "Save wardrobe and research real locations matching the restaurant before any second-image ideas/generation. General public web for locations, Pinterest allowed for venue/pose references. User decides options, then provides plan.",
+  "user_clarification": "dont really know just lked the pose of the person in it",
+  "original_venue_identified": false,
+  "known_shared_scene_files": [
+    "elements.zip: 2.jpg",
+    "elements.zip: Pose (32).jpg"
+  ],
+  "additional_same_venue_photos_in_supplied_archives": false,
+  "private_saved_pinterest_pins_accessed": false,
+  "pinterest_research": "Several site-limited general and venue-specific queries yielded no usable Pin pages; irrelevant guide pages excluded. No fake Pin shortlist, browser/login probing or plugin installation.",
+  "research_scope_interpretation": "User says everything for locations: general public web. Pinterest permitted for locations/pose examples. No private account/shared-drive search inferred from ambiguous shares wording.",
+  "options": [
+    {
+      "id": "A",
+      "venue": "The Hoxton, Amsterdam Herengracht",
+      "source": "https://thehoxton.com/wp-content/uploads/sites/5/2025/01/ME-Brochure-Amsterdam.pdf#page=15",
+      "other_source": "https://thehoxton.com/amsterdam/herengracht/",
+      "photo": "outputs/second-location-research/hoxton-lobby-pages/lobby-002.jpg",
+      "photo_origin": "Official venue brochure page 15, JPEG extracted without image resynthesis; detail view is a crop of same photo.",
+      "continuity": "Closest brown leather / patterned-rug / timber lounge character; staircase appears in the same photographed room.",
+      "tradeoff": "More traditional, brighter and visually busier than the first scene; winding/spiral stairs differ from original straight staircase. Published brochure is archival (PDF metadata 2020/2021), not proof of current décor or the actual unidentified venue.",
+      "photo_sha256": "e35845eee6f53de5054d1916635714a7ed3f55fba39f04e858a100816ec77ffd"
+    },
+    {
+      "id": "B",
+      "venue": "TAKAVA coffee-buffet, Kyiv",
+      "source": "https://www.contemporist.com/coffee-shop-warm-interior-of-wood-and-hidden-lighting/",
+      "other_source": "https://www.archdaily.com/898042/takava-coffee-buffet-yudin-design",
+      "photo": "outputs/second-location-research/takava-modern-coffee-shop-lofted-seating-area-221117-1224-07-800x1622.jpg",
+      "context_photo": "outputs/second-location-research/takava-modern-coffee-shop-seating-banquettes-wood-221117-1224-06-800x1184.jpg",
+      "credit": "Sergey Savchenko; design YUDIN Design",
+      "photo_origin": "Published photography; presentation crops isolate individual photographs from publisher collage. Original downloaded JPEGs retained.",
+      "continuity": "Warm wood panels/slats, concealed amber lighting, plants and a clearly photographed staircase; strongest warm-light/material link.",
+      "tradeoff": "Brick and metal staircase read more industrial; seating upholstery differs from the leather sofa in first scene.",
+      "photo_sha256": "801b11e32c69f6640e00c07ad0a2eee65f063b2101476c229e49319f379a6937",
+      "context_sha256": "7adcd0c6ddb44648ea20dceebcab47d5f605df769e4938cd678614ed65128450"
+    },
+    {
+      "id": "C",
+      "venue": "Kaizen coffee co., Bangkok",
+      "source": "https://www.contemporist.com/wood-and-grey-elements-coffee-shop-interior/",
+      "photo": "outputs/second-location-research/kaizen-modern-coffee-shop-cafe-interior-design-grey-wood-290919-734-03-800x903.jpg",
+      "context_photo": "outputs/second-location-research/kaizen-modern-coffee-shop-cafe-interior-design-grey-wood-290919-734-01-800x533.jpg",
+      "credit": "Ketsiree Wongwan; design Space+craft",
+      "photo_origin": "Published photography, whole-view resized previews; no generative alteration.",
+      "continuity": "Vertical wood slats, warm concealed lighting and a defined staircase/upper landing, photographed from multiple angles.",
+      "tradeoff": "Much cooler grey palette, lighter wood and daytime architectural look; weakest match to first image’s cozy leather/rug mood.",
+      "photo_sha256": "2b1f44ce641adead4d6785c0d30eb7347d639af817bd4caa7f26732bfbc6752e",
+      "context_sha256": "82007edbe80e2d6113a9a7d81aeaba9b9ddbf5886a86230a8cc1a140ef9c74f6"
+    }
+  ],
+  "comparison": {
+    "path": "outputs/second-location-research/location-options.jpg",
+    "sha256": "1833d89d14f6470239ff0a5ad8b52d95ae07864d1a9563d8882a42153e59c145",
+    "type": "Non-generative layout of sourced photos; detail crops/resizing only, no recoloring, generated backgrounds or added people."
+  },
+  "source_download_manifest": "outputs/second-location-research/download-manifest.json",
+  "wardrobe_lock": "reviews/shared-outfit-lock.json",
+  "image_generation_calls_this_stage": 0,
+  "second_image_changed": false,
+  "first_image_changed": false,
+  "next_action": "Show A/B/C with tradeoffs and sources; await selected location and user plan. Do not generate or change pose/grip/settings yet.",
+  "myaiself": [
+    "Objection: an unidentified restaurant cannot be verified from one scene; a similar stair photo does not yet prove camera/pose compatibility or same-venue continuity.",
+    "Correction: separate real published references from generated imagery, compare materials/light, preserve wardrobe separately and wait for location choice/user plan before designing/editing the second photo.",
+    "READY for location selection only. No second-image generation or phone-grip decision now."
+  ]
+}

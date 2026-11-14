@@ -1,5 +1,5 @@
 {
-  "current_task": "CAFE_TIMBERLAND_COMPLETE_READY_FOR_USER_REVIEW; one fresh original-source generation, wheat boots adapted to each foot, existing face/hoodie/other jeans retained. Staircase unchanged.",
+  "current_task": "SECOND_LOCATION_SHORTLIST_READY_FOR_USER_CHOICE_THEN_PLAN; wardrobe saved. Three real photographed options, no second-image generation/alteration.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/lounge-outfit-1/original.jpg",
@@ -404,15 +404,43 @@
         "sha256": "b8b6a8d16c849f87c32cad27155d823f330f5941a4969f5f691245ebb6261fa8",
         "bytes": 72217
       },
-      "status": "UNCHANGED_WAIT_FOR_USER_IDEAS",
+      "status": "UNCHANGED_LOCATION_SHORTLIST_READY_WAIT_USER_SELECTION_AND_PLAN",
       "goal": "Holding phone while looking down stairs; change disliked setting/grip and suggest cohesive venue cues from first café.",
-      "reference_source_limit": "Pinterest only",
-      "reference_research": "reviews/pinterest-second-image-research.md",
+      "reference_source_limit": "General public web for locations; Pinterest allowed for location/pose examples, no private saved Pins.",
+      "reference_research": "reviews/second-location-shortlist.md",
       "usable_pins_found": 0,
-      "research_status": "BLOCKED_EMPTY_SEARCH_BROWSER_RUNTIME_FAILURE_PUBLIC_HTTP_403"
+      "research_status": "COMPLETE_THREE_VETTED_REAL_PHOTO_OPTIONS_PINTEREST_NO_USABLE_PINS",
+      "reference_manifest": "reviews/second-location-shortlist.json",
+      "location_options": [
+        {
+          "id": "A",
+          "venue": "The Hoxton, Amsterdam Herengracht",
+          "source": "https://thehoxton.com/wp-content/uploads/sites/5/2025/01/ME-Brochure-Amsterdam.pdf#page=15"
+        },
+        {
+          "id": "B",
+          "venue": "TAKAVA coffee-buffet, Kyiv",
+          "source": "https://www.contemporist.com/coffee-shop-warm-interior-of-wood-and-hidden-lighting/"
+        },
+        {
+          "id": "C",
+          "venue": "Kaizen coffee co., Bangkok",
+          "source": "https://www.contemporist.com/wood-and-grey-elements-coffee-shop-interior/"
+        }
+      ],
+      "comparison": {
+        "path": "outputs/second-location-research/location-options.jpg",
+        "sha256": "1833d89d14f6470239ff0a5ad8b52d95ae07864d1a9563d8882a42153e59c145",
+        "type": "Non-generative layout of sourced photos; detail crops/resizing only, no recoloring, generated backgrounds or added people."
+      },
+      "selected_location": null,
+      "original_venue_known": false,
+      "user_venue_clarification": "dont really know just lked the pose of the person in it",
+      "generation_calls_this_stage": 0,
+      "second_image_changed": false
     },
     "timberland_replacement": {
-      "status": "COMPLETE_READY_FOR_USER_REVIEW",
+      "status": "WARDROBE_SELECTED_FOR_SECOND_IMAGE_CONTINUITY; final unchanged, no blanket facial approval inferred.",
       "boot_reference": {
         "official_product": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB110061713",
         "style": "TB110061713",
@@ -459,6 +487,33 @@
         "path": "outputs/lounge-timberland-plan/blueprint.png",
         "sha256": "7e6172afc0db633280d506431f8870814651a7f6d8e1bf54c6253043b7d48dcd"
       }
+    },
+    "shared_outfit_lock": {
+      "status": "USER_SELECTED_FOR_WARDROBE_CONTINUITY",
+      "master": "assets/shared-outfit/accepted-cafe-look.png",
+      "sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+      "bytes": 1199084,
+      "source": "outputs/lounge-timberland-1/cafe-timberland-final.png",
+      "wardrobe": {
+        "hoodie": "Plain chocolate/dark-brown pullover hoodie, kangaroo pocket, ribbed cuffs/hem, hood UP slightly back, front short curls visible; no beanie/cap.",
+        "jeans": "Washed black/charcoal wide-leg denim, construction/seams/fabric tone as selected café photo; adapt drape naturally to standing pose.",
+        "boots": "Classic wheat/honey-ochre Timberland Premium 6-Inch style TB110061713, rounded toe, wheat laces, brass eyelets, gum lug sole; upper shafts/collars under jean hems.",
+        "boot_multi_angle_references": "reviews/cafe-timberland-references.json"
+      },
+      "constraints": [
+        "No earrings/tattoos/cross jewelry.",
+        "Same wardrobe appearance across both images, but each pose controls folds, foreshortening, light and foot direction.",
+        "Reference is not a flat cut-out or authority to paste seated garment geometry onto standing body.",
+        "No image generation or second-photo change before location selection and user plan."
+      ],
+      "publication": "Local/ignored only. Text manifest allowed in Git; no new media publication authorized.",
+      "reference_role": "Wardrobe/hood/boot continuity only. Full-frame retained master is not second-pose geometry or sole identity authority.",
+      "reference_description": "prompts/SHARED_OUTFIT_REFERENCE.md",
+      "archive": {
+        "path": "assets/shared-outfit/wardrobe-reference.zip",
+        "sha256": "c154c41308ff7dabba1103645442a6091cb23504d4f55d10cd7435e5c634fbfd",
+        "bytes": 8419262
+      }
     }
   },
   "approved_changes": {
@@ -467,9 +522,9 @@
     "allowed_identity_edit": "None in current boot replacement; retain current face pixels as requested.",
     "protected": "571,239 original exterior pixels; exact foreground table mask (53,325 pixels) and tested source hand regions unchanged. Clothing/face and necessary silhouette integration inside allowed boundary.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Current face/clothing retained by request; footwear replaced with official-reference wheat boots for user review.",
-    "cafe_task": "Current first café has brown hoodie, black jeans, wheat Timberland boots; old white-tiled café remains historical.",
-    "active_scope": "Timberland replacement completed, one fresh generation; retain current face/hoodie/other jeans. Await footwear review; no staircase edit.",
+    "active_portrait_request": "First café face unchanged; selected wardrobe saved. Second-image location/pose/phone decisions pending user.",
+    "cafe_task": "First final unchanged, wardrobe saved for continuity; location research for second image only.",
+    "active_scope": "Save selected outfit; research and show real location photos only. User chooses then provides plan; no second-image ideas/generation now.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
@@ -480,9 +535,10 @@
     "local_setup": "READY",
     "remote": "User-authorized four image paths included in this repository revision; verify remote after push.",
     "preservation": "PASS 705,164 current pixels unchanged outside boot/hem boundary; 569,367 original scene pixels protected; source table and checked hands exact.",
-    "image_package": "TIMBERLAND_COMPLETE_ONE_FRESH_SOURCE_GENERATION",
-    "visual_result": "Two boot projections and under-hem integration inspected; ready for user review, no acceptance/perfection guarantee.",
-    "continuation": "UPDATED_FOR_COMPLETED_TIMBERLAND_SEARCH_GENERATION_AND_PRESERVATION"
+    "image_package": "NO_GENERATION_THIS_STAGE; SAVED_OUTFIT_AND_REAL_PHOTO_SHORTLIST",
+    "visual_result": "Three sourced location photo sets inspected; A leather/rug continuity, B warm wood/light, C cooler modern alternative. No exact original-venue identification.",
+    "continuation": "UPDATED_FOR_SAVED_OUTFIT_AND_SECOND_LOCATION_SELECTION",
+    "research": "READY_FOR_USER_LOCATION_SELECTION_THEN_PLAN; Pinterest no usable Pins, general-web sources succeeded."
   },
   "permissions": {
     "local_project_setup": true,
@@ -501,7 +557,7 @@
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Completed first-café wheat Timberland replacement with one fresh-source generation.",
+      "current_request": "Save current wardrobe, show researched real location options, wait for user choice and plan.",
       "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
@@ -518,9 +574,10 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": null,
+      "execution_blocker": "User explicitly stages location selection and their plan before second-image generation.",
       "timberland_replacement_generation_calls": 1,
-      "retained_face_clothing_reused_as_local_pixels": true
+      "retained_face_clothing_reused_as_local_pixels": true,
+      "second_stage_generation_calls": 0
     },
     "explicit_attachment_exception": {
       "source": "C:\\Users\\redio\\AppData\\Local\\Temp\\codex-clipboard-ea706148-56d0-46b2-bdb7-784ca844c7f0.png",
@@ -538,10 +595,10 @@
       "images/sheet-fixed.png"
     ],
     "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload.",
-    "external_research_scope": "Pinterest-only second-staircase public examples; latest user also authorized public Timberland boot angles, completed using official timberland.com/assets.timberland.com only. No personal-photo uploads to research sites.",
-    "browser_or_plugin_scope": "Pinterest-only reference lookup; no account/login changes or installations. Available browser failed before site access."
+    "external_research_scope": "General public web for matching venue photos; Pinterest allowed for venue/pose references. No personal-photo uploads to research sites or private saved-Pin/account/shared-drive probing.",
+    "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations."
   },
-  "next_action": "Present outputs/lounge-timberland-1/cafe-timberland-final.png with boot-angle explanation and preservation evidence; await user footwear feedback/second-image ideas. No more generation or staircase editing now.",
+  "next_action": "Show sourced A/B/C photo comparison and saved wardrobe reference pack. Await user location choice then their plan; no generation or second-image edit yet.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -606,6 +663,11 @@
       "resolution": "Selected official classic Wheat TB110061713, inspected seven views, generated one original-source boot/hem candidate, retained existing face/clothes locally, delivered for review. Earlier missing-reference blocker resolved by this instruction.",
       "generation_calls": 1,
       "final_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce"
+    },
+    {
+      "request_summary": "Save clothes for second image. First find/show actual location photos that fit this restaurant; general web everything for locations, Pinterest allowed for location/pose references. User decides options then supplies plan; do not generate ideas/edit second image now.",
+      "clarification": "dont really know just lked the pose of the person in it",
+      "result": "Saved wardrobe master/ZIP, inspected three real published venue options, no exact venue identification or usable Pinterest Pins. Zero generation; sources and photos unchanged."
     }
   ],
   "durable_scene_edit_rule": {

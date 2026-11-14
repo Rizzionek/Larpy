@@ -1,0 +1,27 @@
+{
+  "status": "USER_SELECTED_FOR_WARDROBE_CONTINUITY",
+  "master": "assets/shared-outfit/accepted-cafe-look.png",
+  "sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "bytes": 1199084,
+  "source": "outputs/lounge-timberland-1/cafe-timberland-final.png",
+  "wardrobe": {
+    "hoodie": "Plain chocolate/dark-brown pullover hoodie, kangaroo pocket, ribbed cuffs/hem, hood UP slightly back, front short curls visible; no beanie/cap.",
+    "jeans": "Washed black/charcoal wide-leg denim, construction/seams/fabric tone as selected caf\u00e9 photo; adapt drape naturally to standing pose.",
+    "boots": "Classic wheat/honey-ochre Timberland Premium 6-Inch style TB110061713, rounded toe, wheat laces, brass eyelets, gum lug sole; upper shafts/collars under jean hems.",
+    "boot_multi_angle_references": "reviews/cafe-timberland-references.json"
+  },
+  "constraints": [
+    "No earrings/tattoos/cross jewelry.",
+    "Same wardrobe appearance across both images, but each pose controls folds, foreshortening, light and foot direction.",
+    "Reference is not a flat cut-out or authority to paste seated garment geometry onto standing body.",
+    "No image generation or second-photo change before location selection and user plan."
+  ],
+  "publication": "Local/ignored only. Text manifest allowed in Git; no new media publication authorized.",
+  "reference_role": "Wardrobe/hood/boot continuity only. Full-frame retained master is not second-pose geometry or sole identity authority.",
+  "reference_description": "prompts/SHARED_OUTFIT_REFERENCE.md",
+  "archive": {
+    "path": "assets/shared-outfit/wardrobe-reference.zip",
+    "sha256": "c154c41308ff7dabba1103645442a6091cb23504d4f55d10cd7435e5c634fbfd",
+    "bytes": 8419262
+  }
+}
