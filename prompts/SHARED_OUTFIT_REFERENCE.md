@@ -1,5 +1,7 @@
 # Shared outfit — retained for both photographs
 
+Stage update: user subsequently selected a new concrete-stair photo and explicitly requested generation. That one fresh edit is complete (reviews/concrete-stairs-generation.json); the location-only stage note below is historical. Wardrobe design/master remain unchanged. The existing local ZIP is the saved earlier reference snapshot, not current execution permission.
+
 The user selected the completed café wardrobe for continuity into the second image. Saved immutable visual master: `assets/shared-outfit/accepted-cafe-look.png`, byte-identical to `outputs/lounge-timberland-1/cafe-timberland-final.png`, SHA-256 `8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce`.
 
 - Plain chocolate/dark-brown pullover hoodie, kangaroo pocket, ribbed cuffs and hem. Hood UP, slightly set back, showing some short front curls. No beanie/cap.

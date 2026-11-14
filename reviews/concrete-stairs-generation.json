@@ -1,0 +1,37 @@
+{
+  "status": "READY_FOR_USER_REVIEW",
+  "generation_calls": 1,
+  "automatic_generation_retries": 0,
+  "native_output": "/workspace/generated_images/exec-0ee58f7c-6481-4b7f-a4d0-6898d80626ba.png",
+  "saved_output": "outputs/concrete-stairs-1/staircase-final.png",
+  "dimensions": [
+    1086,
+    1448
+  ],
+  "mode": "RGB",
+  "bytes": 2427308,
+  "sha256": "ab785357f01f4d0e0dc8648c5e999f6748a535879a423440ee0073bf9b4a3e58",
+  "resampled_output": false,
+  "post_generation_photo_edits": false,
+  "diagnostics": "Native-region crops only; final image not altered.",
+  "actual_prompt": "prompts/concrete-stairs-used.txt",
+  "prompt_sha256": "b31dd8afdf940ab9204816e58d038522ce31d0db5624c981256d81a6592c7f3a",
+  "model_reference_route": "num_last_images_to_include=2",
+  "references_in_order": [
+    "Latest user inline concrete-stair original",
+    "outputs/concrete-stairs-1/reference-and-blueprint.jpg"
+  ],
+  "reference_board_sha256": "2df87c0e62a4534570f000299e1d248b97cdb7677ee2b10341aacc22540b7a71",
+  "input_record": "reviews/concrete-stairs-inputs.json",
+  "blueprint_package": "prompts/CONCRETE_STAIRS_BLUEPRINT.md",
+  "source_file_available_locally": false,
+  "source_pixel_preservation_verified": false,
+  "preservation_check_type": "Visual comparison of inline original vs output; exact exterior pixel equality unavailable without raw original.",
+  "source_or_failed_generated_image_used_as_new_generation_base": "User original inline photo only; no failed generated staircase base. Saved caf\u00e9 used as wardrobe/hood appearance reference only.",
+  "seated_final_unchanged_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "shared_outfit_master_unchanged_sha256": "8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce",
+  "old_pose32_unchanged_sha256": "b8b6a8d16c849f87c32cad27155d823f330f5941a4969f5f691245ebb6261fa8",
+  "image_media_in_git": false,
+  "user_acceptance": null,
+  "previous_seated_issue": "User says an issue exists and will explain AFTER staircase generation; no issue details yet, no repair performed."
+}

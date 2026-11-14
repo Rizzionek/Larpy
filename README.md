@@ -1,6 +1,14 @@
 # Larpy — Precise Personal Photo Editing
 
-Current task: **choose a real photographed location for the second image before planning or generating it**. The user selected the first café outfit for continuity: brown raised/slightly-back hood/hoodie, washed-black wide-leg jeans and wheat Timberland boots. Immutable reference and reusable ZIP saved locally; [wardrobe description](prompts/SHARED_OUTFIT_REFERENCE.md) and [saved-reference hashes](reviews/shared-outfit-lock.json).
+Current result: **the user's selected concrete-staircase edit is generated and ready for review**. It uses their new inline photo, with user appearance, saved brown hoodie/black wide-leg jeans/wheat Timberlands, and one white iPhone 16 Pro Max replacing the old camera equipment. Hood up/slightly back/front curls, no cap/headband/cross/source graphics. One fresh generation; native 1086 × 1448 saved at `outputs/concrete-stairs-1/staircase-final.png` (local/ignored).
+
+[Pre-edit blueprint](prompts/CONCRETE_STAIRS_BLUEPRINT.md) · [Actual prompt](prompts/concrete-stairs-used.txt) · [Source/reference limits](reviews/concrete-stairs-inputs.json) · [Generation/hashes](reviews/concrete-stairs-generation.json) · [Native visual review](reviews/concrete-stairs-review.md)
+
+Phone/finger grip, head/hood, two boot/step contacts and rail overlap were inspected with no obvious critical defect observed. Scene/layout/texture preservation is **visual only**: the new original is inline, with no locally available source bytes for exact exterior-pixel verification or original-pixel compositing. No numeric preservation PASS is claimed. Final was not resized/retouched; user likeness/fit acceptance remains pending.
+
+The seated café image is unchanged. User clarified they want the stair generation first, then will explain an issue in the earlier seated result; details remain unknown and no seated repair has been attempted. Old Pose (32) and unchosen venue shortlist are superseded/parked for this current second image. New media remain local/ignored; text handoff saved in Git.
+
+Previous stage: **choose a real photographed location for the second image before planning or generating it**. The user selected the first café outfit for continuity: brown raised/slightly-back hood/hoodie, washed-black wide-leg jeans and wheat Timberland boots. Immutable reference and reusable ZIP saved locally; [wardrobe description](prompts/SHARED_OUTFIT_REFERENCE.md) and [saved-reference hashes](reviews/shared-outfit-lock.json).
 
 Three sourced location-photo options are ready: A, The Hoxton Amsterdam (leather/rug lounge); B, TAKAVA Kyiv (warm wood/concealed light, brick/metal stairs); C, Kaizen Bangkok (wood slats/stairs, cooler modern mood). [Photo shortlist and sources](reviews/second-location-shortlist.md) · [Provenance/hashes](reviews/second-location-shortlist.json). Comparison is local/ignored at `outputs/second-location-research/location-options.jpg`.
 

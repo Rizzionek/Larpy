@@ -1,0 +1,30 @@
+{
+  "status": "USED_ONE_FRESH_INLINE_STAIRCASE_GENERATION_COMPLETE",
+  "source": "Latest user inline concrete staircase photograph; raw local original file not available.",
+  "source_dimensions": "Displayed approximately 736x981; original file metadata not verified.",
+  "source_sha256": null,
+  "preservation_method": "Prompted scene preservation plus visual comparison only; exact original-background pixel preservation cannot be verified without local source bytes. This limitation disclosed before generation.",
+  "latest_user_clarification": "I meant to say: when you finish generating the stair image, I will tell you about the issues with the previous image you generated, the one where you showed me sitting.",
+  "identity": "images/sheet-fixed.png; generated appearance reference, adapted to new head angle.",
+  "wardrobe": "assets/shared-outfit/accepted-cafe-look.png; only appearance/hood/clothes, not pose/light/background authority.",
+  "phone": {
+    "source": "https://support.apple.com/en-us/121032",
+    "image_url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/121032-iphone-16-pro-max.png",
+    "image_sha256": "391e1ca369f5a42b5492d3e7f767658b4f7bb75a28ec2dfcf3e1630b73e74be1",
+    "model": "iPhone 16 Pro Max, White Titanium",
+    "nominal_dimensions_mm": [
+      163,
+      77.6,
+      8.25
+    ],
+    "role": "Product geometry only, not metric body calibration."
+  },
+  "blueprint": "outputs/concrete-stairs-1/layout-blueprint.png",
+  "tool_reference_plan": "num_last_images_to_include=2: latest user original concrete-stair photo, then combined identity/outfit/boots/phone/schematic board. No other reference images emitted between those.",
+  "generation_calls": 1,
+  "seated_image_changed": false,
+  "old_pose32_superseded_for_current_second_image": true,
+  "old_location_shortlist_parked": true,
+  "generation_record": "reviews/concrete-stairs-generation.json",
+  "review": "reviews/concrete-stairs-review.md"
+}
