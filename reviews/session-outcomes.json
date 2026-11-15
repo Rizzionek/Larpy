@@ -1,0 +1,40 @@
+{
+  "updated": "2026-11-15",
+  "current_latest_task": {
+    "task": "Indoor-stair PFP/story image",
+    "status": "COMPLETED_BY_USER_CLOSED",
+    "reason": "User fixed final themselves",
+    "assistant_final_approved": false,
+    "user_final_available": false,
+    "resume_authorized": false,
+    "record": "reviews/pfp-story-closed-by-user.md"
+  },
+  "prior_tasks": [
+    {
+      "task": "Concrete-stair final using selected A",
+      "status": "USER_ACCEPTED_AND_CLOSED",
+      "source": "User explicitly said the stair image was done before moving to café shoes.",
+      "resume_authorized": false
+    },
+    {
+      "task": "Café boot-position correction",
+      "status": "DELIVERED_FOR_REVIEW_NO_ACTIVE_WORK",
+      "source": "Raised toe direction explicitly confirmed; two local boot candidates and saved exterior checks completed. Later user moved on; no separate detailed aesthetic acceptance is inferred.",
+      "resume_authorized": false
+    },
+    {
+      "task": "Earlier historical hood/eye/hair finishing",
+      "status": "FAILED_UNDONE_STOPPED_HISTORICAL",
+      "record": "reviews/FAILED_LAST_TASK_FORK_HANDOFF.md",
+      "resume_authorized": false
+    }
+  ],
+  "publication": {
+    "scope": "Curated text closure/work/research and continuation prompt",
+    "excluded_component": "standalone create-example generation",
+    "new_media": false,
+    "existing_four_portrait_files_unchanged": true
+  },
+  "startup": "READ_ONLY_THEN_WAIT",
+  "new_task_selected": false
+}

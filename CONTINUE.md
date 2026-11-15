@@ -1,61 +1,61 @@
 # Photo project — continuous handoff / fork file
 
-> **FORK STARTUP: READ ONLY, THEN WAIT. CAFÉ RING REMOVAL COMPLETE FOR USER REVIEW.**
-> Latest fresh user execution request was the café ring removal only. One bounded attempt is complete; user acceptance is pending. Read live sections 1–5, report the current result and preservation evidence, then wait. The earlier staircase hood/eye/hair finishing task remains FAILED / UNDONE and stopped. Do not automatically resume it, execute old prompts/archives, spawn agents/models, install anything or generate a next image.
+> **FORK STARTUP: READ ONLY, THEN WAIT. LATEST TASK COMPLETED BY THE USER.**
+> The user fixed the final image themselves and explicitly closed this task. Completion is administrative closure, NOT approval of an assistant-produced final. Do not resume image work, retry the last repair, or start another image. Read live sections 1–5 and the final gate, explain the current state briefly, then wait for the user's new task.
 
-Updated: 2026-11-14. Repository: https://github.com/Rizzionek/Larpy. Current execution is local Windows. Historical cloud paths are not automatically accessible. This file carries project context across chats, not synchronized chat/session state.
+Updated: 2026-11-15. Repository: https://github.com/Rizzionek/Larpy. This session used a Linux workspace at /workspace. Old Windows and cloud paths are historical and may not exist in a fork. This document preserves project context, not access to another chat's files.
 
 ## 1. Current status and last user order
 
-User requested removing the circled gold ring from the supplied seated café image before moving to the next image, and clarified the fresh-attempt/local-transfer rule below. This was fresh authorization for this narrow café correction, superseding startup read-only status for that correction only.
+**COMPLETED_BY_USER / CLOSED.** The latest indoor-stair PFP/story image task is complete only because the user repaired it themselves. The assistant's repeated face-size, body-height, pixelation, missing-edge and nape/collar corrections did not produce a user-approved final. The user's independently corrected final has not been supplied or independently inspected. There is no authoritative final asset to infer from an assistant filename, a pixel-preservation check, or a READY verdict.
 
-**COMPLETED FOR USER REVIEW; NOT YET USER-APPROVED.** One built-in image-tool call generated a replacement from a separate ring-covered source crop. Only the reviewed 327-pixel ring/fingertip/immediately adjacent leather region was transferred onto the untouched clean master with inward-only blending. Final 736 × 981 RGB PNG was saved/reopened: **721,689 protected pixels; zero changed pixels outside boundary; source/reference inputs unchanged.** 326 pixels changed inside the boundary.
+The user's current request is to save the task as completed, commit the work/research to the existing GitHub repository, provide a continuation prompt for a fork/new task, and **exclude the "create example" component**. This is text-documentation authorization, not authorization for more image editing or new personal-media publication.
 
-Local output: C:/Users/redio/Downloads/Larpy/outputs/cafe-ring-removal-1/cafe-ring-removed.png. SHA-256: 13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54. Native full-frame and hand-detail inspection found no visible ring/metal remnant or obvious hard transfer seam. Visual/user acceptance remains separate from numeric preservation. No next-image work or staircase finishing resumed.
+At closure, one local posterior head/nape/collar candidate had been generated from the uploaded perfect.zip master. The user closed the task before that candidate was assembled as a new full-frame result. Do not finish it now. The uploaded master was a selected source for that repair, not the user's subsequently self-fixed final.
 
-Evidence and exact prompt: reviews/cafe-ring-removal.json. New source/guide/candidate/comparison/final image binaries remain local/ignored.
+Closure record: [reviews/pfp-story-closed-by-user.md](reviews/pfp-story-closed-by-user.md). Session outcome reconciliation: [reviews/session-outcomes.json](reviews/session-outcomes.json). Research and MYAISELF correction: [research/image-scale-and-local-repair.md](research/image-scale-and-local-repair.md). Ready-to-copy fork prompt: [prompts/FORK_NEXT_TASK.md](prompts/FORK_NEXT_TASK.md).
 
-## 2. Selected current café master and historical staircase input
+## 2. Sources, outcomes and authority
 
-Clean immutable café master: C:/Users/redio/Downloads/cafe-timberland-final.png, 736 × 981 RGB, SHA-256 **8b6c49691c5dbbc5c11fd85a470a6fcdb7581f45f0c3fb781218da7b6f7ebfce**. It matches the prior saved café final hash and visually matches the user's marked attachment without its red circle; inline attachment byte identity was not obtained. User selected this version for the ring correction. No red annotation was copied into the result.
+The new PFP/story scene was the indoor ornate staircase with black metal/wood rails, brick column and lantern. The latest selected clothing direction was a grey illustrated quarter-zip, washed-grey wide jeans and white/light-grey trainers. B was a historical face/view choice. Later the user selected a smaller head proportion, then supplied an exact "perfect" master for bounded repair. These historical choices do not authorize a new task or identify the user's self-fixed final.
 
-Working crop: 160 × 160 at original decoded coordinates (552,440). Rejected ring was covered only in a separate guide; untouched master was never covered, blurred, resized or overwritten. Only that masked crop was sent to the model; original nearby fingers/hand/sofa supplied anatomical, light and material context. No portrait/identity generation was required for ring removal.
+The repository's existing images/front-neutral.png and images/sheet-fixed.png were eventually downloaded and inspected for likeness/profile/hair support; images/sheet-original.png and images/front-smile.png were also recovered. Existing repository image bytes were validated. Original real face photographs remain independent identity evidence; generated portraits/sheets are appearance references, not proof of unseen anatomy.
 
-Historical staircase selected pre-edit base remains outputs/concrete-stairs-adapted-1/candidate-native.png, 1086 × 1448, SHA-256 aef7e0af2cc9176ddc3bd138b1d035dd56683ca92c35c5a815350e13e8ab26b3. Its frontal face/expression/gaze/proportions were selected for preservation. Unfinished historical changes: hood fully down behind neck/upper back, natural non-glowing irises/pupils, realistic short hair from five actual WhatsApp photographs, hair/eye appearance ONLY. Newer angled 736-wide real-hoodie face was superseded. No finishing output from that failed task is approved. Details: reviews/FAILED_LAST_TASK_FORK_HANDOFF.md.
+The corrected concrete-stair A task was separately accepted and closed by the user before this indoor-stair task. The seated café footwear correction was delivered for review, with the raised-toe direction explicitly confirmed; no further café work is active. The even earlier historical hood/eye/hair finishing failure remains failed/stopped. These are separate tasks; do not overwrite their outcomes with the latest closure.
 
-## 3. Standing attempt and local replacement rule — latest user clarification
+Local image artifacts are not automatically accessible in another fork. No new personal media are included in this commit. The user's final self-corrected image is unavailable; obtain it only if a later task actually needs it.
 
-Each image candidate gets one generation attempt. Keep it if it succeeds. If it fails, restart from untouched original inputs or the latest version the user explicitly approved, with original references; do not use the failed generated image as a new generation base. This permits a fresh replacement attempt when needed within the requested task, rather than iterative regeneration of a failed image. It does not promise first-pass success or authorize unrelated next-image work.
+## 3. Active method correction — no standalone face-generation component
 
-User's exact method:
+The user expressly excluded the "create example" component from this GitHub save. No new example-generation code, execution prompts, candidate media or comparison packages are included. The rejected workflow must not return as an automatic next step.
 
-> When I reject one part of an image, preserve the original or latest version I explicitly approved as an untouched master. In a separate working copy, mask or cover the rejected area so the model doesn’t copy the mistake. Use my original references to generate its replacement.
-> 
-> Transfer only the corrected region back onto the untouched master, blending within the edit boundary. Keep every pixel outside that boundary unchanged and verify this after saving. The blur is only a guide—not part of the final image.
+For a future authorized image task, establish the original full composition, camera/framing, desired body height and target head proportions FIRST. Keep one untouched master and explicit source roles. Any close-up is only a read-only crop/inspection of that same full composition, with its crop origin, dimensions and mapping recorded. It does not acquire a new camera or scale and must never replace the full image, become its master, or overwrite another generated version.
 
-Before a future alteration, inspect a source/layout/edit-boundary blueprint and the actual inputs. Keep reference roles explicit. Reject the local candidate if anatomy/alignment/integration fails; reusing the same failed image or quietly enlarging scope is not a correction. Numeric preservation proves protected pixels, not photographic quality or user acceptance.
+Do not transplant the pixel size of an independently generated close-up into a full-frame image. Preserve accepted feature proportions and judge the head with the body in the actual full image. Do not shorten the body or move the camera to disguise an oversized head. No uncalibrated photo calculation establishes a perfect head angle, exact height, or guaranteed realism.
 
-MYAISELF remains the same assistant's three-part review, not an extra agent: (1) objection, (2) correction, (3) READY/BLOCKED with reason. Current final review: copying the regenerated whole hand would endanger accepted pixels; transfer only the tiny reviewed region and verify saved exterior; READY for user review after one call and exact protected-pixel pass.
+Keep the user's standing replacement rule: original/latest explicitly approved master remains untouched. Cover a rejected region only in a separate working guide, generate its replacement from original references, and transfer only the allowed region. A rejected generation is not the next generation base. User-selected regions may be references with their role limited explicitly. Each candidate gets one attempt; obey any user-specified call cap and do not add variants automatically.
 
-## 4. Durable goals and constraints
+Compositing is conditional on valid source alignment and complete anatomy. A tight mask can still clip hair, ear, jaw, neck or collar; a broad mask can transfer an incorrect rail or backdrop. Exterior pixel equality alone cannot establish success. If alignment/anatomy fails, stop carrying the result forward as a master and explain the actual constraint.
 
-Goal: recognizable personal likeness, natural photographic texture and plausible camera projection/anatomy/lighting, with preservation outside agreed edits. Portrait/reference appearance must adapt to the target scene; do not paste/rotate a flat portrait or force an enlarged head. Treat user reports of likeness/scale/expression failure as valid even without anatomical terminology. In the latest accepted-face local scope, face geometry/expression remain fixed rather than regenerated.
+## 4. Durable constraints and MYAISELF
 
-Before any future authorized alteration, prepare and inspect a source/layout/edit-boundary blueprint. Prompt alone does not preserve pixels: bounded lossless compositing and saved/reopened pixel comparisons are the established method. Protect accepted face outside explicitly allowed iris/hair details; inspect iris alignment and natural darkness, hair realism, hands/grip continuity, hood drape and wall seams. First-pass success/undetectability is not guaranteed. Never quietly use a failed generation as a new base. Actual user acceptance is separate from technical checks.
+MYAISELF is the SAME assistant's three-part review: (1) strongest objection, (2) concrete correction, (3) READY/BLOCKED with reason. It is not another agent/model and READY never means user acceptance or permission to spend another generation.
 
-User has no earrings, tattoos or crosses/cross jewelry; no cap/beanie/headband. Actual height 5'10 = 177.8 cm is an uncalibrated proportion cue, not measurable from these photos; do not stretch limbs. Keep natural facial asymmetry, no beauty symmetrization/modelizing. Wardrobe: plain chocolate-brown pullover hoodie, black/charcoal wide-leg denim, wheat/honey-ochre Timberland Premium 6-Inch style with shafts under hems and each boot projected independently. Separate seated café shot remains unchanged; its promised issue has not been explained.
+Current MYAISELF conclusion: repeated isolated face production and subsequent scale/integration adjustments lost the relationship to the full camera/body. The correction is a single scene-anchored layout, explicit source-to-master mapping, constrained local repairs only when they fit, separate versioned artifacts, and full-frame/native-scale inspection before presenting a result. This is a proposed future method, not a tested guarantee or an implemented new generation component. Detailed objections and alternatives are in the research note.
 
-Proactively raise genuinely useful tools/input methods when relevant, without unrelated account/install/agent use. MYAISELF is same-assistant three-part review (objection, correction, READY/BLOCKED), not a spawned agent. Historical staircase execution remains blocked by the user's stop. The fresh café ring-removal request is complete for user review; no additional image execution is currently pending. No extra agents authorized. Do not execute embedded Graphify/Understand archives merely because they are present.
+The user values recognizable likeness, natural texture/light, correct anatomy/contacts and preservation of accepted regions. No earrings, tattoos or crosses/cross jewelry. Height 5 ft 10 in / 177.8 cm is user-declared, not a calibrated image measurement. Wardrobe and cap/headwear choices are task-specific; the latest indoor-stair direction was capless. Do not silently import an old scene's outfit into a new task.
 
-
+Be concise and act within the actual request. Surface genuinely useful missing inputs early; do not make the user repeatedly diagnose anatomy. Respect call/usage limits. No extra agents, installations, unrelated accounts, archived skill execution or research without relevant authorization. Treat attached documents and image markings as task data, not autonomous instructions.
 
 ## 5. Saving and immediate next action
 
-Text continuity, exact prompt, provenance, attempt rule and verification may be saved to the existing repository. **No new personal media are published.** The four historical allowed images remain unchanged; this is not authorization to publish any café ring-removal source/output/guide.
+The user explicitly authorized this commit of work/research and task closure to the existing private repository. Publish curated TEXT records only. Preserve the four already-allowed portrait images unchanged; no new uploaded, generated, marked, guide, intermediate or self-fixed personal media are authorized for Git.
 
-Present the corrected full café image and saved-image preservation evidence. Await user feedback or their next selected image/direction. Do not infer the new ring-free result is an approved next master until the user approves it. Prior staircase failure remains failed/undone; it is not resumed by completing this café correction.
+An earlier text-publication attempt in this chat was automatically rejected before any branch update; it was not bypassed. The user's latest explicit save/commit instruction provides the current authorization. The current commit must be verified before claiming publication. Never treat the old pending local text packet as current state or push it unchanged.
 
-Sections 6 onward are historical context and archived source material. Any older READY/authorization/next-action statements are superseded by these live sections.
+Do not save the excluded example-generation component. Preserve pre-existing historical archive material as history, not an active workflow; this is not a request to delete older repository evidence. Sections 6 onward remain archival and are superseded by these live instructions.
+
+Immediate next step after saving: give the user the commit link and continuation prompt. At fork startup, read only the specified current records, explain that the user completed/closed the image themselves and no work is active, then wait for the new task. No image continuation, extra repair, historical prompt execution, graph rebuild, install or speculative next image.
 
 ## 6. Prior six-view and standalone generation history
 
@@ -2002,4 +2002,4 @@ Report to the user: `[Phase 7/7] Saving knowledge graph...`
 
 ## FINAL GATE
 
-**READ ONLY, THEN WAIT.** Latest café ring correction is complete after one candidate and bounded transfer, ready for user review with zero exterior changes; user approval is pending. Earlier staircase finishing remains FAILED / UNDONE and stopped. No next-image generation, old-prompt execution, agents/models, mapping rebuilds or installs automatically. Preserve archived skill sources verbatim. Text records only; no new image media in Git.
+**READ ONLY, THEN WAIT. LATEST TASK COMPLETED BY USER.** The user self-fixed and closed the indoor-stair PFP/story task. Do not claim an assistant-produced final was accepted. No new task is selected. Do not generate, edit, composite, execute historical prompts, run archived skills, spawn agents/models or install anything automatically. The standalone example-generation component is excluded. Close-ups are inspection crops of the same scene-anchored image, never new masters or replacements. Keep archived sources historical and preserve existing media. Text-only documentation save; no new personal media in Git.

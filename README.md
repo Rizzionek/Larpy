@@ -1,15 +1,13 @@
 # Larpy — Photo project continuity
 
-> **FORK STARTUP: READ ONLY, THEN WAIT. Café ring removal complete for user review.**
+> **FORK STARTUP: READ ONLY, THEN WAIT. Latest image task completed by the user.**
 
-Start with [CONTINUE.md](CONTINUE.md), live sections 1–5 and final gate, plus [STATE.json](STATE.json).
+The user repaired the final indoor-stair PFP/story image themselves and closed the task. This is **not approval of an assistant-produced final**. Their self-fixed final has not been supplied; no image work or next task is active.
 
-Latest task: remove the ring from the user's selected seated café image. One image-tool candidate was generated using a separate ring-covered source crop; only the 327-pixel reviewed correction region was transferred onto the untouched 736 × 981 clean master. Saved/reopened output has **zero changed pixels outside the boundary** (721,689 protected). User acceptance is pending. Exact prompt, method, hashes and review: [cafe-ring-removal.json](reviews/cafe-ring-removal.json).
+Start with [CONTINUE.md](CONTINUE.md), live sections 1–5 and final gate, and [STATE.json](STATE.json). Then read the [closure record](reviews/pfp-story-closed-by-user.md) and [research / MYAISELF correction](research/image-scale-and-local-repair.md). Copy the [new-task fork prompt](prompts/FORK_NEXT_TASK.md) to continue in another chat.
 
-Standing rule: each candidate gets one attempt. If it fails, restart the replacement from original inputs/latest explicitly approved untouched master and original references. Cover the rejected area only in a working guide; transfer only the replacement region with inward blending and verify saved exterior pixels. Never use a failed generation as the next base.
+The standalone “create example” generation component is excluded from this update. Future work must fix scale in the full composition; close-ups are only inspection crops of that same image, never replacement masters or overwrites. No automatic generation, historical prompt execution, extra agents/models, installs or archived skill workflows.
 
-The previous frontal staircase hood/eye/hair finishing task remains **FAILED / UNDONE and stopped**. Completing this café correction does not resume that task or authorize a next image. Historical details: [failed staircase handoff](reviews/FAILED_LAST_TASK_FORK_HANDOFF.md).
+This update saves curated text work/research and task status only. Existing four allowed portrait images and archived historical sources remain unchanged. No new source, guide, candidate, corrected or user-final personal image media are uploaded. Local artifacts may not exist in another fork.
 
-No automatic generation, old-prompt execution, agent/model spawning, Graphify/Understand rebuilds, installs or unrelated research. MYAISELF is same-assistant review, not another model.
-
-GitHub contains text records and the four historically allowed portrait images. **No new café source, guide, candidate, comparison or corrected image is uploaded.** Local image paths may be unavailable on another machine.
+Separate task outcomes are reconciled in [session-outcomes.json](reviews/session-outcomes.json); the latest closure must not rewrite earlier accepted or failed/stopped tasks.

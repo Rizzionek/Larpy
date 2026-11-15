@@ -1,5 +1,5 @@
 {
-  "current_task": "CAFE_RING_REMOVAL_COMPLETED_FOR_USER_REVIEW — one generation, bounded transfer, zero exterior changes; await feedback. Earlier staircase finishing remains FAILED_UNDONE_STOPPED.",
+  "current_task": "COMPLETED_BY_USER_CLOSED — latest indoor-stair PFP/story task closed because user fixed it themselves; no active image work or assistant-approved final.",
   "selected_inputs": {
     "photographic_master": {
       "path": "outputs/concrete-stairs-upward-1/original.png",
@@ -779,7 +779,9 @@
       "output": "C:\\Users\\redio\\Downloads\\Larpy\\outputs\\cafe-ring-removal-1\\cafe-ring-removed.png",
       "output_sha256": "13715f5eebbc5a0a5425c4a3da51b2560c413f3e584266db877f6e012b446e54",
       "user_acceptance": "PENDING"
-    }
+    },
+    "current_scope": "HISTORICAL_SOURCES_ONLY; no current image task or authoritative user-fixed final.",
+    "current_master": null
   },
   "approved_changes": {
     "master_selection": "2.jpg from elements.zip is current first-image immutable master; original photograph and source bytes remain unchanged.",
@@ -787,16 +789,16 @@
     "allowed_identity_edit": "Adapt user face/head/neck naturally to modest upward gaze, not borrowed gesture-model identity.",
     "protected": "Current concrete source preservation checked visually only; local raw original unavailable so exact exterior pixels unverified. Prior café numeric results remain historical only.",
     "continuation_document": "Portable current task, latest messages, incoming inputs, outputs, feedback, plan, evidence and accepted skill instructions; manual updates after substantive project turns",
-    "active_portrait_request": "Both hands at hood, relaxed elbows, modest sky/daylight gaze, same saved outfit; remove phone/camera.",
+    "active_portrait_request": "None; latest task closed by user after self-correction. No assistant final approval.",
     "cafe_task": "Seated image unchanged; separate issue details still unknown.",
-    "active_scope": "Prepare/execute fresh original-source no-phone hood-holding/upward-gaze replacement; original inaccessible to tool, pending reattachment.",
+    "active_scope": "Text documentation closure only; no active image editing.",
     "earlier_portrait_and_sheet_scope": {
       "status": "FROZEN_BY_LATEST_USER_ONLY_THESE_CHANGES_REQUEST",
       "description": "Two outputs: new standalone portrait and edited six-view sheet. Replace top three faces from selected real frames; retain bottom three faces/expressions except hairline/hairstyle and iris tone. Gray background/black shirt/soft photographic style."
     },
     "image_publication": "Explicit user authorization on 2026-11-14 for images/front-neutral.png, images/front-smile.png, images/sheet-original.png and images/sheet-fixed.png only."
   },
-  "latest_verdict": "READY_FOR_USER_REVIEW; RING_REMOVAL_PRESERVATION_PASS; USER_ACCEPTANCE_PENDING",
+  "latest_verdict": "USER_SELF_FIXED_AND_CLOSED; ASSISTANT_FINAL_NOT_APPROVED; NO_AUTO_RESUME",
   "permissions": {
     "local_project_setup": true,
     "private_text_code_publication_to": "https://github.com/Rizzionek/Larpy",
@@ -814,7 +816,7 @@
     "external_research": true,
     "additional_account_access": false,
     "approved_image_scope": {
-      "current_request": "Café ring removal only; executed once and complete for review.",
+      "current_request": "Closed by user; save text work/research and fork handoff only.",
       "generation_authorized_now": false,
       "first_cafe_generation_calls": 1,
       "automatic_generation_retries": 0,
@@ -831,7 +833,7 @@
       ],
       "new_source_or_output_media_in_git": false,
       "execution_ready": false,
-      "execution_blocker": "Current ring-removal request complete; wait for feedback/new direction. Historical staircase stop remains.",
+      "execution_blocker": "User completed latest image themselves and closed task; wait for a new task.",
       "timberland_replacement_generation_calls": 1,
       "retained_face_clothing_reused_as_local_pixels": true,
       "second_stage_generation_calls": 1,
@@ -843,7 +845,7 @@
       "real_hoodie_generation_calls": 1,
       "camera_facing_generation_calls": 1,
       "adapted_generation_calls": 1,
-      "current_request_status": "CAFE_RING_REMOVAL_COMPLETE_USER_REVIEW_PENDING",
+      "current_request_status": "COMPLETED_BY_USER_CLOSED",
       "hood_eye_hair_generation_calls": 1,
       "selected_finish_generation_calls": 1,
       "final_approved_finishing_output": null
@@ -863,14 +865,14 @@
       "images/sheet-original.png",
       "images/sheet-fixed.png"
     ],
-    "github_access": "Existing Rizzionek/Larpy repository only; latest user expressly requested image upload.",
+    "github_access": "Existing Rizzionek/Larpy repository only. Latest user explicitly authorized committing task closure, work and research as text; exclude the create-example component.",
     "external_research_scope": "User-requested public location research/Pinterest references parked; official Apple phone reference consulted for current requested device. No personal-image uploads to research sites/private saved-Pin access.",
     "browser_or_plugin_scope": "Public research within current scope only. No saved-Pinterest connector access, logins/account changes or installations.",
     "image_generation_historically_authorized": true,
     "image_editing_authorized_now": false,
     "new_task_generated_media_publication": false
   },
-  "next_action": "Present the corrected café full image and preservation evidence, then wait for feedback or fresh direction. Do not resume the stopped staircase task or start another image automatically.",
+  "next_action": "Commit current text closure/research and provide fork prompt. In a fork: read live handoff records, summarize user-completed closure, then wait for a new task.",
   "latest_user_requests": [
     {
       "request": "alright generate the fixed sheet and pushed all this image in github",
@@ -993,14 +995,22 @@
       "attempt_rule": "Each candidate gets one generation attempt. If it fails, discard it as a generation base and restart the replacement from untouched original/latest explicitly approved master and original references. A fresh attempt must not refine a failed generated image. Successful candidate is kept for user review; technical success does not establish user approval.",
       "guide_only": "Cover/blur/mask only in a separate working copy; never transfer the guide or rerender the full accepted master.",
       "saved_verification": "After lossless save/reopen require zero changed pixels outside reviewed boundary."
-    }
+    },
+    "exclude_standalone_example_generation_component": true,
+    "scene_anchored_scale": "Fix full composition/camera/body/head proportion first. Close-ups are read-only crops with source-to-master mapping; never use a generated close-up's unchanged pixel scale as a full-frame replacement/master.",
+    "asset_versioning": "Keep masters and each version distinct. No image overwrite or implicit promotion of a generated crop/candidate to master.",
+    "verification_limits": "Exterior equality, source hashes and positive warp Jacobian do not prove likeness, complete anatomy, straight architecture or user acceptance."
   },
   "last_test_user_assessment": {
-    "rating": "50/50",
-    "source_detail": "User finds the detail natural.",
-    "facial_likeness": "Unresolved; user feels the face is wrong but cannot precisely describe it. Do not treat the image as an approved likeness or a sole identity reference.",
-    "next_task": "User will choose a new image for a shareable post/story; confirm understanding and wait.",
-    "quality_goal": "Convincingly natural photographic appearance, recognizable likeness and coherent pose/lighting/texture at actual sharing size. Do not promise an undetectable or perfect result."
+    "outcome": "User fixed final themselves and closed task; assistant output not accepted as final.",
+    "reported_failures": [
+      "head size and body stature mismatches",
+      "close-up scale transferred incorrectly into full frame",
+      "generated image/crop replacing another generated asset incorrectly",
+      "missing hair/ear/jaw/neck/collar pieces and pixelation",
+      "excessive iteration and resource usage"
+    ],
+    "next_task": "Unspecified new task after fork; read-only startup and wait."
   },
   "personal_style_constraints": {
     "no_earrings": true,
@@ -1026,19 +1036,22 @@
   },
   "fork_startup_guard": {
     "mode": "READ_ONLY_THEN_WAIT",
-    "source": "Latest ring request completed; startup remains read-only until fresh direction.",
+    "source": "Latest user completed the image themselves and requested closure/handoff, not another repair.",
     "read_first": [
       "CONTINUE.md live sections 1-5 and FINAL GATE",
-      "STATE.json current_task/latest_verdict/next_action/fork_startup_guard"
+      "STATE.json current_task/latest_verdict/completed_latest_task/next_action/fork_startup_guard",
+      "reviews/pfp-story-closed-by-user.md",
+      "research/image-scale-and-local-repair.md"
     ],
-    "response": "Report café ring removal complete for review, one generation, zero exterior changes, user approval pending; previous staircase task remains failed/stopped; then wait.",
+    "response": "Explain latest task is completed only because user fixed it; no AI final accepted and no active task. Then wait for the new task.",
     "prohibited_until_fresh_user_direction": [
-      "image generation/editing/compositing",
-      "running historical prompts/blueprints",
-      "agents or model spawning",
-      "Graphify/Understand or archived skill workflows",
-      "broad repo/file analysis, research or installs",
-      "new generated-image publication"
+      "image generation, editing or compositing",
+      "resuming last nape candidate",
+      "standalone face-example generation workflow",
+      "executing old prompts or treating past READY as permission",
+      "agents/models, installations, unrelated research/accounts",
+      "Graphify/Understand/archived skill or graph rebuild execution",
+      "new personal media publication"
     ],
     "historical_authorization_not_auto_resume": true,
     "do_not_read_long_skill_archive_on_startup": true
@@ -1064,6 +1077,58 @@
     ],
     "last_task_approved_output": null,
     "summary_record": "reviews/FAILED_LAST_TASK_FORK_HANDOFF.md",
-    "scope": "HISTORICAL_STOPPED_STAIRCASE_TASK; NOT_RESUMED_BY_CAFE_RING_REQUEST"
+    "scope": "HISTORICAL_STOPPED_HOOD_EYE_HAIR_TASK; separate from later accepted concrete-stair A work and user-closed latest indoor-stair task.",
+    "current": false
+  },
+  "active_image_change_request": null,
+  "completed_latest_task": {
+    "status": "COMPLETED_BY_USER",
+    "closed_at": "2026-11-15",
+    "completion_reason": "User explicitly states the task is marked completed only because they fixed it themselves.",
+    "assistant_success_claim": false,
+    "assistant_output_accepted_as_final": false,
+    "user_corrected_final_supplied": false,
+    "authoritative_final_asset": null,
+    "scene": "Indoor ornate staircase / PFP-story image",
+    "last_selected_master": {
+      "archive": "perfect.zip",
+      "image": "face-detail-repaired.png",
+      "sha256": "d0b2592f0e25b4bed066d627404795943b04c50f1f54d40b7c3a9dc6460266ba",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "role": "Selected pre-repair master; NOT user's later self-fixed final"
+    },
+    "last_authorized_repair": {
+      "scope": "Marked posterior hair/nape/collar gap and pixelation only",
+      "generation_call_limit": 1,
+      "calls_executed": 1,
+      "full_frame_assembly_after_last_call": false,
+      "closed_before_final_assembly": true,
+      "resume_authorized": false
+    },
+    "history_only": {
+      "face_choice": "B",
+      "later_head_proportion_selected": true,
+      "wardrobe": "Grey illustrated quarter-zip, washed-grey wide jeans, white/light-grey trainers",
+      "capless": true
+    },
+    "excluded_from_publication": [
+      "standalone example-generation code/component",
+      "example-generation execution prompts",
+      "example candidate/comparison media and packages",
+      "all new personal image media"
+    ],
+    "closure_record": "reviews/pfp-story-closed-by-user.md",
+    "research_record": "research/image-scale-and-local-repair.md",
+    "fork_prompt": "prompts/FORK_NEXT_TASK.md"
+  },
+  "session_outcomes_record": "reviews/session-outcomes.json",
+  "latest_save_authorization": {
+    "date": "2026-11-15",
+    "user_request": "Save the last item as completed and commit your work and research to GitHub. This task is only marked as completed because I fixed it myself.",
+    "exclusion": "In GitHub, do not save the create example component.",
+    "scope": "Curated text closure, work/research and fork prompt only; no new personal media or excluded example artifacts."
   }
 }
